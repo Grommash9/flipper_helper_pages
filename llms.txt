@@ -27,8 +27,8 @@ FlipperHelper is an offline-first inventory and profit tracking app built for pe
 
 - **Item Tracking**: Snap up to 10 photos per item (take new ones with the camera or add several from your library at once) and log price, market, and seller instantly. Choose one photo as the main image shown in the item list. Each item gets an automatic unique SKU code (Crockford Base32 format, e.g. FH-20D6G0NR).
 - **Item Lifecycle**: Items move through three statuses — New (purchased, not yet listed), Listed (on one or more platforms with per-platform dates), and Sold (sale recorded with price, platform, and date).
-- **21 Listing Platforms**: Manually mark items as listed on eBay, Vinted, Facebook, Depop, Poshmark, Mercari, OfferUp, Craigslist, ThredUp, Etsy, Gumtree, Shpock, Preloved, Nextdoor, Grailed, ShopThing, Swappa, Vendora, Chrono24, TCGplayer, and Cardmarket. This is listing tracking (not automated cross-posting); with Pro, eBay listings mark items listed automatically. Platforms can be enabled or disabled in Settings.
-- **Sold Platforms**: Record where items sold — all 21 listing platforms plus Private Sale, Car Boot (physical market sales) and Sold Offline (other channels): 24 in total.
+- **22 Listing Platforms**: Manually mark items as listed on eBay, Vinted, Facebook, Depop, Poshmark, Mercari, OfferUp, Craigslist, ThredUp, Etsy, Gumtree, Shpock, Preloved, Nextdoor, Grailed, ShopThing, Swappa, Vendora, Chrono24, TCGplayer, Cardmarket, and Vinterior. This is listing tracking (not automated cross-posting); with Pro, eBay listings mark items listed automatically. Platforms can be enabled or disabled in Settings.
+- **Sold Platforms**: Record where items sold — all 22 listing platforms plus Private Sale, Car Boot (physical market sales) and Sold Offline (other channels): 25 in total.
 - **Profit Calculation**: Automatic profit per item calculated as sold price minus purchase price, with multi-currency exchange rate conversion when buy and sell currencies differ.
 - **Quantity & Partial Sales**: An item can hold several identical units (optional field — enable Quantity via Customize fields on the Add Item screen; price entered is the total; cost per unit is derived). Units can be sold in separate sales, each with its own platform, date, price, currency, and payment method; an item with unsold units shows in both Listed and Sold, and profit counts only the units sold. Each sale can be cancelled individually.
 - **Duplicate Item**: One-tap copy of an item, including photos, listing details, linked expenses, and its Haul.
@@ -60,7 +60,7 @@ FlipperHelper is an offline-first inventory and profit tracking app built for pe
 ## How It Works
 
 1. **Buy**: At a car boot sale or market, snap a photo and log the item with price, market, and seller
-2. **List**: Manually mark items as listed on one or more of the 21 selling platforms (you do the listing yourself on each platform, then toggle it in the app; with Pro, eBay listings mark items listed automatically)
+2. **List**: Manually mark items as listed on one or more of the 22 selling platforms (you do the listing yourself on each platform, then toggle it in the app; with Pro, eBay listings mark items listed automatically)
 3. **Sell**: Record the sale with price and platform — profit is calculated automatically
 4. **Review**: Use the Money Flow dashboard to see real profits after all expenses are factored in
 
