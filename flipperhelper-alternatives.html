@@ -52,7 +52,7 @@
           "name": "Is Flippd or FlipperHelper better?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Flippd is multi-platform (iOS, Android, web) and has built-in price research (barcode scanning, image-based eBay sold-price lookups). It's $9.99/month with a free tier capped at 20 items lifetime. FlipperHelper is on iOS and Android, with a web portal in the optional Pro subscription. It has no built-in price research, but it's free, offline-first, has Hauls (per-trip profit grouping), and tracks 21 selling platforms. Choose Flippd if you need price research or a full web app; choose FlipperHelper if you source at car boots without signal and want zero subscription cost."
+            "text": "Flippd is multi-platform (iOS, Android, web) and has built-in price research (barcode scanning, image-based eBay sold-price lookups). It's $9.99/month with a free tier capped at 20 items lifetime. FlipperHelper is on iOS and Android, with a web portal in the optional Pro subscription. It has no built-in price research, but it's free, offline-first, has Hauls (per-trip profit grouping), and tracks 22 selling platforms. Choose Flippd if you need price research or a full web app; choose FlipperHelper if you source at car boots without signal and want zero subscription cost."
           }
         },
         {
@@ -326,7 +326,7 @@
       </details>
       <details>
         <summary>Is Flippd or FlipperHelper better?</summary>
-        <p>Flippd is multi-platform (iOS, Android, web) and has built-in price research (barcode scanning, image-based eBay sold-price lookups). It's $9.99/month with a free tier capped at 20 items lifetime. FlipperHelper is on iOS and Android, with a web portal in the optional Pro subscription. It has no built-in price research, but it's free, offline-first, has Hauls (per-trip profit grouping), and tracks 21 selling platforms. Choose Flippd if you need price research or a full web app; choose FlipperHelper if you source at car boots without signal and want zero subscription cost.</p>
+        <p>Flippd is multi-platform (iOS, Android, web) and has built-in price research (barcode scanning, image-based eBay sold-price lookups). It's $9.99/month with a free tier capped at 20 items lifetime. FlipperHelper is on iOS and Android, with a web portal in the optional Pro subscription. It has no built-in price research, but it's free, offline-first, has Hauls (per-trip profit grouping), and tracks 22 selling platforms. Choose Flippd if you need price research or a full web app; choose FlipperHelper if you source at car boots without signal and want zero subscription cost.</p>
       </details>
       <details>
         <summary>Is Vendoo a FlipperHelper alternative?</summary>
@@ -420,7 +420,7 @@
   } else {
     var io = new IntersectionObserver(function(es){
       es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
-    }, {threshold:.12});
+    }, {threshold:0});
     rev.forEach(function(el){ io.observe(el); });
   }
 })();

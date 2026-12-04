@@ -228,7 +228,7 @@
           <dd class="v">Useful if you source in France or Belgium and sell in GBP.</dd>
         </div>
         <div class="pro-row">
-          <dt class="k">21 selling platforms tracked</dt>
+          <dt class="k">22 selling platforms tracked</dt>
           <dd class="v">eBay, Vinted, Depop, Facebook Marketplace, Etsy, Poshmark, Mercari, etc.</dd>
         </div>
         <div class="pro-row">
@@ -237,7 +237,7 @@
         </div>
         <div class="pro-row">
           <dt class="k">Free</dt>
-          <dd class="v">No ads, no account required. Optional Pro subscription, first month free.</dd>
+          <dd class="v">No ads, free account required. Optional Pro subscription, first month free.</dd>
         </div>
       </dl>
     </div>
@@ -421,7 +421,7 @@
   } else {
     var io = new IntersectionObserver(function(es){
       es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
-    }, {threshold:.12});
+    }, {threshold:0});
     rev.forEach(function(el){ io.observe(el); });
   }
 })();
