@@ -351,6 +351,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--action);outline-off
   color:var(--ink-45);text-align:center;margin-top:12px;
 }
 .post .shot--phone{max-width:320px;margin-left:auto;margin-right:auto}
+.post .mark{display:inline-grid;place-items:center;min-width:1.5em;height:1.5em;padding:0 .3em;border-radius:999px;background:#E0262B;color:#fff;font-size:.72em;font-weight:700;line-height:1;vertical-align:.12em}
 
 /* A photograph here is supporting evidence, not hero art, so it never runs
    the full measure. Three placements, in order of preference:
