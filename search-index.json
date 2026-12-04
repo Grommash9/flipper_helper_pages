@@ -228,9 +228,21 @@
     "type": "post"
   },
   {
+    "url": "/blog/ebay-combined-postage.html",
+    "title": "eBay Combined Postage: How to Set Up Discount Rules",
+    "description": "Set up eBay combined postage, with screenshots: a flat rule for each extra item, free postage over an amount, invoice requests and Simple Delivery.",
+    "type": "post"
+  },
+  {
     "url": "/blog/ebay-fee-calculator-uk.html",
     "title": "eBay Fee Calculator UK 2026",
     "description": "Free eBay fee calculator for UK sellers. Enter your sale price and category to see your fees, net revenue, and profit. Updated for February 2026 changes.",
+    "type": "post"
+  },
+  {
+    "url": "/blog/ebay-international-shipping.html",
+    "title": "eBay International Shipping: Opt Out and Exclusions",
+    "description": "eBay International Shipping for UK sellers: post to a UK hub and eBay does the rest. How to check if you are enrolled, opt out, or override exclusions.",
     "type": "post"
   },
   {
@@ -249,6 +261,12 @@
     "url": "/blog/ebay-selling-tax-uk.html",
     "title": "Do I Have to Pay Tax Selling on eBay UK? (2026 Guide)",
     "description": "Do you owe tax on eBay UK sales? Selling your own stuff: usually no. Buying to resell: depends on the £1,000 trading allowance (£3,000 from April 2027).",
+    "type": "post"
+  },
+  {
+    "url": "/blog/ebay-time-away-holiday-mode.html",
+    "title": "eBay Time Away (Holiday Mode): How to Set It Up",
+    "description": "Turn on eBay Time Away, eBay's holiday mode, with screenshots. Pause sales for up to 30 days or allow sales for up to 15, and set an automatic reply.",
     "type": "post"
   },
   {
@@ -327,6 +345,12 @@
     "url": "/blog/how-i-got-my-app-into-chatgpt-search-results.html",
     "title": "App Into ChatGPT Results in 30 Days",
     "description": "How a solo dev got a mobile app cited in ChatGPT in 30 days. Real data from 11 queries and 40 citations — what worked, what didn't.",
+    "type": "post"
+  },
+  {
+    "url": "/blog/how-to-block-a-buyer-on-ebay.html",
+    "title": "How to Block a Buyer on eBay UK (Blocked Buyer List)",
+    "description": "Block a buyer or bidder on eBay UK, with screenshots. Add usernames to your blocked buyer list, unblock a buyer, and block groups with buyer requirements.",
     "type": "post"
   },
   {
