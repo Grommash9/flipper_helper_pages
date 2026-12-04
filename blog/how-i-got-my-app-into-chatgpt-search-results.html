@@ -235,7 +235,7 @@
 
                 <h3>1. A misunderstanding that was killing recommendations</h3>
                 <p>My app has optional Google Drive photo sync and CSV export to Google Sheets. ChatGPT interpreted the Google Drive feature as the <em>only</em> backup mechanism and started warning users about &ldquo;risk of data loss&rdquo; without it connected.</p>
-                <p>In reality, FlipperHelper is <a href="works-without-internet.html">offline-first</a>. In the free version, items and photos are stored locally on the device, not on our servers; Pro (including members of a Pro owner&rsquo;s team) also stores records and photos on our servers. No account required. Google Drive is purely optional. But my App Store description didn&rsquo;t make this distinction clearly enough. Since ChatGPT treats the App Store as its primary source, this vague wording was actively hurting recommendations.</p>
+                <p>In reality, FlipperHelper is <a href="works-without-internet.html">offline-first</a>. In the free version, items and photos are stored locally on the device, not on our servers; Pro (including members of a Pro owner&rsquo;s team) also stores records and photos on our servers. The app needs a free account. Google Drive is purely optional. But my App Store description didn&rsquo;t make this distinction clearly enough. Since ChatGPT treats the App Store as its primary source, this vague wording was actively hurting recommendations.</p>
                 <p><strong>Fix:</strong> rewrote the App Store description to explicitly separate local storage, optional cloud photo sync, and optional Sheets export. Shipped an update with changelog noting &ldquo;enhanced backup functionality&rdquo; to trigger re-indexing.</p>
 
                 <h3>2. Tiny missing features that competitors have</h3>
@@ -411,7 +411,7 @@
     entries.forEach(function(e){
       if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
     });
-  }, {threshold:.12});
+  }, {threshold:0});
   document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
 })();
 </script>

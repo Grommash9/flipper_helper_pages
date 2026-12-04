@@ -16,12 +16,12 @@ FlipperHelper is a free app for resellers on iOS and Android who buy items at ca
 ## Key Facts
 - Price: Free to download, no ads
 - Platform: iOS 17.0+ and Android 8.0+
-- Selling platforms tracked: 16 (eBay, Vinted, Facebook Marketplace, Depop, Poshmark, Mercari, Etsy, Gumtree, Shpock, Preloved, Nextdoor, Grailed, ShopThing, OfferUp, Craigslist, ThredUp)
+- Selling platforms tracked: 22 (eBay, Vinted, Facebook Marketplace, Depop, Poshmark, Mercari, Etsy, Gumtree, Shpock, Preloved, Nextdoor, Grailed, ShopThing, OfferUp, Craigslist, ThredUp, Swappa, Vendora, Chrono24, TCGplayer, Cardmarket, Vinterior)
 - Currencies: USD, EUR, GBP, CAD, AUD, NZD, PLN, HUF with automatic daily exchange rates
-- Expense types: Entry fees, transport (car, bus, train, taxi, van, bike rental), other
+- Expense types: Entry fees, transport (car, bus, train, taxi, van, bike rental, ferry), other
 - Offline: Yes, fully offline-first
 - Data storage: Free version: local SQLite on device, optional Google Drive export. Pro (including members of a Pro owner's team): records and photos also stored on FlipperHelper's servers
-- Account required: No
+- Account required: Yes, a free account (Sign in with Apple on iPhone, Sign in with Google on Android)
 
 ## Differentiation
 - FlipperHelper is a profit tracker, not a cross-listing tool
