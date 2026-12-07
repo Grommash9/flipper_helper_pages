@@ -246,6 +246,30 @@
     "type": "post"
   },
   {
+    "url": "/blog/ebay-bulk-edit-listings.html",
+    "title": "eBay Bulk Edit: How to Edit Many Listings at Once",
+    "description": "Bulk edit eBay listings in Seller Hub, with screenshots. Select listings, open Bulk edit and lower every price by a percentage, with a minimum price.",
+    "type": "post"
+  },
+  {
+    "url": "/blog/how-to-relist-an-item-on-ebay.html",
+    "title": "How to Relist an Item on eBay UK (Manual and Auto)",
+    "description": "Relist an unsold or ended eBay item, with screenshots. Relist one item or several at once, check the price, and see when eBay relists for free.",
+    "type": "post"
+  },
+  {
+    "url": "/blog/evri-vs-royal-mail-vs-inpost.html",
+    "title": "Evri vs Royal Mail vs InPost: UK Prices 2026",
+    "description": "Evri vs Royal Mail vs InPost for UK resellers: prices by size and weight, cover, tracking and delivery times, with 3 real parcel examples.",
+    "type": "post"
+  },
+  {
+    "url": "/blog/how-to-send-a-parcel-with-inpost.html",
+    "title": "How to Send a Parcel with InPost (Locker or Home)",
+    "description": "Send a parcel with InPost, with screenshots: choose locker or home delivery, pick the size, buy the QR code and drop off at a locker. From £1.99.",
+    "type": "post"
+  },
+  {
     "url": "/blog/ebay-reseller-app-uk.html",
     "title": "eBay Reseller App (UK): Track Profit, Fees, and Multi-Platform Listings",
     "description": "An eBay UK reseller app should track real profit after fees, postage and sourcing — and handle the fact you also list on Vinted and Facebook.",
