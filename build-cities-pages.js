@@ -149,7 +149,7 @@ function dateLetterChartHTML(officeData, cityName) {
 
 function pageHTML(c) {
     const url = `https://flipperhelper.app/tools/silver-hallmarks-${c.slug}.html`;
-    const title = `${c.name} Silver Hallmarks — ${c.mark_name.split(' (')[0]} | FlipperHelper`;
+    const title = `${c.name} Silver Hallmarks & Maker's Marks | FlipperHelper`;
     const desc = metaDesc(c);
     const officeData = loadOfficeCycles(c.slug);
     const cycleCount = officeData ? officeData.cycles.length : 0;
