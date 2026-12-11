@@ -13,4 +13,8 @@ if (visitorSource) {
         campaignLink.searchParams.set('ct', `${shortSource}-${siteSection}`);
         appStoreLink.href = campaignLink;
     }
+
+    for (const trackedLink of document.querySelectorAll('[data-goatcounter-click]')) {
+        trackedLink.dataset.goatcounterReferrer = visitorSource;
+    }
 }
