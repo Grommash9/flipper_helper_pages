@@ -477,7 +477,7 @@ section#history{padding-top:0}
             <a href="/faq.html">FAQ</a>
             <a href="/about.html">About</a>
             </div>
-            <a class="btn btn-primary" href="/#get">Get the App</a>
+            <a data-goatcounter-click="nav-get-app:/tools/silver-hallmarks-${c.slug}.html" class="btn btn-primary" href="#track">Get the App</a>
         </div>
       </div>
     </nav>
