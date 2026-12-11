@@ -420,6 +420,7 @@ ${faqHTML}
     </footer>
     <script data-goatcounter="https://grommash9.goatcounter.com/count"
             async src="//gc.zgo.at/count.js"></script>
+<script src="/store-link-source.js"></script>
 </body>
 </html>
 `;
