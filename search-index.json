@@ -67,25 +67,25 @@
   },
   {
     "url": "/tools/silver-hallmarks-london.html",
-    "title": "London Silver Hallmarks — Leopard's Head",
+    "title": "London Silver Hallmarks & Maker's Marks",
     "description": "London silver hallmarks: the leopard's head town mark, history from 1478, full date letter chart, and how to read your piece.",
     "type": "page"
   },
   {
     "url": "/tools/silver-hallmarks-birmingham.html",
-    "title": "Birmingham Silver Hallmarks — Anchor",
+    "title": "Birmingham Silver Hallmarks & Maker's Marks",
     "description": "Birmingham silver hallmarks: the anchor town mark, history from 1773, full date letter chart, and how to read your piece.",
     "type": "page"
   },
   {
     "url": "/tools/silver-hallmarks-sheffield.html",
-    "title": "Sheffield Silver Hallmarks — Yorkshire Rose",
+    "title": "Sheffield Silver Hallmarks & Maker's Marks",
     "description": "Sheffield silver hallmarks: the yorkshire rose (1975+) or crown (1773–1974) town mark, history from 1773, full date letter chart, and how to read your p…",
     "type": "page"
   },
   {
     "url": "/tools/silver-hallmarks-edinburgh.html",
-    "title": "Edinburgh Silver Hallmarks — Three-towered castle",
+    "title": "Edinburgh Silver Hallmarks & Maker's Marks",
     "description": "Edinburgh silver hallmarks: the three-towered castle town mark, history from 1457, full date letter chart, and how to read your piece.",
     "type": "page"
   },
@@ -133,7 +133,7 @@
   },
   {
     "url": "/blog/best-apps-for-resellers-2026.html",
-    "title": "Best Reseller Inventory Apps 2026: Sheets, inFlow & More",
+    "title": "Best Apps & Software to Track Resale Items 2026",
     "description": "Reseller inventory tracking compared: Google Sheets, inFlow, My Inventory and FlipperHelper, plus whether eBay Seller Hub or Vinted's dashboard is enough.",
     "type": "post"
   },
@@ -228,6 +228,18 @@
     "type": "post"
   },
   {
+    "url": "/blog/do-not-clean-before-you-sell.html",
+    "title": "Don't Clean It Before You Sell: What Cleaning Destroys the Value",
+    "description": "The instinct to clean an item before selling often destroys its value. Why coins, silver, cast iron and antiques are usually worth more left alone — and when cleaning does help.",
+    "type": "post"
+  },
+  {
+    "url": "/blog/ebay-bulk-edit-listings.html",
+    "title": "eBay Bulk Edit: How to Edit Many Listings at Once",
+    "description": "Bulk edit eBay listings in Seller Hub, with screenshots. Select listings, open Bulk edit and lower every price by a percentage, with a minimum price.",
+    "type": "post"
+  },
+  {
     "url": "/blog/ebay-combined-postage.html",
     "title": "eBay Combined Postage: How to Set Up Discount Rules",
     "description": "Set up eBay combined postage, with screenshots: a flat rule for each extra item, free postage over an amount, invoice requests and Simple Delivery.",
@@ -243,30 +255,6 @@
     "url": "/blog/ebay-international-shipping.html",
     "title": "eBay International Shipping: Opt Out and Exclusions",
     "description": "eBay International Shipping for UK sellers: post to a UK hub and eBay does the rest. How to check if you are enrolled, opt out, or override exclusions.",
-    "type": "post"
-  },
-  {
-    "url": "/blog/ebay-bulk-edit-listings.html",
-    "title": "eBay Bulk Edit: How to Edit Many Listings at Once",
-    "description": "Bulk edit eBay listings in Seller Hub, with screenshots. Select listings, open Bulk edit and lower every price by a percentage, with a minimum price.",
-    "type": "post"
-  },
-  {
-    "url": "/blog/how-to-relist-an-item-on-ebay.html",
-    "title": "How to Relist an Item on eBay UK (Manual and Auto)",
-    "description": "Relist an unsold or ended eBay item, with screenshots. Relist one item or several at once, check the price, and see when eBay relists for free.",
-    "type": "post"
-  },
-  {
-    "url": "/blog/evri-vs-royal-mail-vs-inpost.html",
-    "title": "Evri vs Royal Mail vs InPost: UK Prices 2026",
-    "description": "Evri vs Royal Mail vs InPost for UK resellers: prices by size and weight, cover, tracking and delivery times, with 3 real parcel examples.",
-    "type": "post"
-  },
-  {
-    "url": "/blog/how-to-send-a-parcel-with-inpost.html",
-    "title": "How to Send a Parcel with InPost (Locker or Home)",
-    "description": "Send a parcel with InPost, with screenshots: choose locker or home delivery, pick the size, buy the QR code and drop off at a locker. From £1.99.",
     "type": "post"
   },
   {
@@ -309,6 +297,12 @@
     "url": "/blog/estate-sale-tips-resellers.html",
     "title": "Estate Sale Tips for Resellers",
     "description": "Practical estate sale tips for resellers — how to spot overpriced items, beat the crowds, find hidden value, and source faster than thrift stores.",
+    "type": "post"
+  },
+  {
+    "url": "/blog/evri-vs-royal-mail-vs-inpost.html",
+    "title": "Evri vs Royal Mail vs InPost: UK Prices 2026",
+    "description": "Evri vs Royal Mail vs InPost for UK resellers: prices by size and weight, cover, tracking and delivery times, with 3 real parcel examples.",
     "type": "post"
   },
   {
@@ -384,9 +378,27 @@
     "type": "post"
   },
   {
+    "url": "/blog/how-to-find-sold-prices-on-ebay.html",
+    "title": "How to Find Sold Prices on eBay (What Items Really Sell For)",
+    "description": "See what items actually sold for on eBay, not what sellers are asking. How to filter Sold and Completed listings on desktop and the app, read the data, and price your flips.",
+    "type": "post"
+  },
+  {
+    "url": "/blog/how-to-measure-clothes-for-selling.html",
+    "title": "How to Measure Clothes for Selling Online (Flat-Lay Guide)",
+    "description": "Measurements are the #1 thing clothing buyers ask for and the #1 cause of returns. Exactly how to measure tops, trousers, dresses and coats laid flat — and present them.",
+    "type": "post"
+  },
+  {
     "url": "/blog/how-to-price-items-for-resale.html",
     "title": "How to Price Items for Resale: Comp Guide UK",
     "description": "How to research sold prices, check comps and price reselling stock. Step-by-step for UK resellers on eBay, Vinted and Depop.",
+    "type": "post"
+  },
+  {
+    "url": "/blog/how-to-relist-an-item-on-ebay.html",
+    "title": "How to Relist an Item on eBay UK (Manual and Auto)",
+    "description": "Relist an unsold or ended eBay item, with screenshots. Relist one item or several at once, check the price, and see when eBay relists for free.",
     "type": "post"
   },
   {
@@ -444,6 +456,12 @@
     "type": "post"
   },
   {
+    "url": "/blog/how-to-send-a-parcel-with-inpost.html",
+    "title": "How to Send a Parcel with InPost (Locker or Home)",
+    "description": "Send a parcel with InPost, with screenshots: choose locker or home delivery, pick the size, buy the QR code and drop off at a locker. From £1.99.",
+    "type": "post"
+  },
+  {
     "url": "/blog/how-to-track-reselling-profits.html",
     "title": "How to Track Your Reselling Profits Properly",
     "description": "Most resellers overestimate profit because they forget entry fees, petrol and packaging. How to track every cost and know your real margin.",
@@ -486,6 +504,12 @@
     "type": "post"
   },
   {
+    "url": "/blog/remove-smoke-smell-from-clothes-reselling.html",
+    "title": "How to Get Cigarette Smoke Smell Out of Thrifted Clothes",
+    "description": "Smoke smell is the #1 reason thrifted clothes get returned. A reseller's step-by-step for removing it from washable and non-washable items — without masking it in perfume.",
+    "type": "post"
+  },
+  {
     "url": "/blog/reseller-burnout-listing-fatigue.html",
     "title": "Reseller Burnout: Love Sourcing, Hate Listing?",
     "description": "The sourcing-to-listing gap kills more reselling businesses than bad stock picks. Warning signs of burnout and practical ways to fix it.",
@@ -507,6 +531,12 @@
     "url": "/blog/reselling-spreadsheet-template-uk.html",
     "title": "Free Reselling Spreadsheet Template UK (Google Sheets + Excel)",
     "description": "Free UK reselling spreadsheet template. Exact column layout, profit formulas, trip expense tracking. Google Sheets and Excel compatible.",
+    "type": "post"
+  },
+  {
+    "url": "/blog/restore-cast-iron-pan-to-resell.html",
+    "title": "How to Restore a Rusty Cast Iron Pan (and Flip It)",
+    "description": "Rusty cast iron is a reliable flip. How to check the markings first, strip gunk and rust safely, re-season, and spot vintage Griswold, Wagner and Le Creuset worth real money.",
     "type": "post"
   },
   {
