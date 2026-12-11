@@ -1,4 +1,5 @@
-const visitorSource = new URLSearchParams(location.search).get('utm_source');
+const visitorSource = new URLSearchParams(location.search).get('utm_source')
+    ?? new URLSearchParams(location.hash.slice(1)).get('utm_source');
 
 if (visitorSource) {
     const referrerEncodedSource = encodeURIComponent(encodeURIComponent(visitorSource));
@@ -16,5 +17,9 @@ if (visitorSource) {
 
     for (const trackedLink of document.querySelectorAll('[data-goatcounter-click]')) {
         trackedLink.dataset.goatcounterReferrer = visitorSource;
+    }
+
+    for (const getTheAppLink of document.querySelectorAll('a[href$="/get-the-app.html"]')) {
+        getTheAppLink.hash = 'utm_source=' + encodeURIComponent(visitorSource);
     }
 }
