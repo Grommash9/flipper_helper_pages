@@ -349,6 +349,10 @@ section#history{padding-top:0}
   letter-spacing:.14em;text-transform:uppercase;color:var(--ink-45);min-width:82px;
 }
 .letter-picker-buttons{display:flex;gap:8px;flex-wrap:wrap;flex:1}
+@media(max-width:600px){
+  .letter-picker-row{flex-direction:column;align-items:flex-start;gap:8px}
+  .letter-picker-label{min-width:0}
+}
 /* VARIATION of .filters button (§6.4): same interactive-pill semantics — blue when
    selected, periwinkle never — but a 12px control radius instead of 999px, because
    the label is a single glyph the reader compares against a punch. It has to read
@@ -395,7 +399,7 @@ section#history{padding-top:0}
   width:60px;height:60px;background:var(--plate);border-radius:var(--radius-sm);
   display:flex;align-items:center;justify-content:center;
 }
-.letter-card-img img{max-width:100%;max-height:100%;image-rendering:-webkit-optimize-contrast}
+.letter-card-img img{max-width:100%;max-height:100%}
 .letter-card-year{
   font-family:var(--font-mono);font-size:var(--fs-sm);font-weight:600;color:var(--ink);
   line-height:1.2;font-variant-numeric:tabular-nums;
@@ -439,7 +443,7 @@ section#history{padding-top:0}
 .img-lightbox[hidden]{display:none}
 .img-lightbox img{
   background:var(--plate);padding:24px;border-radius:var(--radius-lg);
-  max-width:min(90vw,520px);max-height:90vh;image-rendering:-webkit-optimize-contrast;
+  max-width:min(90vw,520px);max-height:90vh;
 }
 .img-lightbox-caption{
   position:absolute;bottom:20px;left:50%;transform:translateX(-50%);
@@ -463,16 +467,44 @@ section#history{padding-top:0}
           FlipperHelper
         </a>
         <div class="nav-links">
+            <button type="button" class="nav-burger" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu"><span></span></button>
+            <div class="nav-menu" id="nav-menu">
             <a href="/tools/">Free tools</a>
             <a href="/compare/">Compare</a>
             <a href="/#workbench">What's next</a>
             <a href="/blog/">Blog</a>
             <a href="/faq.html">FAQ</a>
             <a href="/about.html">About</a>
+            </div>
             <a class="btn btn-primary" href="/#get">Get the App</a>
         </div>
       </div>
     </nav>
+<script>
+(function(){
+  var burger = document.querySelector('.nav-burger');
+  var menu = document.getElementById('nav-menu');
+  if (!burger || !menu) return;
+  function closeMenu(){
+    menu.classList.remove('open');
+    burger.setAttribute('aria-expanded','false');
+  }
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.addEventListener('click', function(e){
+    if (e.target.closest('a')) closeMenu();
+  });
+  document.addEventListener('click', function(e){
+    if (!menu.contains(e.target) && !burger.contains(e.target)) closeMenu();
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape') closeMenu();
+  });
+})();
+</script>
+
 
     <main id="main">
 
@@ -584,8 +616,8 @@ ${siblingLinks(c.slug)}
       <h2 id="final-title">Track silver flips with FlipperHelper</h2>
       <p>If you flip silver, FlipperHelper logs each piece with photos, tracks listings across eBay, Vinted, and 20 other platforms, and shows real profit per item after every expense. Free on the App Store.</p>
       <div class="store-row">
-        <a data-goatcounter-click="app-store:/tools/silver-hallmarks-${c.slug}.html" class="btn btn-primary" href="https://apps.apple.com/app/apple-store/id6759716745?pt=128590278&amp;ct=web-tools&amp;mt=8" target="_blank" rel="noopener">Download FlipperHelper Free on the App Store</a>
-        <a class="btn btn-primary" href="https://flipperhelper.app/get-the-app.html" target="_blank" rel="noopener">Download from Google Play</a>
+        <a data-goatcounter-click="app-store:/tools/silver-hallmarks-${c.slug}.html" class="btn btn-primary" href="https://apps.apple.com/app/apple-store/id6759716745?pt=128590278&amp;ct=web-tools&amp;mt=8" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="17" height="17"><path d="M16.4 12.9c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.6.9-.7 0-1.9-.9-3.1-.8-1.6 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.7 0 0-2.4-.9-2.3-3.7zM14.2 5.9c.6-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.2-.6 2.8-1.4z"/></svg>Download FlipperHelper Free on the App Store</a>
+        <a class="btn btn-primary" href="https://flipperhelper.app/get-the-app.html" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="17" height="17"><path d="M3.6 2.3c-.3.3-.5.8-.5 1.4v16.6c0 .6.2 1.1.5 1.4l.1.1 9.3-9.3v-.2L3.6 2.3zM16.2 15.6l-3.1-3.1v-.2l3.1-3.1.1.1 3.7 2.1c1 .6 1 1.6 0 2.2l-3.8 2zM15.9 15.9l-3.2-3.2-9.1 9.1c.3.4.9.4 1.5.1l10.8-6M15.9 8.1L5.1 2c-.6-.3-1.2-.3-1.5.1l9.1 9.1 3.2-3.1z"/></svg>Download from Google Play</a>
       </div>
     </div>
   </section>
