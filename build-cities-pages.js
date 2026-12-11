@@ -149,7 +149,8 @@ function dateLetterChartHTML(officeData, cityName) {
 
 function pageHTML(c) {
     const url = `https://flipperhelper.app/tools/silver-hallmarks-${c.slug}.html`;
-    const title = `${c.name} Silver Hallmarks & Maker's Marks | FlipperHelper`;
+    const socialTitle = `${c.name} Silver Hallmarks & Maker's Marks`;
+    const title = `${socialTitle} | FlipperHelper`;
     const desc = metaDesc(c);
     const officeData = loadOfficeCycles(c.slug);
     const cycleCount = officeData ? officeData.cycles.length : 0;
@@ -231,14 +232,14 @@ function pageHTML(c) {
     <link rel="stylesheet" href="/landing.css">
     <link rel="canonical" href="${url}">
     <meta property="og:type" content="article">
-    <meta property="og:title" content="${esc(c.name)} silver hallmarks — ${esc(c.mark_name)}">
+    <meta property="og:title" content="${esc(socialTitle)}">
     <meta property="og:description" content="${esc(desc)}">
     <meta property="og:url" content="${url}">
     <meta property="og:image" content="https://flipperhelper.app/logo_FH.png">
     <meta property="og:site_name" content="FlipperHelper">
     <meta property="og:locale" content="en_GB">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="${esc(c.name)} Silver Hallmarks">
+    <meta name="twitter:title" content="${esc(socialTitle)}">
     <meta name="twitter:description" content="${esc(desc)}">
     <meta name="twitter:image" content="https://flipperhelper.app/logo_FH.png">
     <script type="application/ld+json">${JSON.stringify(breadcrumbs, null, 2)}</script>
