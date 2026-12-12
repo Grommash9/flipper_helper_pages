@@ -518,13 +518,23 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--action);outline-off
   font-size:var(--fs-sm);color:var(--ink-66);font-variant-numeric:tabular-nums;
 }
 .calc-line:last-child{border-bottom:none}
+.calc-line span:last-child{white-space:nowrap}
 .calc-line.calc-total{
   font-weight:600;color:var(--ink);
   border-bottom:none;border-top:1px dashed var(--line-strong);margin-top:4px;padding-top:12px;
 }
 .calc-line.calc-profit{font-size:var(--fs-base);font-weight:700;color:#1FA234}
 .calc-line.calc-loss{font-size:var(--fs-base);font-weight:700;color:var(--loss)}
-.calc-note{font-family:var(--font-mono);font-size:var(--fs-2xs);color:var(--ink-45);margin-top:8px}
+.calc-summary{margin:22px 0 0;font-weight:600;color:var(--ink)}
+.calc-answer{margin:6px 0 0;font-size:var(--fs-sm);color:var(--ink-66)}
+.calc-answer strong{color:var(--ink)}
+.calc-share-row{
+  display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:18px 0 0;
+  font-family:var(--font-mono);font-size:var(--fs-2xs);color:var(--ink-45);
+}
+.btn-ghost{background:var(--card);color:var(--ink);border-color:var(--line-strong);box-shadow:var(--neu-soft)}
+.btn-ghost:hover{border-color:var(--action);color:var(--action)}
+.is-private .business-only{display:none}
 
 /* Three-column footer — Follow moves into the brand block.
    Link columns are content-sized and spread with space-between, so the last one

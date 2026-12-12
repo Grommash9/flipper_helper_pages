@@ -513,10 +513,10 @@
     <priority>0.65</priority>
   </url>
 
-  <!-- intent: "Free eBay fee calculator for UK sellers. Enter your sale price and category to see exact fees, net revenue, and profit. Updated for February 2026 changes." -->
+  <!-- intent: "Free eBay UK fee calculator for private and business sellers. Every category rate, the per-order fee, Promoted Listings, international fees and VAT, with profit, margin, ROI and the break-even price. Rates checked in December 2026." -->
   <url>
     <loc>https://flipperhelper.app/blog/ebay-fee-calculator-uk.html</loc>
-    <lastmod>2026-04-25</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.65</priority>
   </url>
@@ -524,7 +524,7 @@
   <!-- intent: "Complete eBay UK selling fees breakdown for 2026. Private sellers now sell free. Business final value fees by category and what changed in February." -->
   <url>
     <loc>https://flipperhelper.app/blog/ebay-selling-fees-uk-2026.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.65</priority>
   </url>
