@@ -258,6 +258,12 @@
     "type": "post"
   },
   {
+    "url": "/blog/ebay-fee-calculator-us.html",
+    "title": "US eBay fee calculator: fees and profit",
+    "description": "Free US eBay fee calculator with category rates, sales tax, the per-order fee and Promoted Listings. See what you receive, your profit and break-even price.",
+    "type": "post"
+  },
+  {
     "url": "/blog/ebay-international-shipping.html",
     "title": "eBay International Shipping: Opt Out and Exclusions",
     "description": "eBay International Shipping for UK sellers: post to a UK hub and eBay does the rest. How to check if you are enrolled, opt out, or override exclusions.",
@@ -273,6 +279,12 @@
     "url": "/blog/ebay-selling-fees-uk-2026.html",
     "title": "eBay selling fees UK: free for private sellers",
     "description": "How much does eBay charge to sell? Private sellers pay no final value fee. Business sellers pay 9.9% to 12.9% in most categories, plus 30 or 40 pence an order.",
+    "type": "post"
+  },
+  {
+    "url": "/blog/ebay-selling-fees-us.html",
+    "title": "eBay fees US: selling fees by category",
+    "description": "eBay fees in the US: 13.6% of the total sale in most categories, plus $0.40 per order. See every category rate, listing fees and Store fees.",
     "type": "post"
   },
   {

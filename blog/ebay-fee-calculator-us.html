@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="apple-itunes-app" content="app-id=6759716745">
+<title>US eBay fee calculator: fees and profit | FlipperHelper</title>
+<meta name="description" content="Free US eBay fee calculator with category rates, sales tax, the per-order fee and Promoted Listings. See what you receive, your profit and break-even price.">
+<link rel="icon" type="image/svg+xml" href="../logo_FH.svg">
+<link rel="canonical" href="https://flipperhelper.app/blog/ebay-fee-calculator-us.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,400;8..144,500;8..144,600;8..144,700;8..144,800&family=Roboto+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<meta property="og:type" content="article">
+<meta property="og:title" content="US eBay fee calculator: fees and profit">
+<meta property="og:description" content="eBay US category rates, sales tax, the per-order fee and Promoted Listings. See your fees, profit and break-even price.">
+<meta property="og:url" content="https://flipperhelper.app/blog/ebay-fee-calculator-us.html">
+<meta property="og:image" content="https://flipperhelper.app/logo_FH.png">
+<meta property="og:site_name" content="FlipperHelper">
+<meta property="og:locale" content="en_US">
+<meta property="article:published_time" content="2026-12-12">
+<meta property="article:author" content="Oleksandr Prudnikov">
+<meta property="article:section" content="Tools">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="US eBay fee calculator: fees and profit">
+<meta name="twitter:description" content="eBay US fees, profit and break-even price. Rates checked in December 2026.">
+<meta name="twitter:image" content="https://flipperhelper.app/logo_FH.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://flipperhelper.app/"},
+    {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://flipperhelper.app/blog/"},
+    {"@type": "ListItem", "position": 3, "name": "US eBay fee calculator", "item": "https://flipperhelper.app/blog/ebay-fee-calculator-us.html"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "US eBay fee calculator: fees, profit and break-even price",
+  "description": "Free US eBay fee calculator with category rates, sales tax, the per-order fee and Promoted Listings, with profit and break-even price.",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "author": {
+    "@type": "Person",
+    "name": "Oleksandr Prudnikov",
+    "description": "Developer of FlipperHelper, a profit-tracking app for resellers",
+    "url": "https://flipperhelper.app/"
+  },
+  "publisher": {"@type": "Person", "name": "Oleksandr Prudnikov"},
+  "mainEntityOfPage": "https://flipperhelper.app/blog/ebay-fee-calculator-us.html"
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "US eBay fee calculator",
+ "url": "https://flipperhelper.app/blog/ebay-fee-calculator-us.html",
+ "applicationCategory": "BusinessApplication",
+ "operatingSystem": "Any",
+ "browserRequirements": "Requires JavaScript",
+ "isAccessibleForFree": true,
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ },
+ "author": {
+  "@type": "Person",
+  "name": "Oleksandr Prudnikov"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "How much does eBay take from a sale in the US?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "In most categories, eBay takes 13.6% of the total amount of the sale up to $7,500, plus $0.40 per order. The total includes the item price, shipping and sales tax. On a $25 item with $5 shipping and 6% sales tax, the fee is $4.72. That is 15.7% of the $30 you charge."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I calculate eBay fees?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Add the item price, the shipping the buyer pays and the sales tax. Multiply this total by the category rate. Then add the per-order fee: $0.30 on orders of $10 or less, $0.40 on orders over $10. If you use Promoted Listings, add your ad rate as a percentage of the same total."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does eBay charge fees on shipping and sales tax?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. eBay charges the final value fee on the total amount of the sale. eBay says this total includes the item price, handling, shipping, sales tax and any other applicable fees. If you offer free domestic shipping, eBay charges no final value fee on shipping."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is the eBay per-order fee?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It is the fixed part of the final value fee: $0.30 on orders of $10 or less and $0.40 on orders over $10. Athletic shoes with a total sale of $150 or more pay no per-order fee."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does eBay charge payment processing fees?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. eBay says you pay one final value fee when your item sells, with no third-party payment processing fees."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do Promoted Listings fees work?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "With the general campaign strategy, you pay your ad rate when the item sells within 30 days of a click on your ad. You choose a rate from 2% to 100%. eBay charges it on the total sale amount, which includes shipping and taxes."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do eBay Store subscribers pay lower fees?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Basic, Premium, Anchor and Enterprise Store subscribers pay lower rates in many categories. In Antiques, Baby, Crafts and Home and Garden, it is 12.7% up to $2,500, then 2.35%. A Starter Store pays the same rates as no Store. This calculator uses the rates for no Store or a Starter Store."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What price do I need to charge on eBay to make a profit?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Enter what you paid for the item, your shipping cost and any other costs. The calculator then shows the break-even price. Enter a target profit to see the price to list at. At that item price or higher, your profit after all fees is at least the target."
+   }
+  }
+ ]
+}
+</script>
+
+<link rel="stylesheet" href="article.css">
+<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ======================= NAV ======================= -->
+<nav class="nav" aria-label="Main">
+  <div class="nav-inner">
+    <a class="brand" href="/">
+      <svg class="fh-logo" viewBox="0 0 400 420" xmlns="http://www.w3.org/2000/svg" fill="currentColor" aria-hidden="true"><path d="M165.114 18.1H384L375.193 62.6817H201.204C184.22 62.6817 153.27 76.778 146.901 110.745C140.533 144.712 132.273 187.935 132.273 187.935H165.114L156.622 226.148H124.35L92.6553 385.368H25L84.4422 96.6487C97.1547 46.3552 118.409 18.1 165.114 18.1Z"/><path d="M213.959 85.1461L152.374 385.369H186.341C186.341 385.369 206.367 289.56 218.211 226.552C221.29 212.458 223.055 201.637 226.135 187.543C231.938 154.381 247.467 85.1461 247.467 85.1461H213.959Z"/><path d="M281.873 187.935C245.783 183.69 226.135 187.543 226.135 187.543C223.055 201.637 221.29 212.458 218.211 226.552C232.897 226.552 254.781 226.552 254.781 226.552C272.918 227.275 273.093 239.398 266.362 267.389L243.66 385.369H309.471C309.471 385.369 328.577 289.836 332.823 260.115C337.069 230.394 317.963 192.181 281.873 187.935Z"/></svg>
+      FlipperHelper
+    </a>
+    <div class="nav-links">
+        <button type="button" class="nav-burger" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu"><span></span></button>
+        <div class="nav-menu" id="nav-menu">
+        <a href="/tools/">Free tools</a>
+        <a href="/compare/">Compare</a>
+        <a href="/#workbench">What's next</a>
+        <a href="/blog/" aria-current="page">Blog</a>
+        <a href="/faq.html">FAQ</a>
+        <a href="/about.html">About</a>
+        </div>
+        <a data-goatcounter-click="nav-get-app:/blog/ebay-fee-calculator-us.html" class="btn btn-primary" href="#get-app">Get the App</a>
+    </div>
+  </div>
+</nav>
+<script>
+(function(){
+  var burger = document.querySelector('.nav-burger');
+  var menu = document.getElementById('nav-menu');
+  if (!burger || !menu) return;
+  function closeMenu(){
+    menu.classList.remove('open');
+    burger.setAttribute('aria-expanded','false');
+  }
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.addEventListener('click', function(e){
+    if (e.target.closest('a')) closeMenu();
+  });
+  document.addEventListener('click', function(e){
+    if (!menu.contains(e.target) && !burger.contains(e.target)) closeMenu();
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape') closeMenu();
+  });
+})();
+</script>
+
+
+<!-- ======================= ARTICLE ======================= -->
+<main class="post" id="main">
+  <div class="wrap">
+    <article>
+
+            <a href="./" class="post-back">&larr; Back to Blog</a>
+            <p class="post-updated">Last updated: 12 December 2026</p>
+            <h1>US eBay fee calculator</h1>
+            <div class="post-meta">
+                <span class="art-date">12 December 2026</span>
+                <span class="art-tag">Tools</span>
+            </div>
+
+            <section>
+                <p>Enter your item price and shipping to see what eBay takes, what you receive and your profit. This eBay calculator uses the eBay US rates for sellers with no Store or a Starter Store. It covers category rates, the per-order fee, sales tax, Promoted Listings and the international fee. It also shows the price you must charge to break even or to reach a target profit.</p>
+                <p class="cite">Rates checked on 12 December 2026 against eBay US help pages: <a href="https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822" target="_blank" rel="noopener">Selling fees</a> and <a href="https://www.ebay.com/help/selling/selling-fees/store-fees?id=4809" target="_blank" rel="noopener">Store selling fees</a>.</p>
+            </section>
+
+      <hr class="tear">
+
+      <section>
+                <form id="feeCalculator" class="calc-container" novalidate>
+                    <div class="calc-row">
+                        <div class="calc-field">
+                            <label for="category">Category</label>
+                            <select id="category" name="category"></select>
+                        </div>
+                    </div>
+                    <div class="calc-row">
+                        <div class="calc-field">
+                            <label for="price">Item price ($)</label>
+                            <input type="number" id="price" name="price" value="25.00" min="0" step="0.01" inputmode="decimal">
+                        </div>
+                        <div class="calc-field">
+                            <label for="shipping">Shipping the buyer pays ($)</label>
+                            <input type="number" id="shipping" name="shipping" value="5.00" min="0" step="0.01" inputmode="decimal">
+                        </div>
+                    </div>
+                    <div class="calc-row">
+                        <div class="calc-field">
+                            <label for="tax">Buyer&rsquo;s sales tax rate (%)</label>
+                            <input type="number" id="tax" name="tax" value="6" min="0" max="100" step="0.01" inputmode="decimal">
+                        </div>
+                        <div class="calc-field">
+                            <label for="buyer">Buyer&rsquo;s address</label>
+                            <select id="buyer" name="buyer">
+                                <option value="us" selected>In the US</option>
+                                <option value="outsideUs">Outside the US, you ship it</option>
+                                <option value="internationalShipping">Outside the US, with eBay International Shipping</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="calc-row">
+                        <div class="calc-field">
+                            <label for="ad">Promoted Listings ad rate (%)</label>
+                            <input type="number" id="ad" name="ad" value="0" min="0" max="100" step="0.1" inputmode="decimal">
+                        </div>
+                        <div class="calc-field">
+                            <label for="level">Seller level</label>
+                            <select id="level" name="level">
+                                <option value="standard" selected>Above Standard or Top Rated (standard fees)</option>
+                                <option value="belowStandard">Below Standard (+6% of the sale)</option>
+                                <option value="belowStandardFourMonths">Below Standard for 4+ months (+7% of the sale)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <p class="calc-section-label">Your costs, for the profit</p>
+                    <div class="calc-row">
+                        <div class="calc-field">
+                            <label for="cost">What you paid for the item ($)</label>
+                            <input type="number" id="cost" name="cost" value="5.00" min="0" step="0.01" inputmode="decimal">
+                        </div>
+                        <div class="calc-field">
+                            <label for="shippingcost">Your shipping cost ($)</label>
+                            <input type="number" id="shippingcost" name="shippingcost" value="4.50" min="0" step="0.01" inputmode="decimal">
+                        </div>
+                    </div>
+                    <div class="calc-row">
+                        <div class="calc-field">
+                            <label for="other">Packaging and other costs ($)</label>
+                            <input type="number" id="other" name="other" value="0" min="0" step="0.01" inputmode="decimal">
+                        </div>
+                        <div class="calc-field">
+                            <label for="target">Target profit ($, optional)</label>
+                            <input type="number" id="target" name="target" min="0" step="0.01" inputmode="decimal" placeholder="10.00">
+                        </div>
+                    </div>
+
+                    <p class="calc-summary" id="calcSummary" aria-live="polite"></p>
+                    <div id="resultsSection"></div>
+                    <p class="calc-share-row">
+                        <button type="button" class="btn btn-ghost" id="shareLink">Copy a link to this calculation</button>
+                        <span id="shareStatus" role="status"></span>
+                    </p>
+                </form>
+                <noscript><p class="private-note">The calculator needs JavaScript. The worked examples below show the fees for common sales.</p></noscript>
+            </section>
+
+      <hr class="tear">
+
+      <section>
+                <h2>eBay fee examples for US sellers</h2>
+                <p>These examples use the calculator above with standard fees, a US buyer and 6% sales tax. eBay uses 6% sales tax in the examples on its own fee page.</p>
+                <div class="cmp-wrap" tabindex="0" role="region" aria-label="eBay fee examples, horizontally scrollable">
+                <table class="cmp">
+                    <thead>
+                        <tr><th>Item</th><th>Price + shipping</th><th>eBay fees</th><th>Share of price + shipping</th><th>You receive</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr data-category="most" data-price="25" data-shipping="5" data-tax="6"><td>Clothing (most categories)</td><td>$25.00 + $5.00</td><td>$4.72</td><td>15.7%</td><td>$25.28</td></tr>
+                        <tr data-category="books-movies-music" data-price="8" data-shipping="4" data-tax="6"><td>Paperback book</td><td>$8.00 + $4.00</td><td>$2.35</td><td>19.6%</td><td>$9.65</td></tr>
+                        <tr data-category="coins-cards-comics" data-price="8" data-shipping="1" data-tax="6"><td>Trading card ($0.30 order fee)</td><td>$8.00 + $1.00</td><td>$1.56</td><td>17.3%</td><td>$7.44</td></tr>
+                        <tr data-category="athletic-shoes" data-price="180" data-shipping="0" data-tax="6"><td>Athletic shoes</td><td>$180.00 + free shipping</td><td>$15.26</td><td>8.5%</td><td>$164.74</td></tr>
+                        <tr data-category="watches" data-price="1200" data-shipping="0" data-tax="6"><td>Watch</td><td>$1,200.00 + free shipping</td><td>$168.08</td><td>14.0%</td><td>$1,031.92</td></tr>
+                        <tr data-category="womens-bags" data-price="2500" data-shipping="0" data-tax="6"><td>Designer handbag</td><td>$2,500.00 + free shipping</td><td>$238.90</td><td>9.6%</td><td>$2,261.10</td></tr>
+                    </tbody>
+                </table>
+                </div>
+                <p>The fixed per-order fee makes the share bigger on small orders. The book pays 15.3% and a $0.40 order fee, so eBay takes almost a fifth of what the buyer pays you. The trading card pays only $0.30, because its total sale is $10 or less. Athletic shoes with a total sale of $150 or more pay 8% and no order fee. The handbag sale is over $2,000, so the whole sale pays 9%.</p>
+            </section>
+
+      <hr class="tear">
+
+      <section>
+                <h2>How the eBay fees calculator works</h2>
+                <p>eBay charges a final value fee when your item sells. It has two parts: a percentage of the total amount of the sale and a fixed per-order fee. These are the fees the calculator adds up:</p>
+                <ul>
+                    <li><strong>Final value fee percentage:</strong> 13.6% of the total sale up to $7,500 in most categories, then 2.35% of the part over $7,500</li>
+                    <li><strong>Other category rates:</strong> 15.3% for books, movies and music, 13.25% for coins and trading cards, and 6.7% for guitars</li>
+                    <li><strong>Watches:</strong> 15% up to $1,000, 6.5% from $1,000 to $7,500 and 3% above</li>
+                    <li><strong>Rates for the whole sale:</strong> women&rsquo;s bags pay 15%, or 9% when the sale is over $2,000, and jewelry pays 15%, or 9% over $5,000</li>
+                    <li><strong>Per-order fee:</strong> $0.30 on orders of $10 or less and $0.40 on orders over $10</li>
+                    <li><strong>International fee:</strong> 1.65% of the total sale when the buyer is outside the US, with no fee when you use eBay International Shipping</li>
+                    <li><strong>Promoted Listings:</strong> your ad rate as a percentage of the total sale when the item sells within 30 days of a click on your ad</li>
+                    <li><strong>Below Standard sellers:</strong> an extra 6% of the total sale, or 7% after four months in a row</li>
+                </ul>
+                <p>The total amount of the sale includes the item price, handling, shipping, sales tax and any other applicable fees. If you offer free domestic shipping, eBay charges no final value fee on shipping. For listing fees and Store subscriptions, see our <a href="ebay-selling-fees-us.html">guide to eBay selling fees in the US</a>.</p>
+                <p>With eBay International Shipping, eBay charges the fee on shipping at your cost to ship the item to the eBay shipping center in the US. Enter that cost as the shipping. The default 6% sales tax is for a US buyer. For a buyer outside the US, enter the tax that the buyer pays, if you know it.</p>
+                <p class="cite">Sources: <a href="https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822" target="_blank" rel="noopener">eBay, Selling fees</a>; <a href="https://www.ebay.com/help/selling/selling-fees/store-fees?id=4809" target="_blank" rel="noopener">eBay, Store selling fees</a>; <a href="https://www.ebay.com/help/selling/ebay-advertising/promoted-listings/general-campaign-strategy?id=4164" target="_blank" rel="noopener">eBay, General campaign strategy</a>.</p>
+            </section>
+
+      <hr class="tear">
+
+      <section>
+                <h2>Sales tax: eBay charges its fee on it too</h2>
+                <p>The buyer pays sales tax, but eBay charges the final value fee on the total that includes it. Tax rates depend on where the buyer lives, so enter the rate for your typical buyer. The default is 6%, the rate eBay uses in its own examples.</p>
+                <p>The sales tax is not part of your payout. In eBay&rsquo;s example, a $400 item with 6% sales tax is a $424 sale. The fee is 13.6% of $424 plus $0.40, which is $58.06. The calculator gives the same result.</p>
+            </section>
+
+      <hr class="tear">
+
+      <section>
+                <h2>Use it as an eBay profit calculator</h2>
+                <p>Enter what you paid for the item, your shipping cost and your packaging costs. The calculator then shows your profit, your margin and your return on the item cost. It also shows the break-even price: the lowest item price at which you lose no money.</p>
+                <p>Enter a target profit to see the price to list at. At that item price or higher, your profit after all fees is at least the target. Orders of $10 or less pay a lower per-order fee, so a slightly lower price can also work. Enter it as the item price to check.</p>
+            </section>
+
+      <hr class="tear">
+
+      <section>
+                <h2>What the calculator does not include</h2>
+                <p>The calculator leaves out these fees and rules:</p>
+                <ul>
+                    <li>Insertion fees after your 250 free listings a month, and optional listing upgrades</li>
+                    <li>Store subscriptions and the lower rates for Basic, Premium, Anchor and Enterprise Stores</li>
+                    <li>The extra 5% (6% after four months) for a &ldquo;Very High&rdquo; rate of &ldquo;item not as described&rdquo; return requests</li>
+                    <li>The $20 dispute fee when you are found responsible for a chargeback</li>
+                    <li>The 3.25% currency conversion charge when you sell on another eBay site</li>
+                    <li>NFTs, heavy equipment and eBay Motors vehicles, which have their own rates</li>
+                    <li>States that tax the item but not the shipping, because the calculator adds the tax rate to both</li>
+                </ul>
+            </section>
+
+      <hr class="tear">
+
+      <section>
+                <h2>Frequently asked questions</h2>
+
+                <div class="faq-item">
+                    <h3>How much does eBay take from a sale in the US?</h3>
+                    <p>In most categories, eBay takes 13.6% of the total amount of the sale up to $7,500, plus $0.40 per order. The total includes the item price, shipping and sales tax. On a $25 item with $5 shipping and 6% sales tax, the fee is $4.72. That is 15.7% of the $30 you charge.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>How do I calculate eBay fees?</h3>
+                    <p>Add the item price, the shipping the buyer pays and the sales tax. Multiply this total by the category rate. Then add the per-order fee: $0.30 on orders of $10 or less, $0.40 on orders over $10. If you use Promoted Listings, add your ad rate as a percentage of the same total.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Does eBay charge fees on shipping and sales tax?</h3>
+                    <p>Yes. eBay charges the final value fee on the total amount of the sale. eBay says this total includes the item price, handling, shipping, sales tax and any other applicable fees. If you offer free domestic shipping, eBay charges no final value fee on shipping.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What is the eBay per-order fee?</h3>
+                    <p>It is the fixed part of the final value fee: $0.30 on orders of $10 or less and $0.40 on orders over $10. Athletic shoes with a total sale of $150 or more pay no per-order fee.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Does eBay charge payment processing fees?</h3>
+                    <p>No. eBay says you pay one final value fee when your item sells, with no third-party payment processing fees.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>How do Promoted Listings fees work?</h3>
+                    <p>With the general campaign strategy, you pay your ad rate when the item sells within 30 days of a click on your ad. You choose a rate from 2% to 100%. eBay charges it on the total sale amount, which includes shipping and taxes.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Do eBay Store subscribers pay lower fees?</h3>
+                    <p>Basic, Premium, Anchor and Enterprise Store subscribers pay lower rates in many categories. In Antiques, Baby, Crafts and Home and Garden, it is 12.7% up to $2,500, then 2.35%. A Starter Store pays the same rates as no Store. This calculator uses the rates for no Store or a Starter Store.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What price do I need to charge on eBay to make a profit?</h3>
+                    <p>Enter what you paid for the item, your shipping cost and any other costs. The calculator then shows the break-even price. Enter a target profit to see the price to list at. At that item price or higher, your profit after all fees is at least the target.</p>
+                </div>
+            </section>
+
+      <hr class="tear">
+
+      <section>
+                <h3>About the author</h3>
+                <p><strong>Oleksandr Prudnikov</strong> builds <a data-goatcounter-click="app-store:/blog/ebay-fee-calculator-us.html" href="https://apps.apple.com/app/apple-store/id6759716745?pt=128590278&amp;ct=web-blog&amp;mt=8" target="_blank" rel="noopener">FlipperHelper</a>, a profit-tracking app for resellers. Fee data in this calculator comes from <a href="https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822" target="_blank" rel="noopener">eBay&rsquo;s official US selling fees page</a>.</p>
+            </section>
+
+      <hr class="tear">
+
+      <section>
+                <h2>Related reading</h2>
+                <p>More on eBay fees and profit:</p>
+                <ul>
+                    <li><a href="ebay-selling-fees-us.html">eBay fees in the US</a>: listing fees, Store subscriptions and every category rate</li>
+                    <li><a href="ebay-fee-calculator-uk.html">eBay fee calculator UK</a>: the same calculator for eBay UK, with VAT and private sellers</li>
+                    <li><a href="how-to-track-reselling-profits.html">How to track reselling profits</a>: fees are only one cost, and this guide shows how to track all of them</li>
+                </ul>
+            </section>
+
+      <section id="get-app" class="post-cta">
+                <h2>Calculate fees automatically for every item</h2>
+                <p>Typing numbers into a calculator works for one item. When you sell 20 items a week across eBay, Poshmark and Facebook Marketplace, you need something that tracks it all. FlipperHelper calculates your profit per item after all costs.</p>
+                <span class="store-row"><a data-goatcounter-click="app-store:/blog/ebay-fee-calculator-us.html" href="https://apps.apple.com/app/apple-store/id6759716745?pt=128590278&amp;ct=web-blog&amp;mt=8" class="btn btn-primary" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8.98-.2 1.92-.9 3.17-.8 1.5.12 2.63.72 3.38 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.11 4.04zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>Download Free on the App Store</a><a data-goatcounter-click="play-store:/blog/ebay-fee-calculator-us.html" href="https://play.google.com/store/apps/details?id=com.oprudnikov.flipperhelper&amp;referrer=utm_source%3Dflipperhelper.app%26utm_medium%3Dwebsite%26utm_campaign%3Dblog-ebay-fee-calculator-us" class="btn btn-primary" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-.59.34-1.11.84-1.35L13.69 12l-9.85 9.85c-.5-.25-.84-.76-.84-1.35zm13.81-5.38L6.05 21.34l8.49-8.49 2.27 2.27zm3.35-4.31c.34.27.59.68.59 1.19s-.22.9-.57 1.18l-2.29 1.32-2.5-2.5 2.5-2.5 2.27 1.31zM6.05 2.66l10.76 6.22-2.27 2.27-8.49-8.49z"/></svg>Get it Free on Google Play</a></span>
+            </section>
+
+
+    </article>
+  </div>
+</main>
+
+<!-- ======================= FOOTER ======================= -->
+<footer class="ft-c3">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-left foot-col">
+        <a class="brand" href="/" style="font-size:1rem"><svg class="fh-logo" viewBox="0 0 400 420" xmlns="http://www.w3.org/2000/svg" fill="currentColor" aria-hidden="true"><path d="M165.114 18.1H384L375.193 62.6817H201.204C184.22 62.6817 153.27 76.778 146.901 110.745C140.533 144.712 132.273 187.935 132.273 187.935H165.114L156.622 226.148H124.35L92.6553 385.368H25L84.4422 96.6487C97.1547 46.3552 118.409 18.1 165.114 18.1Z"/><path d="M213.959 85.1461L152.374 385.369H186.341C186.341 385.369 206.367 289.56 218.211 226.552C221.29 212.458 223.055 201.637 226.135 187.543C231.938 154.381 247.467 85.1461 247.467 85.1461H213.959Z"/><path d="M281.873 187.935C245.783 183.69 226.135 187.543 226.135 187.543C223.055 201.637 221.29 212.458 218.211 226.552C232.897 226.552 254.781 226.552 254.781 226.552C272.918 227.275 273.093 239.398 266.362 267.389L243.66 385.369H309.471C309.471 385.369 328.577 289.836 332.823 260.115C337.069 230.394 317.963 192.181 281.873 187.935Z"/></svg>FlipperHelper</a>
+        <p>The inventory &amp; profit tracker for resellers who source in person. Built at the car boot in London.</p>
+        <h4>Follow</h4>
+        <nav class="row-nav" aria-label="Footer — follow">
+          <a href="https://www.instagram.com/flipperhelper"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg>Instagram</a>
+          <a href="https://www.reddit.com/r/flipperhelper/"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="14" rx="8" ry="5.5"/><circle cx="9" cy="13.4" r=".9" fill="currentColor" stroke="none"/><circle cx="15" cy="13.4" r=".9" fill="currentColor" stroke="none"/><path d="M9.5 16.3c1.6 1 3.4 1 5 0"/><path d="M12 8.5l1-4 3.5 1"/><circle cx="17.3" cy="5.2" r="1.1"/></svg>Reddit</a>
+        </nav>
+      </div>
+      <div class="foot-col">
+        <h4>Product</h4>
+        <nav aria-label="Footer — product">
+          <a href="/flipperhelper-pricing.html">Pricing</a>
+          <a href="/tools/">Free tools</a>
+          <a href="/compare/">Compare apps</a>
+          <a href="/changelog.html">Changelog</a>
+          <a href="/sources.html">Supported platforms</a>
+        </nav>
+      </div>
+      <div class="foot-col">
+        <h4>Company</h4>
+        <nav aria-label="Footer — company">
+          <a href="/about.html">About</a>
+          <a href="/blog/">Blog</a>
+          <a href="/press/">Press kit</a>
+          <a href="/is-flipperhelper-legit.html">Is FlipperHelper legit?</a>
+          <a href="/flipperhelper-review.html">Review</a>
+        </nav>
+      </div>
+      <div class="foot-col">
+        <h4>Help &amp; legal</h4>
+        <nav aria-label="Footer — help and legal">
+          <a href="mailto:support@flipperhelper.app">Support</a>
+          <a href="/faq.html">FAQ</a>
+          <a href="/privacy.html">Privacy</a>
+          <a href="/terms.html">Terms</a>
+        </nav>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>Community at <a href="https://www.reddit.com/r/flipperhelper/">r/flipperhelper</a></span>
+      <span>© 2025–2026 Oleksandr Prudnikov. Built for Valentina — and every reseller up before dawn.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="ebay-fee-calculator-us.js?v=1" defer></script>
+<script data-goatcounter="https://grommash9.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="/store-link-source.js"></script>
+</body>
+</html>
