@@ -13,7 +13,7 @@
   <!-- intent: "What is FlipperHelper? What does it do? Is it free? Who makes it?" -->
   <url>
     <loc>https://flipperhelper.app/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -21,7 +21,7 @@
   <!-- intent: "How does FlipperHelper work? What platforms? Offline? Multi-currency? Pricing? Privacy?" -->
   <url>
     <loc>https://flipperhelper.app/faq.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
   </url>
@@ -29,7 +29,7 @@
   <!-- intent: "Is FlipperHelper legit? Real app, real developer, no ads, no data harvesting. Verifiable via App Store, GitHub, public changelog." -->
   <url>
     <loc>https://flipperhelper.app/is-flipperhelper-legit.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -37,7 +37,7 @@
   <!-- intent: "FlipperHelper review: honest assessment from the developer. What works, what doesn't, who it's for, who it's not, where to find third-party reviews." -->
   <url>
     <loc>https://flipperhelper.app/flipperhelper-review.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -45,7 +45,7 @@
   <!-- intent: "FlipperHelper alternatives: Flippd, Vendoo, Google Sheets, Notion, pen and paper. Tracker vs cross-lister. When each option is the right call." -->
   <url>
     <loc>https://flipperhelper.app/flipperhelper-alternatives.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -53,7 +53,7 @@
   <!-- intent: "FlipperHelper pricing: the app is free, with no ads, and needs a free account. FlipperHelper Pro is an optional subscription (sync between devices, teams of two, eBay sync, web portal) with the first month free. Existing free features stay free." -->
   <url>
     <loc>https://flipperhelper.app/flipperhelper-pricing.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -61,7 +61,7 @@
   <!-- intent: "FlipperHelper vs Flippd: tracker-vs-tracker comparison. both multi-platform, paid vs free, price research vs offline-first." -->
   <url>
     <loc>https://flipperhelper.app/compare/flipperhelper-vs-flippd.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -69,7 +69,7 @@
   <!-- intent: "FlipperHelper vs Vendoo: tracker vs cross-lister. Different problems — am I making money vs how do I list faster. Many resellers use one of each." -->
   <url>
     <loc>https://flipperhelper.app/compare/flipperhelper-vs-vendoo.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -85,7 +85,7 @@
   <!-- intent: "What do UK silver hallmarks mean? Identify standard mark, assay office, duty mark, commemorative mark. Lion passant, leopard's head, anchor, rose, crown, three-towered castle, sterling vs Britannia, sovereign's head duty mark, date letter, what does 925 mean on silver, silver plate vs solid silver, EPNS, A1, Sheffield Plate, rare silver hallmarks, closed assay offices." -->
   <url>
     <loc>https://flipperhelper.app/tools/uk-silver-hallmarks.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -93,7 +93,7 @@
   <!-- intent: "London silver hallmarks: leopard's head town mark, history from 1300/1478, date letter chart, Goldsmiths' Hall, crowned vs uncrowned leopard, London makers marks." -->
   <url>
     <loc>https://flipperhelper.app/tools/silver-hallmarks-london.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -101,7 +101,7 @@
   <!-- intent: "Birmingham silver hallmarks: anchor town mark, Hallmarking Act 1773, Matthew Boulton, date letter chart, Birmingham makers marks." -->
   <url>
     <loc>https://flipperhelper.app/tools/silver-hallmarks-birmingham.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -109,7 +109,7 @@
   <!-- intent: "Sheffield silver hallmarks: crown 1773-1974, Yorkshire Rose 1975+, Sheffield Plate, date letter chart, Sheffield makers marks." -->
   <url>
     <loc>https://flipperhelper.app/tools/silver-hallmarks-sheffield.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -117,7 +117,7 @@
   <!-- intent: "Edinburgh silver hallmarks: three-towered castle, Thistle, Lion Rampant, Scottish silver, deacon's mark, date letter chart." -->
   <url>
     <loc>https://flipperhelper.app/tools/silver-hallmarks-edinburgh.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -125,7 +125,7 @@
   <!-- intent: "Is FlipperHelper actively maintained? How often is it updated? What testing does it have? Does it handle large inventories? 100k items, 63 Maestro E2E flows, 3,424 lines of unit tests." -->
   <url>
     <loc>https://flipperhelper.app/changelog.html</loc>
-    <lastmod>2026-04-15</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -133,7 +133,7 @@
   <!-- intent: "Best apps for resellers, how to track reselling profits, car boot sale tips, FlipperHelper vs Flippd vs Vendoo, sourcing stock from France, HMRC £1,000 trading allowance UK, offline reselling app." -->
   <url>
     <loc>https://flipperhelper.app/blog/</loc>
-    <lastmod>2026-05-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -141,7 +141,7 @@
   <!-- intent: "HMRC £1,000 trading allowance, UK reseller tax, Self-Assessment thresholds, Personal Allowance £12,570, gross vs profit, platform reporting to HMRC since January 2024, when a UK reseller becomes a business for tax purposes." -->
   <url>
     <loc>https://flipperhelper.app/blog/hmrc-1000-trading-allowance-resellers-uk.html</loc>
-    <lastmod>2026-04-15</lastmod>
+    <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -149,7 +149,7 @@
   <!-- intent: "Reseller death pile, how to clear unsold stock UK, when to write off reselling inventory, multi-listings on Facebook Marketplace and Gumtree for repeat stock, bundle slow-moving stock into lots, HMRC closing stock vs expense, 90/180/365 day review rule, prevent stock backlog." -->
   <url>
     <loc>https://flipperhelper.app/blog/death-pile-uk-resellers.html</loc>
-    <lastmod>2026-04-15</lastmod>
+    <lastmod>2026-11-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -157,7 +157,7 @@
   <!-- intent: "Why FlipperHelper works offline, car boot sale poor signal, what syncs later, why core tracking is free." -->
   <url>
     <loc>https://flipperhelper.app/blog/works-without-internet.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -165,7 +165,7 @@
   <!-- intent: "Best reselling apps 2026, free reseller tools, eBay Vinted Depop inventory tracker." -->
   <url>
     <loc>https://flipperhelper.app/blog/best-apps-for-resellers-2026.html</loc>
-    <lastmod>2026-04-03</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -173,7 +173,7 @@
   <!-- intent: "Free inventory app for resellers, no item cap, no subscription, free reseller tracker iPhone." -->
   <url>
     <loc>https://flipperhelper.app/blog/free-inventory-app-for-resellers.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -181,7 +181,7 @@
   <!-- intent: "eBay reseller app UK, eBay seller hub vs tracker, eBay fees, multi-platform reselling app for UK eBay sellers." -->
   <url>
     <loc>https://flipperhelper.app/blog/ebay-reseller-app-uk.html</loc>
-    <lastmod>2026-05-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -189,7 +189,7 @@
   <!-- intent: "App to track inventory and sales for resellers, single record from purchase to sale, real profit after fees." -->
   <url>
     <loc>https://flipperhelper.app/blog/app-to-track-inventory-and-sales.html</loc>
-    <lastmod>2026-05-02</lastmod>
+    <lastmod>2026-11-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -197,7 +197,7 @@
   <!-- intent: "How to track reselling profits — fees, transport, entry fees, multi-currency, real profit calculation." -->
   <url>
     <loc>https://flipperhelper.app/blog/how-to-track-reselling-profits.html</loc>
-    <lastmod>2026-04-03</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -213,7 +213,7 @@
   <!-- intent: "FlipperHelper vs Flippd vs Vendoo comparison, cross-listing vs tracking-only, pricing differences." -->
   <url>
     <loc>https://flipperhelper.app/blog/flipperhelper-vs-flippd-vs-vendoo.html</loc>
-    <lastmod>2026-04-03</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -221,7 +221,7 @@
   <!-- intent: "Sourcing reselling stock from France, cross-channel flips, how to bring stock back to the UK." -->
   <url>
     <loc>https://flipperhelper.app/blog/sourcing-stock-from-france.html</loc>
-    <lastmod>2026-04-06</lastmod>
+    <lastmod>2026-09-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -237,7 +237,7 @@
   <!-- intent: "UK charity shop reselling guide, how to find profitable items in charity shops, charity shop flipping tips." -->
   <url>
     <loc>https://flipperhelper.app/blog/charity-shop-reselling-uk.html</loc>
-    <lastmod>2026-04-25</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -261,7 +261,7 @@
   <!-- intent: "Flea market reselling tips, negotiating at flea markets, what sells best from flea markets." -->
   <url>
     <loc>https://flipperhelper.app/blog/flea-market-reselling-tips.html</loc>
-    <lastmod>2026-04-25</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -349,7 +349,7 @@
   <!-- intent: "Best UK online auction sites for resellers, the saleroom UK fees, easy live auction review, easy live vs the saleroom, bidspotter UK reseller, john pye auctions reseller, i-bidder review, UK auction buyer's premium, online auction fees explained, sold as seen UK auction, which UK auction site to start with." -->
   <url>
     <loc>https://flipperhelper.app/blog/best-uk-online-auction-sites-resellers.html</loc>
-    <lastmod>2026-05-01</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -388,7 +388,7 @@
   <!-- intent: "Best app to track profits from antiques fairs, antiques fair profit tracker, antiques fair reseller app, vintage market tracker app, app for tracking purchases and sales from vintage markets and vintage fairs, Newark Ardingly Sunbury entry fee tracking, antiques fair vs Flippd vs Vendoo vs Profit Prophet vs ResellTrackr." -->
   <url>
     <loc>https://flipperhelper.app/blog/antiques-fair-profit-tracker-app.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -396,7 +396,7 @@
   <!-- intent: "App to track charity shop spending and Vinted profit UK, charity shop to Vinted reseller pipeline, Vinted profit tracker for UK resellers, charity shop reselling app, FlipperHelper vs Vinta.app vs VinTracker vs Resellr vs FreshBooks, charity shop loop tracking, multiple charity shops in one trip." -->
   <url>
     <loc>https://flipperhelper.app/blog/charity-shop-vinted-tracker-app.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -404,7 +404,7 @@
   <!-- intent: "Best thrift store flipping app for iPhone, thrift store reselling app, app for thrifters who flip on eBay Poshmark Depop Mercari, Goodwill Salvation Army Savers ARC tracker, FlipperHelper vs ScoutIQ vs Profit Bandit vs Flippd vs Vendoo vs ResellIQ vs Stoqit. Works in US and UK." -->
   <url>
     <loc>https://flipperhelper.app/blog/thrift-store-flipping-app.html</loc>
-    <lastmod>2026-04-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -412,7 +412,7 @@
   <!-- intent: "Best app to track estate sale and garage sale flips, estate sale reseller app, garage sale yard sale tracker, app for resellers who source from estate sales, FlipperHelper vs ResellTrackr vs Profit Prophet vs ResellJoy vs Stoqit vs TrackBuySell. Per-sale grouping, fuel/transport tracking, multi-platform listings." -->
   <url>
     <loc>https://flipperhelper.app/blog/estate-sale-garage-sale-tracker-app.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -420,7 +420,7 @@
   <!-- intent: "App for UK small business reselling vintage furniture, vintage furniture reseller tracker, multi-currency app for France brocantes and vide-greniers, Google Sheets export for HMRC Self-Assessment, FlipperHelper vs AppSheet vs Stockist vs Google Sheets templates vs QuickBooks vs Wave. Restoration expense tracking." -->
   <url>
     <loc>https://flipperhelper.app/blog/vintage-furniture-reseller-app-uk.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -436,7 +436,7 @@
   <!-- intent: "FlipperHelper press kit — founder bio, logos, screenshots, story angles, contact." -->
   <url>
     <loc>https://flipperhelper.app/press/</loc>
-    <lastmod>2026-04-03</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -468,7 +468,7 @@
   <!-- intent: "About the developer of FlipperHelper — a free reselling tracker built for my wife's car boot business. UK-based, Ukrainian, software engineer." -->
   <url>
     <loc>https://flipperhelper.app/about.html</loc>
-    <lastmod>2026-05-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -476,7 +476,7 @@
   <!-- intent: "Side-by-side comparisons of reseller apps: FlipperHelper, Flippd, Vendoo. Tracker vs cross-lister, free vs paid, iOS vs multi-platform." -->
   <url>
     <loc>https://flipperhelper.app/compare/</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-11-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -484,7 +484,7 @@
   <!-- intent: "Free in-browser tools for resellers. UK silver hallmarks identifier and more on the way. No signup, no ads, no data harvesting." -->
   <url>
     <loc>https://flipperhelper.app/tools/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -508,7 +508,7 @@
   <!-- intent: "Charity shop prices are rising fast. Why secondhand shops cost more in 2026 and smarter sourcing alternatives for resellers." -->
   <url>
     <loc>https://flipperhelper.app/blog/charity-shop-prices-too-high-uk.html</loc>
-    <lastmod>2026-04-26</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.65</priority>
   </url>
@@ -564,7 +564,7 @@
   <!-- intent: "Do you owe tax on eBay UK sales? Selling your own stuff: usually no. Buying to resell: depends on the £1,000 trading allowance. 2026 guide." -->
   <url>
     <loc>https://flipperhelper.app/blog/ebay-selling-tax-uk.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.65</priority>
   </url>
@@ -604,7 +604,7 @@
   <!-- intent: "Step-by-step guide to selling on eBay UK in 2026. List your first item, set postage, choose auction vs Buy It Now, avoid beginner mistakes." -->
   <url>
     <loc>https://flipperhelper.app/blog/how-to-sell-on-ebay-uk.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.65</priority>
   </url>
@@ -612,7 +612,7 @@
   <!-- intent: "Step-by-step guide to selling on Vinted in the UK. No seller fees, how listing works, shipping options, getting paid, and tips to sell faster." -->
   <url>
     <loc>https://flipperhelper.app/blog/how-to-sell-on-vinted-uk.html</loc>
-    <lastmod>2026-05-04</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.65</priority>
   </url>
@@ -620,7 +620,7 @@
   <!-- intent: "Honest assessment of reselling in 2026. Rising prices, more competition, thinner margins — but opportunity if you know your numbers." -->
   <url>
     <loc>https://flipperhelper.app/blog/is-reselling-worth-it-2026.html</loc>
-    <lastmod>2026-04-26</lastmod>
+    <lastmod>2026-11-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.65</priority>
   </url>
@@ -644,7 +644,7 @@
   <!-- intent: "Free UK reselling spreadsheet template. Exact column layout, profit formulas, trip expense tracking. Google Sheets and Excel compatible." -->
   <url>
     <loc>https://flipperhelper.app/blog/reselling-spreadsheet-template-uk.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.65</priority>
   </url>
@@ -652,7 +652,7 @@
   <!-- intent: "Royal Mail postage prices from April 2026. 1st class £1.80, 2nd class 91p. Letter, large letter, parcel rates plus cheapest way to post." -->
   <url>
     <loc>https://flipperhelper.app/blog/royal-mail-postage-prices-resellers-2026.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.65</priority>
   </url>
@@ -676,7 +676,7 @@
   <!-- intent: "Vinted fees explained for UK sellers in 2026. Sellers pay nothing. Buyers pay 3-8% protection plus shipping. Full breakdown with examples." -->
   <url>
     <loc>https://flipperhelper.app/blog/vinted-fees-uk.html</loc>
-    <lastmod>2026-05-06</lastmod>
+    <lastmod>2026-11-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.65</priority>
   </url>
@@ -684,7 +684,7 @@
   <!-- intent: "Best items to resell in Australia 2026, what sells at op shops, Salvos and Vinnies sourcing, profitable categories for Australian resellers, vintage clothing, books, kitchenware, electronics." -->
   <url>
     <loc>https://flipperhelper.app/blog/best-items-to-resell-australia-2026.html</loc>
-    <lastmod>2026-06-14</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
@@ -692,7 +692,7 @@
   <!-- intent: "Depop fees Australia 2026, what does Depop charge sellers, 10% selling fee, payment processing, shipping fees, AUD examples for Australian sellers." -->
   <url>
     <loc>https://flipperhelper.app/blog/depop-fees-australia-2026.html</loc>
-    <lastmod>2026-06-14</lastmod>
+    <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -700,7 +700,7 @@
   <!-- intent: "How to sell on Depop Australia 2026, setting up an Australian Depop shop, shipping with Australia Post, pricing for AU buyers, photo tips, listing optimisation for Depop AU." -->
   <url>
     <loc>https://flipperhelper.app/blog/how-to-sell-on-depop-australia-2026.html</loc>
-    <lastmod>2026-06-14</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
@@ -708,7 +708,7 @@
   <!-- intent: "How to sell on eBay Australia 2026, eBay.com.au seller setup, final value fees, AU postage options, managed payments, dispute handling for Australian sellers." -->
   <url>
     <loc>https://flipperhelper.app/blog/how-to-sell-on-ebay-australia-2026.html</loc>
-    <lastmod>2026-06-14</lastmod>
+    <lastmod>2026-11-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
@@ -716,7 +716,7 @@
   <!-- intent: "How to sell on Gumtree Australia 2026, local cash sales, meet-up safety, posting items, Gumtree AU ad tips for resellers." -->
   <url>
     <loc>https://flipperhelper.app/blog/how-to-sell-on-gumtree-australia-2026.html</loc>
-    <lastmod>2026-06-14</lastmod>
+    <lastmod>2026-11-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
@@ -724,7 +724,7 @@
   <!-- intent: "How to sell on Kijiji Canada 2026, posting ads, local Canadian buyers, meet-up sales, Kijiji safety, pricing for Canadian markets." -->
   <url>
     <loc>https://flipperhelper.app/blog/how-to-sell-on-kijiji-canada-2026.html</loc>
-    <lastmod>2026-06-14</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
@@ -732,7 +732,7 @@
   <!-- intent: "How to sell on Mercari Canada 2026, Canadian Mercari setup, shipping options, fees, listing tips for Canadian resellers." -->
   <url>
     <loc>https://flipperhelper.app/blog/how-to-sell-on-mercari-canada-2026.html</loc>
-    <lastmod>2026-06-14</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
@@ -756,7 +756,7 @@
   <!-- intent: "Poshmark Canada fees 2026, what Poshmark charges Canadian sellers, flat fee under $20, 20% over $20, shipping costs, CAD examples." -->
   <url>
     <loc>https://flipperhelper.app/blog/poshmark-fees-canada-2026.html</loc>
-    <lastmod>2026-06-14</lastmod>
+    <lastmod>2026-11-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -764,7 +764,7 @@
   <!-- intent: "Thrift store finds Canada 2026, what to look for at Value Village, Salvation Army, Talize, ARC and Canadian charity thrift stores, profitable categories for Canadian resellers." -->
   <url>
     <loc>https://flipperhelper.app/blog/thrift-store-finds-canada-2026.html</loc>
-    <lastmod>2026-06-14</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
@@ -773,6 +773,214 @@
   <url>
     <loc>https://flipperhelper.app/blog/best-places-to-sell-online-uk.html</loc>
     <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- intent: "Download FlipperHelper free on the App Store and Google Play. Track reselling inventory across 22 platforms and see your real profit after every expense. Works offline." -->
+  <url>
+    <loc>https://flipperhelper.app/get-the-app.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- intent: "Type what you can read in your record's runout — worn, faint, partial is fine, use ? for unclear characters. Get ranked, honestly-uncertain matches for mastering engineer initials, plant codes, and more." -->
+  <url>
+    <loc>https://flipperhelper.app/tools/vinyl-decoder.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- intent: "Free UK scrap silver calculator: enter the weight and hallmark (925, 958, 999, 800) to get the melt value at today's live silver price." -->
+  <url>
+    <loc>https://flipperhelper.app/tools/scrap-silver-calculator.html</loc>
+    <lastmod>2026-11-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- intent: "FlipperHelper Pro is launching: sync between devices, a team of two, automatic eBay sales and fees, and a web portal. The first month is free." -->
+  <url>
+    <loc>https://flipperhelper.app/blog/flipperhelper-pro-launch.html</loc>
+    <lastmod>2026-11-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- intent: "The Chartres and Le Mans antique fairs are trade-only déballage marchand fairs. How we got in, how French dealers buy, and how to spot old woodworm holes." -->
+  <url>
+    <loc>https://flipperhelper.app/blog/chartres-le-mans-trade-only-antique-fairs.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- intent: "Delivery on Gumtree explained: no seller fees, the Buyer Protection fee buyers pay, Evri labels, the £250 limit, payouts and the new Pay & Collect." -->
+  <url>
+    <loc>https://flipperhelper.app/blog/delivery-on-gumtree-uk-2026.html</loc>
+    <lastmod>2026-11-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- intent: "The UK trading allowance rises from £1,000 to £3,000 on 6 April 2027. What changes for resellers, what stays the same, and what to do for 2026–27." -->
+  <url>
+    <loc>https://flipperhelper.app/blog/trading-allowance-3000-from-april-2027.html</loc>
+    <lastmod>2026-11-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- intent: "We took our own van to Europe's biggest flea market for furniture — despite our own research saying not to. What changed at customs on the way back." -->
+  <url>
+    <loc>https://flipperhelper.app/blog/braderie-de-lille-furniture-haul-uk-reseller.html</loc>
+    <lastmod>2026-09-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- intent: "FlipperHelper is now on Android. Here's how automatic backup works on iPhone vs Android — and how to switch between them without losing a single item." -->
+  <url>
+    <loc>https://flipperhelper.app/blog/reseller-inventory-app-android.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- intent: "Vinted Pro for UK resellers: who must sign up, what it costs (it's free), 14-day returns, what shows on your profile, allowed categories and HMRC rules." -->
+  <url>
+    <loc>https://flipperhelper.app/blog/vinted-pro-uk.html</loc>
+    <lastmod>2026-11-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- intent: "What sells most on eBay UK? eBay publishes no current ranking, so here is its official data, what sellers report, and how to check sold listings." -->
+  <url>
+    <loc>https://flipperhelper.app/blog/most-sold-items-on-ebay-uk.html</loc>
+    <lastmod>2026-11-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- intent: "Sterling silver is solid 925 silver with a UK hallmark. Silver plate (EPNS, EP, A1) is base metal with a thin silver coat. How to tell them apart." -->
+  <url>
+    <loc>https://flipperhelper.app/blog/silver-plate-vs-sterling-silver.html</loc>
+    <lastmod>2026-11-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- intent: "Where to sell DVDs, CDs and box sets in the UK: what musicMagpie, WeBuyBooks, Zapper and CeX accept, real trade-in offers, and which DVDs are worth money." -->
+  <url>
+    <loc>https://flipperhelper.app/blog/where-to-sell-dvds-uk.html</loc>
+    <lastmod>2026-11-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- intent: "Turn on eBay Time Away, eBay's holiday mode, with screenshots. Pause sales for up to 30 days or allow sales for up to 15, and set an automatic reply." -->
+  <url>
+    <loc>https://flipperhelper.app/blog/ebay-time-away-holiday-mode.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- intent: "Block a buyer or bidder on eBay UK, with screenshots. Add usernames to your blocked buyer list, unblock a buyer, and block groups with buyer requirements." -->
+  <url>
+    <loc>https://flipperhelper.app/blog/how-to-block-a-buyer-on-ebay.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- intent: "Set up eBay combined postage, with screenshots: a flat rule for each extra item, free postage over an amount, invoice requests and Simple Delivery." -->
+  <url>
+    <loc>https://flipperhelper.app/blog/ebay-combined-postage.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- intent: "eBay International Shipping for UK sellers: post to a UK hub and eBay does the rest. How to check if you are enrolled, opt out, or override exclusions." -->
+  <url>
+    <loc>https://flipperhelper.app/blog/ebay-international-shipping.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- intent: "Bulk edit eBay listings in Seller Hub, with screenshots. Select listings, open Bulk edit and lower every price by a percentage, with a minimum price." -->
+  <url>
+    <loc>https://flipperhelper.app/blog/ebay-bulk-edit-listings.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- intent: "Relist an unsold or ended eBay item, with screenshots. Relist one item or several at once, check the price, and see when eBay relists for free." -->
+  <url>
+    <loc>https://flipperhelper.app/blog/how-to-relist-an-item-on-ebay.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- intent: "Evri vs Royal Mail vs InPost for UK resellers: prices by size and weight, cover, tracking and delivery times, with 3 real parcel examples." -->
+  <url>
+    <loc>https://flipperhelper.app/blog/evri-vs-royal-mail-vs-inpost.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- intent: "Send a parcel with InPost, with screenshots: choose locker or home delivery, pick the size, buy the QR code and drop off at a locker. From £1.99." -->
+  <url>
+    <loc>https://flipperhelper.app/blog/how-to-send-a-parcel-with-inpost.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- intent: "Smoke smell is the #1 reason thrifted clothes get returned. A reseller's step-by-step for removing it from washable and non-washable items — without masking it in perfume." -->
+  <url>
+    <loc>https://flipperhelper.app/blog/remove-smoke-smell-from-clothes-reselling.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- intent: "See what items really sold for on eBay. Step by step with screenshots: the Sold items filter and Seller Hub product research, on desktop and in the app." -->
+  <url>
+    <loc>https://flipperhelper.app/blog/how-to-find-sold-prices-on-ebay.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- intent: "Rusty cast iron is a reliable flip. How to check the markings first, strip gunk and rust safely, re-season, and spot vintage Griswold, Wagner and Le Creuset worth real money." -->
+  <url>
+    <loc>https://flipperhelper.app/blog/restore-cast-iron-pan-to-resell.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- intent: "Measurements are the #1 thing clothing buyers ask for and the #1 cause of returns. Exactly how to measure tops, trousers, dresses and coats laid flat — and present them." -->
+  <url>
+    <loc>https://flipperhelper.app/blog/how-to-measure-clothes-for-selling.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- intent: "The instinct to clean an item before selling often destroys its value. Why coins, silver, cast iron and antiques are usually worth more left alone — and when cleaning does help." -->
+  <url>
+    <loc>https://flipperhelper.app/blog/do-not-clean-before-you-sell.html</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
