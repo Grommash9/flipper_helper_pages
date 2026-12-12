@@ -33,6 +33,23 @@ if git diff --cached --name-only | grep -q '\.html$'; then
     fi
 fi
 
+new_posts=$(git diff --cached --name-only --diff-filter=A -- 'blog/*.html' | grep -v '^blog/index\.html$' || true)
+if [ -n "$new_posts" ]; then
+    if command -v python3 >/dev/null 2>&1; then
+        style_failed=0
+        for post in $new_posts; do
+            echo "pre-commit: GOV.UK style check of $post" >&2
+            python3 -I govuk_style_check.py "$post" >&2 || style_failed=1
+        done
+        if [ "$style_failed" = 1 ]; then
+            echo "pre-commit: fix the GOV.UK style findings above, then commit again." >&2
+            exit 1
+        fi
+    else
+        echo "pre-commit: python3 not found, GOV.UK style check skipped" >&2
+    fi
+fi
+
 untracked=$(git ls-files --others --exclude-standard)
 if [ -n "$untracked" ]; then
     echo "pre-commit: these NEW files are not in this commit (add them with 'git add <file>'):" >&2
