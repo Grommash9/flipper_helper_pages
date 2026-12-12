@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="apple-itunes-app" content="app-id=6759716745">
+<title>Depop fee calculator: fees and profit | FlipperHelper</title>
+<meta name="description" content="Free Depop fee calculator for the US, UK and Australia. See the payment processing fee, the boosting fee, your profit and your break-even price.">
+<link rel="icon" type="image/svg+xml" href="../logo_FH.svg">
+<link rel="canonical" href="https://flipperhelper.app/blog/depop-fee-calculator.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,400;8..144,500;8..144,600;8..144,700;8..144,800&family=Roboto+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Depop fee calculator: fees and profit">
+<meta property="og:description" content="Depop fees for the US, UK and Australia: the payment processing fee, the boosting fee, your profit and your break-even price.">
+<meta property="og:url" content="https://flipperhelper.app/blog/depop-fee-calculator.html">
+<meta property="og:image" content="https://flipperhelper.app/logo_FH.png">
+<meta property="og:site_name" content="FlipperHelper">
+<meta property="og:locale" content="en_US">
+<meta property="article:published_time" content="2026-12-12">
+<meta property="article:author" content="Oleksandr Prudnikov">
+<meta property="article:section" content="Tools">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Depop fee calculator: fees and profit">
+<meta name="twitter:description" content="Depop fees, profit and break-even price for the US, UK and Australia. Fees checked in December 2026.">
+<meta name="twitter:image" content="https://flipperhelper.app/logo_FH.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://flipperhelper.app/"},
+    {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://flipperhelper.app/blog/"},
+    {"@type": "ListItem", "position": 3, "name": "Depop fee calculator", "item": "https://flipperhelper.app/blog/depop-fee-calculator.html"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Depop fee calculator: fees, profit and break-even price",
+  "description": "Free Depop fee calculator for the US, UK and Australia. See the payment processing fee, the boosting fee, your profit and your break-even price.",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "author": {
+    "@type": "Person",
+    "name": "Oleksandr Prudnikov",
+    "description": "Developer of FlipperHelper, a profit-tracking app for resellers",
+    "url": "https://flipperhelper.app/"
+  },
+  "publisher": {"@type": "Person", "name": "Oleksandr Prudnikov"},
+  "mainEntityOfPage": "https://flipperhelper.app/blog/depop-fee-calculator.html"
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "Depop fee calculator",
+ "url": "https://flipperhelper.app/blog/depop-fee-calculator.html",
+ "applicationCategory": "BusinessApplication",
+ "operatingSystem": "Any",
+ "browserRequirements": "Requires JavaScript",
+ "isAccessibleForFree": true,
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ },
+ "author": {
+  "@type": "Person",
+  "name": "Oleksandr Prudnikov"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "How much does Depop take from a sale?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sellers in the US, the UK and Australia pay no selling fee, but Depop takes a payment processing fee. It is 3.3% plus $0.45 in the US, 2.9% plus 30 pence in the UK and 2.6% plus A$0.30 in Australia. A sale from a boosted listing also pays a boosting fee. On a $25 item with $5 shipping and 6% sales tax, the processing fee is $1.50. That is 5.0% of the $30 you charge."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How much does Depop take from a $100 sale?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "On a $100 item with $8 shipping and 6% sales tax, Depop takes $4.23. That is 3.3% of the $114.48 total plus $0.45. If the sale comes from a boosted listing and you use a Depop shipping label, Depop also takes a $12 boosting fee. The total is then $16.23."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What are Depop’s selling fees?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Depop charges no selling fee to sellers based in the US, the UK and Australia. Sellers in other countries pay a 10% selling fee on the item price. It also applies to the shipping when the seller does not use a Depop shipping label. These sellers pay PayPal fees too."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does Depop charge fees on shipping?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. The payment processing fee applies to the item price, the shipping and any sales tax. The boosting fee applies to the shipping only when you arrange your own shipping. Depop charges no boosting fee on its shipping labels. In the US and Australia, new listings must use a Depop shipping label."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How much is the Depop boosting fee?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It is 12% in the US and the UK and 8% in Australia. You pay it when a buyer views, clicks or likes your boosted listing and buys the item within 28 days. Depop shows the 12% rate for new listings from 23 March 2026."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is the Depop Marketplace fee?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It is a fee that buyers in the US, the UK and Australia pay to Depop. It is up to 5% of the item price plus up to $1, £1 or A$1. It does not apply to shipping and taxes. The buyer pays it on top of your price, so it does not come out of your money."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does Depop charge sales tax in the US?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Depop calculates, collects and pays US sales tax for orders sent to US addresses. The buyer pays the tax, and it is not part of your money. The payment processing fee applies to the total with the tax, so the tax adds a little to your fees."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Are Depop fees refunded?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. If a sale is refunded, Depop reverses all its fees: the selling fee, the payment processing fee and the boosting fee."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is Depop cheaper than eBay in the US?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "For almost every sale with no boost, yes. On a $25 item with $5 shipping and 6% sales tax, Depop takes $1.50. eBay takes $4.72 in most categories. A boosted Depop sale with a Depop shipping label pays $4.50. The Depop buyer also pays a Marketplace fee."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What price do I need to charge on Depop to make a profit?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Enter what you paid for the item, your shipping cost and any other costs. The calculator then shows the break-even price. Enter a target profit to see the price to list at. At that item price or higher, your profit after all fees is at least the target."
+   }
+  }
+ ]
+}
+</script>
+
+<link rel="stylesheet" href="article.css">
+<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ======================= NAV ======================= -->
+<nav class="nav" aria-label="Main">
+  <div class="nav-inner">
+    <a class="brand" href="/">
+      <svg class="fh-logo" viewBox="0 0 400 420" xmlns="http://www.w3.org/2000/svg" fill="currentColor" aria-hidden="true"><path d="M165.114 18.1H384L375.193 62.6817H201.204C184.22 62.6817 153.27 76.778 146.901 110.745C140.533 144.712 132.273 187.935 132.273 187.935H165.114L156.622 226.148H124.35L92.6553 385.368H25L84.4422 96.6487C97.1547 46.3552 118.409 18.1 165.114 18.1Z"/><path d="M213.959 85.1461L152.374 385.369H186.341C186.341 385.369 206.367 289.56 218.211 226.552C221.29 212.458 223.055 201.637 226.135 187.543C231.938 154.381 247.467 85.1461 247.467 85.1461H213.959Z"/><path d="M281.873 187.935C245.783 183.69 226.135 187.543 226.135 187.543C223.055 201.637 221.29 212.458 218.211 226.552C232.897 226.552 254.781 226.552 254.781 226.552C272.918 227.275 273.093 239.398 266.362 267.389L243.66 385.369H309.471C309.471 385.369 328.577 289.836 332.823 260.115C337.069 230.394 317.963 192.181 281.873 187.935Z"/></svg>
+      FlipperHelper
+    </a>
+    <div class="nav-links">
+        <button type="button" class="nav-burger" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu"><span></span></button>
+        <div class="nav-menu" id="nav-menu">
+        <a href="/tools/">Free tools</a>
+        <a href="/compare/">Compare</a>
+        <a href="/#workbench">What's next</a>
+        <a href="/blog/" aria-current="page">Blog</a>
+        <a href="/faq.html">FAQ</a>
+        <a href="/about.html">About</a>
+        </div>
+        <a data-goatcounter-click="nav-get-app:/blog/depop-fee-calculator.html" class="btn btn-primary" href="#get-app">Get the App</a>
+    </div>
+  </div>
+</nav>
+<script>
+(function(){
+  var burger = document.querySelector('.nav-burger');
+  var menu = document.getElementById('nav-menu');
+  if (!burger || !menu) return;
+  function closeMenu(){
+    menu.classList.remove('open');
+    burger.setAttribute('aria-expanded','false');
+  }
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.addEventListener('click', function(e){
+    if (e.target.closest('a')) closeMenu();
+  });
+  document.addEventListener('click', function(e){
+    if (!menu.contains(e.target) && !burger.contains(e.target)) closeMenu();
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape') closeMenu();
+  });
+})();
+</script>
+
+
+<!-- ======================= ARTICLE ======================= -->
+<main class="post" id="main">
+  <div class="wrap">
+    <article>
+
+            <a href="./" class="post-back">&larr; Back to Blog</a>
+            <p class="post-updated">Last updated: 12 December 2026</p>
+            <h1>Depop fee calculator</h1>
+            <div class="post-meta">
+                <span class="art-date">12 December 2026</span>
+                <span class="art-tag">Tools</span>
+            </div>
+
+            <section>
+                <p>Enter your item price and shipping to see what Depop takes and what you make. This Depop fee calculator is for sellers in the US, the UK and Australia. It covers the payment processing fee, the boosting fee and US sales tax. It also shows the price you must charge to break even or to reach a target profit.</p>
+                <p class="cite">Fees checked on 12 December 2026 against the Depop Help Centre: <a href="https://depophelp.zendesk.com/hc/en-gb/articles/360001791127-Seller-fees-and-charges" target="_blank" rel="noopener">Seller fees and charges</a> and <a href="https://depophelp.zendesk.com/hc/en-gb/articles/9253129255569-Boosted-Listings-Policy" target="_blank" rel="noopener">Boosted Listings Policy</a>.</p>
+            </section>
+
+      <hr class="tear">
+
+      <section>
+                <form id="feeCalculator" class="calc-container" novalidate>
+                    <div class="calc-row">
+                        <div class="calc-field">
+                            <label for="country">Where you sell</label>
+                            <select id="country" name="country">
+                                <option value="us" selected>US (US dollars)</option>
+                                <option value="uk">UK (pounds)</option>
+                                <option value="au">Australia (Australian dollars)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="calc-row">
+                        <div class="calc-field">
+                            <label for="price">Item price</label>
+                            <input type="number" id="price" name="price" value="25.00" min="0" step="0.01" inputmode="decimal">
+                        </div>
+                        <div class="calc-field">
+                            <label for="shipping">Shipping the buyer pays</label>
+                            <input type="number" id="shipping" name="shipping" value="5.00" min="0" step="0.01" inputmode="decimal">
+                        </div>
+                    </div>
+                    <div class="calc-row">
+                        <div class="calc-field" id="taxField">
+                            <label for="tax">Buyer&rsquo;s sales tax rate (%)</label>
+                            <input type="number" id="tax" name="tax" value="6" min="0" max="100" step="0.01" inputmode="decimal">
+                        </div>
+                        <div class="calc-field">
+                            <label for="boost">Boosted listing</label>
+                            <select id="boost" name="boost">
+                                <option value="none" selected>Not boosted</option>
+                                <option value="depopLabel">Boosted, with a Depop shipping label</option>
+                                <option value="ownShipping">Boosted, with your own shipping (UK, or an older listing)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <p class="calc-section-label">Your costs, for the profit</p>
+                    <div class="calc-row">
+                        <div class="calc-field">
+                            <label for="cost">What you paid for the item</label>
+                            <input type="number" id="cost" name="cost" value="5.00" min="0" step="0.01" inputmode="decimal">
+                        </div>
+                        <div class="calc-field">
+                            <label for="shippingcost">Your shipping cost</label>
+                            <input type="number" id="shippingcost" name="shippingcost" value="5.00" min="0" step="0.01" inputmode="decimal">
+                        </div>
+                    </div>
+                    <div class="calc-row">
+                        <div class="calc-field">
+                            <label for="other">Packaging and other costs</label>
+                            <input type="number" id="other" name="other" value="0" min="0" step="0.01" inputmode="decimal">
+                        </div>
+                        <div class="calc-field">
+                            <label for="target">Target profit (optional)</label>
+                            <input type="number" id="target" name="target" min="0" step="0.01" inputmode="decimal" placeholder="10.00">
+                        </div>
+                    </div>
+
+                    <p class="calc-summary" id="calcSummary" aria-live="polite"></p>
+                    <div id="resultsSection"></div>
+                    <p class="calc-share-row">
+                        <button type="button" class="btn btn-ghost" id="shareLink">Copy a link to this calculation</button>
+                        <span id="shareStatus" role="status"></span>
+                    </p>
+                </form>
+                <noscript><p class="private-note">The calculator needs JavaScript. The examples below show the fees for common sales.</p></noscript>
+            </section>
+
+      <hr class="tear">
+
+      <section>
+                <h2>Depop selling fees in 2026</h2>
+                <p>Sellers in the US, the UK and Australia pay no selling fee. They pay a payment processing fee on every sale. A sale from a boosted listing also pays a boosting fee.</p>
+                <div class="cmp-wrap" tabindex="0" role="region" aria-label="Depop fees by country, horizontally scrollable">
+                <table class="cmp">
+                    <thead>
+                        <tr><th>Where you sell</th><th>Selling fee</th><th>Payment processing fee</th><th>Boosting fee</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>US</td><td>None</td><td>3.3% plus $0.45</td><td>12%</td></tr>
+                        <tr><td>UK</td><td>None</td><td>2.9% plus 30 pence</td><td>12%</td></tr>
+                        <tr><td>Australia</td><td>None</td><td>2.6% plus A$0.30</td><td>8%</td></tr>
+                        <tr><td>Other countries</td><td>10%</td><td>PayPal fees, which vary</td><td>8%</td></tr>
+                    </tbody>
+                </table>
+                </div>
+                <p>The payment processing fee applies to the item price, the shipping and any sales tax. The boosting fee applies to the item price without tax. It also applies to the shipping when you arrange your own shipping. With Depop Payments, Depop takes the fees before it pays you. This calculator covers the US, the UK and Australia only.</p>
+                <p>Your own shipping is the shipping method &lsquo;Other&rsquo; in the app. In the US, new listings from 28 October 2026 must use a Depop shipping label. In Australia, Depop Shipping is the only option for new listings. Older listings set to &lsquo;Other&rsquo; keep it. UK sellers can still choose &lsquo;Other&rsquo;.</p>
+                <p class="cite">Sources: <a href="https://depophelp.zendesk.com/hc/en-gb/articles/16523051318033-How-to-ship-on-Depop-US" target="_blank" rel="noopener">Depop, How to ship on Depop: US</a>; <a href="https://depophelp.zendesk.com/hc/en-gb/articles/26732419355025-How-to-ship-Australia" target="_blank" rel="noopener">Depop, How to ship: Australia</a>.</p>
+            </section>
+
+      <hr class="tear">
+
+      <section>
+                <h2>Depop fee examples</h2>
+                <p>These examples use the calculator above. The US examples use 6% sales tax.</p>
+                <div class="cmp-wrap" tabindex="0" role="region" aria-label="Depop fee examples, horizontally scrollable">
+                <table class="cmp">
+                    <thead>
+                        <tr><th>Sale</th><th>Price + shipping</th><th>Depop fees</th><th>Share of price + shipping</th><th>After Depop fees</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr data-country="us" data-price="25" data-shipping="5" data-tax="6" data-boost="none"><td>US, no boost</td><td>$25 + $5</td><td>$1.50</td><td>5.0%</td><td>$28.50</td></tr>
+                        <tr data-country="us" data-price="25" data-shipping="5" data-tax="6" data-boost="depopLabel"><td>US, boosted, Depop shipping label</td><td>$25 + $5</td><td>$4.50</td><td>15.0%</td><td>$25.50</td></tr>
+                        <tr data-country="us" data-price="100" data-shipping="8" data-tax="6" data-boost="none"><td>US, no boost</td><td>$100 + $8</td><td>$4.23</td><td>3.9%</td><td>$103.77</td></tr>
+                        <tr data-country="uk" data-price="45" data-shipping="5" data-tax="0" data-boost="none"><td>UK, no boost</td><td>&pound;45 + &pound;5</td><td>&pound;1.75</td><td>3.5%</td><td>&pound;48.25</td></tr>
+                        <tr data-country="uk" data-price="45" data-shipping="5" data-tax="0" data-boost="ownShipping"><td>UK, boosted, your own shipping</td><td>&pound;45 + &pound;5</td><td>&pound;7.75</td><td>15.5%</td><td>&pound;42.25</td></tr>
+                        <tr data-country="au" data-price="40" data-shipping="10" data-tax="0" data-boost="none"><td>Australia, no boost</td><td>A$40 + A$10</td><td>A$1.60</td><td>3.2%</td><td>A$48.40</td></tr>
+                        <tr data-country="au" data-price="40" data-shipping="10" data-tax="0" data-boost="depopLabel"><td>Australia, boosted, Depop shipping label</td><td>A$40 + A$10</td><td>A$4.80</td><td>9.6%</td><td>A$45.20</td></tr>
+                    </tbody>
+                </table>
+                </div>
+                <p>Without a boost, Depop takes 3% to 5% of the sales in this table. The fixed part of the processing fee is a bigger share of a small sale. A boost adds 12% of the item price in the US and the UK, or 8% in Australia. With your own shipping, the boost also applies to the shipping. Only UK sellers and older listings can use their own shipping.</p>
+            </section>
+
+      <hr class="tear">
+
+      <section>
+                <h2>How the Depop fees calculator works</h2>
+                <p>The Depop calculator adds up two fees:</p>
+                <ul>
+                    <li><strong>Payment processing fee:</strong> the rate for your country on the item price, the shipping and any sales tax, plus the fixed part</li>
+                    <li><strong>Boosting fee:</strong> 12% in the US and the UK, or 8% in Australia, on the item price and on any shipping you arrange yourself</li>
+                </ul>
+                <p>The calculator rounds each fee to the nearest cent or penny. It adds sales tax only for the US, because Depop collects it on orders sent to US addresses. The tax is not part of the money you get. The result line &ldquo;after Depop fees&rdquo; is the item price plus the shipping, minus the fees.</p>
+                <p>If the buyer pays for a Depop shipping label, enter the label price in both shipping fields. Then the profit is correct.</p>
+                <p class="cite">Sources: <a href="https://depophelp.zendesk.com/hc/en-gb/articles/360001791127-Seller-fees-and-charges" target="_blank" rel="noopener">Depop, Seller fees and charges</a>; <a href="https://depophelp.zendesk.com/hc/en-gb/articles/9253129255569-Boosted-Listings-Policy" target="_blank" rel="noopener">Depop, Boosted Listings Policy</a>; <a href="https://depophelp.zendesk.com/hc/en-gb/articles/10110299060753-Boosted-Listings" target="_blank" rel="noopener">Depop, Boosted Listings</a>; <a href="https://depophelp.zendesk.com/hc/en-gb/articles/360012516318-State-Sales-Tax-in-the-US" target="_blank" rel="noopener">Depop, State Sales Tax in the US</a>.</p>
+            </section>
+
+      <hr class="tear">
+
+      <section>
+                <h2>Depop&rsquo;s own UK example gives a different fee</h2>
+                <p>Depop&rsquo;s Boosted Listings Policy has an example for a UK seller. A boosted item sells for &pound;50, with the shipping included. The example gives &pound;8.10 in fees: a &pound;6 boosting fee and a processing fee of 3.3% plus 45 pence.</p>
+                <p>Depop&rsquo;s fee table gives 2.9% plus 30 pence for UK sellers. This calculator uses the fee table, so it gives &pound;7.75 for the same sale. Your Depop receipt shows the fees for each sale. Depop emails you a receipt after every sale.</p>
+            </section>
+
+      <hr class="tear">
+
+      <section>
+                <h2>What the buyer pays</h2>
+                <p>Buyers in the US, the UK and Australia pay a Marketplace fee to Depop. It is up to 5% of the item price plus up to $1, &pound;1 or A$1. It does not apply to shipping and taxes. The buyer pays it on top of your price, so the calculator leaves it out.</p>
+                <p>For orders to US addresses, Depop calculates and collects the sales tax. Tax rates depend on where the buyer lives, so enter the rate for your typical buyer. The default is 6%.</p>
+                <p>In Australia, buyers see one price that includes your price and the Marketplace fee. Enter the price you set, not the price buyers see.</p>
+                <p class="cite">Sources: <a href="https://depophelp.zendesk.com/hc/en-gb/articles/21752555753361-What-is-the-Marketplace-fee" target="_blank" rel="noopener">Depop, What is the Marketplace fee?</a>; <a href="https://depophelp.zendesk.com/hc/en-gb/articles/48318981043217-What-is-the-Marketplace-fee-Australia" target="_blank" rel="noopener">Depop, What is the Marketplace fee? Australia</a>; <a href="https://depophelp.zendesk.com/hc/en-gb/articles/50990472732561-How-pricing-works-on-Depop-Australia" target="_blank" rel="noopener">Depop, How pricing works on Depop: Australia</a>.</p>
+            </section>
+
+      <hr class="tear">
+
+      <section>
+                <h2>Use it as a Depop profit calculator</h2>
+                <p>Enter what you paid for the item, your shipping cost and your packaging costs. The calculator then shows your profit, your margin and your return on the item cost. It also shows the break-even price. At that item price or higher, you lose no money.</p>
+                <p>Enter a target profit to see the price to list at. At that item price or higher, your profit after all fees is at least the target.</p>
+            </section>
+
+      <hr class="tear">
+
+      <section>
+                <h2>What the calculator does not include</h2>
+                <p>The calculator leaves out these fees and rules:</p>
+                <ul>
+                    <li>The 10% selling fee and PayPal fees for sellers outside the US, the UK and Australia</li>
+                    <li>The Marketplace fee, because the buyer pays it</li>
+                    <li>Boosted listings from before 23 March 2026 in the US and the UK: Depop gives the 12% rate for new listings from that date</li>
+                    <li>Sales to buyers in another country</li>
+                    <li>States that tax the item but not the shipping, because the calculator adds the tax rate to both</li>
+                </ul>
+            </section>
+
+      <hr class="tear">
+
+      <section>
+                <h2>Frequently asked questions</h2>
+
+                <div class="faq-item">
+                    <h3>How much does Depop take from a sale?</h3>
+                    <p>Sellers in the US, the UK and Australia pay no selling fee, but Depop takes a payment processing fee. It is 3.3% plus $0.45 in the US, 2.9% plus 30 pence in the UK and 2.6% plus A$0.30 in Australia. A sale from a boosted listing also pays a boosting fee. On a $25 item with $5 shipping and 6% sales tax, the processing fee is $1.50. That is 5.0% of the $30 you charge.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>How much does Depop take from a $100 sale?</h3>
+                    <p>On a $100 item with $8 shipping and 6% sales tax, Depop takes $4.23. That is 3.3% of the $114.48 total plus $0.45. If the sale comes from a boosted listing and you use a Depop shipping label, Depop also takes a $12 boosting fee. The total is then $16.23.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What are Depop&rsquo;s selling fees?</h3>
+                    <p>Depop charges no selling fee to sellers based in the US, the UK and Australia. Sellers in other countries pay a 10% selling fee on the item price. It also applies to the shipping when the seller does not use a Depop shipping label. These sellers pay PayPal fees too.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Does Depop charge fees on shipping?</h3>
+                    <p>Yes. The payment processing fee applies to the item price, the shipping and any sales tax. The boosting fee applies to the shipping only when you arrange your own shipping. Depop charges no boosting fee on its shipping labels. In the US and Australia, new listings must use a Depop shipping label.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>How much is the Depop boosting fee?</h3>
+                    <p>It is 12% in the US and the UK and 8% in Australia. You pay it when a buyer views, clicks or likes your boosted listing and buys the item within 28 days. Depop shows the 12% rate for new listings from 23 March 2026.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What is the Depop Marketplace fee?</h3>
+                    <p>It is a fee that buyers in the US, the UK and Australia pay to Depop. It is up to 5% of the item price plus up to $1, &pound;1 or A$1. It does not apply to shipping and taxes. The buyer pays it on top of your price, so it does not come out of your money.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Does Depop charge sales tax in the US?</h3>
+                    <p>Depop calculates, collects and pays US sales tax for orders sent to US addresses. The buyer pays the tax, and it is not part of your money. The payment processing fee applies to the total with the tax, so the tax adds a little to your fees.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Are Depop fees refunded?</h3>
+                    <p>Yes. If a sale is refunded, Depop reverses all its fees: the selling fee, the payment processing fee and the boosting fee.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Is Depop cheaper than eBay in the US?</h3>
+                    <p>For almost every sale with no boost, yes. On a $25 item with $5 shipping and 6% sales tax, Depop takes $1.50. eBay takes $4.72 in most categories. A boosted Depop sale with a Depop shipping label pays $4.50. The Depop buyer also pays a Marketplace fee.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What price do I need to charge on Depop to make a profit?</h3>
+                    <p>Enter what you paid for the item, your shipping cost and any other costs. The calculator then shows the break-even price. Enter a target profit to see the price to list at. At that item price or higher, your profit after all fees is at least the target.</p>
+                </div>
+            </section>
+
+      <hr class="tear">
+
+      <section>
+                <h3>About the author</h3>
+                <p><strong>Oleksandr Prudnikov</strong> builds <a data-goatcounter-click="app-store:/blog/depop-fee-calculator.html" href="https://apps.apple.com/app/apple-store/id6759716745?pt=128590278&amp;ct=web-blog&amp;mt=8" target="_blank" rel="noopener">FlipperHelper</a>, a profit-tracking app for resellers. Fee data in this calculator comes from <a href="https://depophelp.zendesk.com/hc/en-gb/articles/360001791127-Seller-fees-and-charges" target="_blank" rel="noopener">Depop&rsquo;s official page on seller fees and charges</a>.</p>
+            </section>
+
+      <hr class="tear">
+
+      <section>
+                <h2>Related reading</h2>
+                <p>More on selling fees and profit:</p>
+                <ul>
+                    <li><a href="depop-fees-australia-2026.html">Depop fees in Australia</a>: the Australian fees in more detail</li>
+                    <li><a href="how-to-sell-on-depop-australia-2026.html">How to sell on Depop in Australia</a>: listing, shipping and getting paid</li>
+                    <li><a href="ebay-fee-calculator-us.html">US eBay fee calculator</a>: the same kind of calculator for eBay US</li>
+                    <li><a href="ebay-fee-calculator-uk.html">eBay fee calculator UK</a>: eBay UK fees, with VAT and private sellers</li>
+                    <li><a href="vinted-fees-uk.html">Vinted fees UK</a>: what buyers and sellers pay on Vinted</li>
+                </ul>
+            </section>
+
+      <section id="get-app" class="post-cta">
+                <h2>Calculate fees automatically for every item</h2>
+                <p>Typing numbers into a calculator works for one item. When you sell 20 items a week across Depop, eBay and Vinted, you need something that tracks it all. FlipperHelper calculates your profit per item after all costs.</p>
+                <span class="store-row"><a data-goatcounter-click="app-store:/blog/depop-fee-calculator.html" href="https://apps.apple.com/app/apple-store/id6759716745?pt=128590278&amp;ct=web-blog&amp;mt=8" class="btn btn-primary" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8.98-.2 1.92-.9 3.17-.8 1.5.12 2.63.72 3.38 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.11 4.04zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>Download Free on the App Store</a><a data-goatcounter-click="play-store:/blog/depop-fee-calculator.html" href="https://play.google.com/store/apps/details?id=com.oprudnikov.flipperhelper&amp;referrer=utm_source%3Dflipperhelper.app%26utm_medium%3Dwebsite%26utm_campaign%3Dblog-depop-fee-calculator" class="btn btn-primary" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-.59.34-1.11.84-1.35L13.69 12l-9.85 9.85c-.5-.25-.84-.76-.84-1.35zm13.81-5.38L6.05 21.34l8.49-8.49 2.27 2.27zm3.35-4.31c.34.27.59.68.59 1.19s-.22.9-.57 1.18l-2.29 1.32-2.5-2.5 2.5-2.5 2.27 1.31zM6.05 2.66l10.76 6.22-2.27 2.27-8.49-8.49z"/></svg>Get it Free on Google Play</a></span>
+            </section>
+
+    </article>
+  </div>
+</main>
+
+<!-- ======================= FOOTER ======================= -->
+<footer class="ft-c3">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-left foot-col">
+        <a class="brand" href="/" style="font-size:1rem"><svg class="fh-logo" viewBox="0 0 400 420" xmlns="http://www.w3.org/2000/svg" fill="currentColor" aria-hidden="true"><path d="M165.114 18.1H384L375.193 62.6817H201.204C184.22 62.6817 153.27 76.778 146.901 110.745C140.533 144.712 132.273 187.935 132.273 187.935H165.114L156.622 226.148H124.35L92.6553 385.368H25L84.4422 96.6487C97.1547 46.3552 118.409 18.1 165.114 18.1Z"/><path d="M213.959 85.1461L152.374 385.369H186.341C186.341 385.369 206.367 289.56 218.211 226.552C221.29 212.458 223.055 201.637 226.135 187.543C231.938 154.381 247.467 85.1461 247.467 85.1461H213.959Z"/><path d="M281.873 187.935C245.783 183.69 226.135 187.543 226.135 187.543C223.055 201.637 221.29 212.458 218.211 226.552C232.897 226.552 254.781 226.552 254.781 226.552C272.918 227.275 273.093 239.398 266.362 267.389L243.66 385.369H309.471C309.471 385.369 328.577 289.836 332.823 260.115C337.069 230.394 317.963 192.181 281.873 187.935Z"/></svg>FlipperHelper</a>
+        <p>The inventory &amp; profit tracker for resellers who source in person. Built at the car boot in London.</p>
+        <h4>Follow</h4>
+        <nav class="row-nav" aria-label="Footer — follow">
+          <a href="https://www.instagram.com/flipperhelper"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg>Instagram</a>
+          <a href="https://www.reddit.com/r/flipperhelper/"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="14" rx="8" ry="5.5"/><circle cx="9" cy="13.4" r=".9" fill="currentColor" stroke="none"/><circle cx="15" cy="13.4" r=".9" fill="currentColor" stroke="none"/><path d="M9.5 16.3c1.6 1 3.4 1 5 0"/><path d="M12 8.5l1-4 3.5 1"/><circle cx="17.3" cy="5.2" r="1.1"/></svg>Reddit</a>
+        </nav>
+      </div>
+      <div class="foot-col">
+        <h4>Product</h4>
+        <nav aria-label="Footer — product">
+          <a href="/flipperhelper-pricing.html">Pricing</a>
+          <a href="/tools/">Free tools</a>
+          <a href="/compare/">Compare apps</a>
+          <a href="/changelog.html">Changelog</a>
+          <a href="/sources.html">Supported platforms</a>
+        </nav>
+      </div>
+      <div class="foot-col">
+        <h4>Company</h4>
+        <nav aria-label="Footer — company">
+          <a href="/about.html">About</a>
+          <a href="/blog/">Blog</a>
+          <a href="/press/">Press kit</a>
+          <a href="/is-flipperhelper-legit.html">Is FlipperHelper legit?</a>
+          <a href="/flipperhelper-review.html">Review</a>
+        </nav>
+      </div>
+      <div class="foot-col">
+        <h4>Help &amp; legal</h4>
+        <nav aria-label="Footer — help and legal">
+          <a href="mailto:support@flipperhelper.app">Support</a>
+          <a href="/faq.html">FAQ</a>
+          <a href="/privacy.html">Privacy</a>
+          <a href="/terms.html">Terms</a>
+        </nav>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>Community at <a href="https://www.reddit.com/r/flipperhelper/">r/flipperhelper</a></span>
+      <span>© 2025–2026 Oleksandr Prudnikov. Built for Valentina — and every reseller up before dawn.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="depop-fee-calculator.js?v=1" defer></script>
+<script data-goatcounter="https://grommash9.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="/store-link-source.js"></script>
+</body>
+</html>
