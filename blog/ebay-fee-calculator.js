@@ -1,4 +1,5 @@
 (function () {
+    var shared = typeof module !== 'undefined' && module.exports ? require('./fee-calculator-shared.js') : window.FeeCalculatorShared;
     var NO_UPPER_LIMIT = Infinity;
     var RATE_6_9_TO_1000_THEN_3 = [[1000, 6.9], [NO_UPPER_LIMIT, 3]];
     var RATE_10_9_TO_500_7_9_TO_1000_THEN_3 = [[500, 10.9], [1000, 7.9], [NO_UPPER_LIMIT, 3]];
@@ -121,16 +122,6 @@
     var BUYER_PROTECTION_FLAT_FEE = 0.10;
     var BUYER_PROTECTION_BANDS = [[20, 7], [300, 4], [4000, 2], [NO_UPPER_LIMIT, 0]];
     var SMALL_ORDER_LIMIT_PENCE = 1000;
-    var HIGHEST_ITEM_PRICE_PENCE = 10000000;
-    var PENCE_RECHECKED_FOR_ROUNDING = 100;
-
-    function roundToPence(amount) {
-        return Math.round(Number((amount * 100).toFixed(6))) / 100;
-    }
-
-    function percentOf(amount, rate) {
-        return amount * rate / 100;
-    }
 
     function findCategory(id) {
         for (var g = 0; g < CATEGORY_GROUPS.length; g++) {
@@ -147,7 +138,7 @@
         var bandStart = 0;
         for (var i = 0; i < bands.length && amount > bandStart; i++) {
             var bandEnd = bands[i][0];
-            fee += percentOf(Math.min(amount, bandEnd) - bandStart, bands[i][1]);
+            fee += shared.percentOf(Math.min(amount, bandEnd) - bandStart, bands[i][1]);
             bandStart = bandEnd;
         }
         return fee;
@@ -161,7 +152,7 @@
     function finalValueFeePercentPart(category, itemPrice, totalSale, sellerLevel) {
         var level = SELLER_LEVELS[sellerLevel];
         var categoryFee = bandedFee(totalSale, categoryBands(category, itemPrice)) * (1 - level.feeDiscount);
-        return categoryFee + percentOf(totalSale, level.extraPoints);
+        return categoryFee + shared.percentOf(totalSale, level.extraPoints);
     }
 
     function perOrderFee(category, totalSale) {
@@ -177,28 +168,28 @@
 
     function buyerProtectionFee(itemPrice) {
         if (itemPrice <= 0) return 0;
-        return roundToPence(BUYER_PROTECTION_FLAT_FEE + bandedFee(itemPrice, BUYER_PROTECTION_BANDS));
+        return shared.roundMoney(BUYER_PROTECTION_FLAT_FEE + bandedFee(itemPrice, BUYER_PROTECTION_BANDS));
     }
 
     function calculateEbayFees(input) {
         var totalSale = input.itemPrice + input.postageCharged;
         var isBusiness = input.sellerType === 'business';
         var fees = {
-            finalValueFee: isBusiness ? roundToPence(finalValueFeePercentPart(input.category, input.itemPrice, totalSale, input.sellerLevel)) : 0,
+            finalValueFee: isBusiness ? shared.roundMoney(finalValueFeePercentPart(input.category, input.itemPrice, totalSale, input.sellerLevel)) : 0,
             perOrderFee: isBusiness && totalSale > 0 ? perOrderFee(input.category, totalSale) : 0,
-            regulatoryFee: isBusiness ? roundToPence(percentOf(totalSale, REGULATORY_FEE_RATE)) : 0,
-            internationalFee: roundToPence(percentOf(totalSale, internationalFeeRate(input.sellerType, input.buyerLocation))),
-            promotedFee: roundToPence(percentOf(totalSale, input.promotedRate))
+            regulatoryFee: isBusiness ? shared.roundMoney(shared.percentOf(totalSale, REGULATORY_FEE_RATE)) : 0,
+            internationalFee: shared.roundMoney(shared.percentOf(totalSale, internationalFeeRate(input.sellerType, input.buyerLocation))),
+            promotedFee: shared.roundMoney(shared.percentOf(totalSale, input.promotedRate))
         };
         var feesBeforeVat = fees.finalValueFee + fees.perOrderFee + fees.regulatoryFee + fees.promotedFee +
             (isBusiness ? fees.internationalFee : 0);
         var feesWithVatIncluded = isBusiness ? 0 : fees.internationalFee;
-        fees.vat = roundToPence(percentOf(feesBeforeVat, VAT_RATE));
-        fees.totalFees = roundToPence(feesBeforeVat + fees.vat + feesWithVatIncluded);
-        fees.totalSale = roundToPence(totalSale);
-        fees.payout = roundToPence(totalSale - fees.totalFees);
-        fees.costs = roundToPence(input.itemCost + input.postageCost + input.otherCosts);
-        fees.profit = roundToPence(fees.payout - fees.costs);
+        fees.vat = shared.roundMoney(shared.percentOf(feesBeforeVat, VAT_RATE));
+        fees.totalFees = shared.roundMoney(feesBeforeVat + fees.vat + feesWithVatIncluded);
+        fees.totalSale = shared.roundMoney(totalSale);
+        fees.payout = shared.roundMoney(totalSale - fees.totalFees);
+        fees.costs = shared.roundMoney(input.itemCost + input.postageCost + input.otherCosts);
+        fees.profit = shared.roundMoney(fees.payout - fees.costs);
         fees.buyerProtectionFee = isBusiness ? 0 : buyerProtectionFee(input.itemPrice);
         return fees;
     }
@@ -208,30 +199,15 @@
         return calculateEbayFees(priced).profit;
     }
 
-    function lowestReachingPence(reaches, fromPence, toPence) {
-        while (fromPence < toPence) {
-            var middlePence = Math.floor((fromPence + toPence) / 2);
-            if (reaches(middlePence)) toPence = middlePence;
-            else fromPence = middlePence + 1;
-        }
-        return fromPence;
-    }
-
     function itemPriceForProfit(input, targetProfit) {
-        function reaches(pence) {
-            return profitAtItemPrice(input, pence / 100) >= targetProfit;
-        }
-        if (!reaches(HIGHEST_ITEM_PRICE_PENCE)) return null;
         var firstPenceOverSmallOrderLimit = Math.max(0, SMALL_ORDER_LIMIT_PENCE + 1 - Math.round(input.postageCharged * 100));
-        var crossingPence = lowestReachingPence(reaches, firstPenceOverSmallOrderLimit, HIGHEST_ITEM_PRICE_PENCE);
-        var pence = Math.min(crossingPence + PENCE_RECHECKED_FOR_ROUNDING, HIGHEST_ITEM_PRICE_PENCE);
-        while (pence > 0 && reaches(pence - 1)) pence--;
-        return pence / 100;
+        return shared.priceForProfit(function (itemPrice) {
+            return profitAtItemPrice(input, itemPrice);
+        }, targetProfit, firstPenceOverSmallOrderLimit);
     }
 
     function formatPounds(amount) {
-        var sign = amount < 0 ? '−' : '';
-        return sign + '£' + Math.abs(amount).toLocaleString('en-GB', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+        return shared.formatMoney(amount, '£');
     }
 
     function formatBandsLabel(bands) {
@@ -287,24 +263,19 @@
         categorySelect.value = DEFAULT_CATEGORY_ID;
     }
 
-    function amountFrom(name) {
-        var amount = parseFloat(form.elements[name].value);
-        return amount > 0 ? amount : 0;
-    }
-
     function readInput() {
         return {
             sellerType: form.elements.seller.value,
             category: findCategory(form.elements.category.value),
-            itemPrice: amountFrom('price'),
-            postageCharged: amountFrom('postage'),
+            itemPrice: shared.amountFrom(form, 'price'),
+            postageCharged: shared.amountFrom(form, 'postage'),
             buyerLocation: form.elements.buyer.value,
-            promotedRate: Math.min(amountFrom('ad'), 100),
+            promotedRate: Math.min(shared.amountFrom(form, 'ad'), 100),
             sellerLevel: form.elements.level.value,
-            itemCost: amountFrom('cost'),
-            postageCost: amountFrom('postagecost'),
-            otherCosts: amountFrom('other'),
-            targetProfit: amountFrom('target')
+            itemCost: shared.amountFrom(form, 'cost'),
+            postageCost: shared.amountFrom(form, 'postagecost'),
+            otherCosts: shared.amountFrom(form, 'other'),
+            targetProfit: shared.amountFrom(form, 'target')
         };
     }
 
@@ -314,10 +285,6 @@
 
     function deductionLine(label, amount) {
         return amount > 0 ? line(label, -amount) : '';
-    }
-
-    function percentText(part, whole) {
-        return whole > 0 ? (part / whole * 100).toFixed(1) + '%' : '0%';
     }
 
     function finalValueFeeLabel(input) {
@@ -344,7 +311,7 @@
 
     function summarySentence(input, fees) {
         var sentence = 'On a ' + formatPounds(fees.totalSale) + ' sale (item plus postage), eBay takes ' +
-            formatPounds(fees.totalFees) + ' (' + percentText(fees.totalFees, fees.totalSale) + '). You receive ' +
+            formatPounds(fees.totalFees) + ' (' + shared.percentText(fees.totalFees, fees.totalSale) + '). You receive ' +
             formatPounds(fees.payout) + '.';
         if (fees.costs > 0) {
             sentence += ' After your costs of ' + formatPounds(fees.costs) + ', your ' +
@@ -360,9 +327,9 @@
             deductionLine('Your postage cost', input.postageCost) +
             deductionLine('Packaging and other costs', input.otherCosts) +
             line(fees.profit >= 0 ? 'Your profit' : 'Your loss', fees.profit, 'calc-total ' + (fees.profit >= 0 ? 'calc-profit' : 'calc-loss')) +
-            '<div class="calc-line"><span>Margin (profit &divide; (sale price + postage))</span><span>' + percentText(fees.profit, fees.totalSale) + '</span></div>';
+            '<div class="calc-line"><span>Margin (profit &divide; (sale price + postage))</span><span>' + shared.percentText(fees.profit, fees.totalSale) + '</span></div>';
         if (input.itemCost > 0) {
-            html += '<div class="calc-line"><span>Return on the item cost (ROI)</span><span>' + percentText(fees.profit, input.itemCost) + '</span></div>';
+            html += '<div class="calc-line"><span>Return on the item cost (ROI)</span><span>' + shared.percentText(fees.profit, input.itemCost) + '</span></div>';
         }
         return html;
     }
@@ -400,7 +367,7 @@
             '<h3>Fee breakdown</h3>' +
             line('Sale price + postage', fees.totalSale) +
             feeLines(input, fees) +
-            line('Total eBay fees (' + percentText(fees.totalFees, fees.totalSale) + ' of the sale)', -fees.totalFees, 'calc-total') +
+            line('Total eBay fees (' + shared.percentText(fees.totalFees, fees.totalSale) + ' of the sale)', -fees.totalFees, 'calc-total') +
             line('You receive', fees.payout) +
             profitLines(input, fees) +
             pricingLines(input, fees) +
@@ -408,41 +375,9 @@
             buyerLines(input, fees);
     }
 
-    function applyLinkValues() {
-        var params = new URLSearchParams(window.location.search);
-        FIELD_NAMES.forEach(function (name) {
-            var value = params.get(name);
-            if (value === null) return;
-            var field = form.elements[name];
-            if (field.tagName === 'SELECT' && !field.querySelector('option[value="' + CSS.escape(value) + '"]')) return;
-            field.value = value;
-        });
-    }
-
-    function linkToThisCalculation() {
-        var params = new URLSearchParams();
-        FIELD_NAMES.forEach(function (name) {
-            var value = form.elements[name].value;
-            if (value !== '') params.set(name, value);
-        });
-        return window.location.origin + window.location.pathname + '?' + params.toString();
-    }
-
-    function copyLink() {
-        var link = linkToThisCalculation();
-        history.replaceState(null, '', link);
-        Promise.resolve().then(function () {
-            return navigator.clipboard.writeText(link);
-        }).then(function () {
-            shareStatus.textContent = 'Link copied.';
-        }, function () {
-            shareStatus.textContent = 'Copy the link from the address bar.';
-        });
-    }
-
     addCategoryOptions();
-    applyLinkValues();
+    shared.applyLinkValues(form, FIELD_NAMES);
     form.addEventListener('input', render);
-    shareButton.addEventListener('click', copyLink);
+    shared.copyLinkOnClick(form, FIELD_NAMES, shareButton, shareStatus);
     render();
 })();
