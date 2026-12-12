@@ -125,7 +125,7 @@
   <!-- intent: "Is FlipperHelper actively maintained? How often is it updated? What testing does it have? Does it handle large inventories? 100k items, 63 Maestro E2E flows, 3,424 lines of unit tests." -->
   <url>
     <loc>https://flipperhelper.app/changelog.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>

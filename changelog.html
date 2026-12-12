@@ -54,7 +54,7 @@
       "name": "Is FlipperHelper actively maintained?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. FlipperHelper is a solo-developed app with an active public changelog, a public subreddit (r/flipperhelper) for build-in-public updates, and a tested release pipeline. The most recent release was 1 December 2026."
+        "text": "Yes. FlipperHelper is a solo-developed app with an active public changelog, a public subreddit (r/flipperhelper) for build-in-public updates, and a tested release pipeline. The most recent release was 12 December 2026."
       }
     },
     {
@@ -271,7 +271,7 @@
 <header class="page-head">
   <div class="wrap">
     <h1>FlipperHelper Changelog</h1>
-    <p class="head-updated">Last updated: 4 December 2026</p>
+    <p class="head-updated">Last updated: 12 December 2026</p>
     <p class="section-lede">Public release notes for FlipperHelper, the iOS and Android reselling tracker. First commit on 20 February 2026. Shipped by a solo developer based in London, active weekly, with a full test suite gating every build.</p>
   </div>
 </header>
@@ -287,11 +287,38 @@
       <h2 class="group-label"><b>December 2026</b></h2>
       <div class="entries">
         <article class="entry">
+            <span class="when">12 December</span>
+            <h3>Photos from your other devices and your team stay visible (Android 1.9.5).</h3>
+            <p>Fixed: photos of items from your other devices or from your team no longer go blank a few hours after sync. Item lists, the dashboard, hauls and expenses now show the photo when it is on your phone.</p>
+          </article>
+        <article class="entry">
+            <span class="when">8 December</span>
+            <h3>You stay signed in, and you can sign in through the browser (Android 1.9.4).</h3>
+            <p>Fixed: you now stay signed in. Before, your session could end after 30 days, and sync then stopped without a message. The app now renews the session in the background. A short network or Google problem no longer signs you out.</p>
+            <p>New: if Google does not answer for 10 seconds when you sign in, the app offers &ldquo;Sign in through the browser&rdquo;. You can then sign in with Google in your browser.</p>
+          </article>
+        <article class="entry">
+            <span class="when">7 December</span>
+            <h3>Every expense in the All tab, and the new haul summary on iPhone (iOS 9.5.4).</h3>
+            <p>The All tab in Expenses shows every expense in date order. Before, older expenses could go missing when you had many expenses of one type.</p>
+            <p>In the haul summary, &ldquo;Items Cost&rdquo; shows only the purchase prices. Expenses linked to items count under &ldquo;Expenses&rdquo;. Net profit stays the same. Android got this change in 1.9.0.</p>
+          </article>
+        <article class="entry">
+            <span class="when">7 December</span>
+            <h3>Google sign-in no longer shows a spinner that never stops (Android 1.9.2).</h3>
+            <p>Fixed: after &ldquo;Sign in with Google&rdquo;, the screen could show a spinner that never stopped. Now, if Google does not answer, the app shows an error, and you can try again.</p>
+          </article>
+        <article class="entry">
+            <span class="when">5 December</span>
+            <h3>Every expense in the All tab (Android 1.9.1).</h3>
+            <p>The All tab in Expenses shows every expense in date order. Before, older expenses could go missing when you had many expenses of one type.</p>
+          </article>
+        <article class="entry">
             <span class="when">4 December</span>
-            <h3>A free account, editable quantity, and expenses in item lists (iOS 9.5.3, Android 1.9.0, in store review).</h3>
+            <h3>A free account, editable quantity, and expenses in item lists (Android 1.9.0 on 4 December, iOS 9.5.3 on 5 December).</h3>
             <p>You now need a free FlipperHelper account to use the app. Sign in with Apple on iPhone or with Google on Android. Items you added before you signed in move into your account. Without Pro, your items, expenses and photos stay on your device.</p>
             <p>Also in this update: item lists show the expenses next to the price, and sold items show the cost plus the expenses, then the sale price. You can change the quantity of an item when you edit it. When you turn off &ldquo;Link expenses to items&rdquo; for a haul, you can unlink all its expenses in one step. If you are in more than one team, you can switch teams in one tap. In the European Economic Area, you can choose whether to share usage data with the &ldquo;Share usage data&rdquo; switch in Settings.</p>
-            <p>On Android only: in the haul summary, &ldquo;Items Cost&rdquo; shows only the purchase prices, and all expenses are under &ldquo;Expenses&rdquo;. iPhone gets this in the next update. Big amounts now fit on one line in item lists, celebration screens and share cards.</p>
+            <p>On Android only: in the haul summary, &ldquo;Items Cost&rdquo; shows only the purchase prices, and all expenses are under &ldquo;Expenses&rdquo;. iPhone got this in 9.5.4 on 7 December. Big amounts now fit on one line in item lists, celebration screens and share cards.</p>
           </article>
         <article class="entry">
             <span class="when">1 December</span>
@@ -316,7 +343,7 @@
           </article>
         <article class="entry">
             <span class="when">22 November</span>
-            <h3>FlipperHelper Pro, four new platforms, and haul fixes (iOS 9.4.0, Android 1.7.0).</h3>
+            <h3>FlipperHelper Pro, four new platforms, and haul fixes (Android 1.7.0 on 22 November, iOS 9.3.8 on 23 November and 9.4.0 on 26 November).</h3>
             <p>FlipperHelper Pro is an optional subscription, monthly or yearly, with the first month free. It adds sync between your devices (only what changed is sent, and a Sync Now button in Settings), a team of two people, the eBay connection (listings, sales and their fees record themselves, empty titles fill in from your listings, and the last 90 days of eBay history come in), and the web portal at <a data-goatcounter-click="web-app:/changelog.html" href="https://web.flipperhelper.app">web.flipperhelper.app</a> with the history of changes and CSV export. Read <a href="/blog/flipperhelper-pro-launch.html">what is in Pro and how it works</a>. The free app stays free.</p>
             <p>Also in this update: four new selling platforms, Vendora, Chrono24, TCGplayer and Cardmarket. Hauls: an item you uncheck now stays on the Edit screen until you save, even if it is outside the haul dates; the currency and exchange rate tool is now in haul Edit and applies only when you save; and a new &ldquo;Link expenses to items&rdquo; switch. On iPhone, a later start date moves the end date with it, so Save stays on. On Android, a new haul that ends on its start day can now be saved, and &ldquo;Link existing&rdquo; no longer lists other hauls&rsquo; expenses. A &ldquo;Share usage analytics&rdquo; switch in Settings turns usage analytics off. After the first item of the day, the app asks for the entry fee; you can record a sale for 0; and amount and exchange rate fields say what is wrong. When the server is slow, the app says so and lets you cancel. All waiting photos now upload; before, the upload stopped after 20 items. The delete account dialog now says the account is deleted on all your devices. Share cards show the ShopThing and Cardmarket logos on a dark backdrop. On iPhone only: the app imports Android backups, shows a message when your Apple email is not verified, and rounds amounts half up.</p>
           </article>
@@ -327,9 +354,26 @@
       <h2 class="group-label"><b>October 2026</b></h2>
       <div class="entries">
         <article class="entry">
+            <span class="when">22 October</span>
+            <h3>Swappa and the Hungarian forint (iOS 9.3.0 on 22 October, Android 1.6.1).</h3>
+            <p>Swappa is a new selling platform. You can list items there and mark them as sold there. The Hungarian forint (HUF) is a new currency.</p>
+          </article>
+        <article class="entry">
             <span class="when">1 October</span>
             <h3>Quantity, partial sales, and duplicate item (iOS &amp; Android).</h3>
             <p>An item can now represent several identical units. Switch on the optional Quantity field under Customize fields on the Add Item screen, enter a quantity when you add an item, and the price you pay is the total &mdash; FlipperHelper works out the cost per unit. Sell the units in parts, each sale with its own platform, date, price, currency, and payment method: an item with units still unsold stays in Listed while also showing in Sold, its card shows the cost and profit of only the units that actually sold, and if you sold across several platforms every platform&rsquo;s icon appears on the card. Each sale can be cancelled individually, and CSV exports list one row per sale plus a row for the stock still unsold. Also new: a Duplicate button on the item screen copies an item (photos, listing details, linked expenses, and its haul), you can create a haul before you have any items so you can start linking expenses straight away, and Polish Z&#322;oty (PLN) is now a supported currency. Fixed on iPhone: the eBay logo was missing from platform icons.</p>
+          </article>
+      </div>
+    </div>
+
+    <div class="month">
+      <h2 class="group-label"><b>September 2026</b></h2>
+      <div class="entries">
+        <article class="entry">
+            <span class="when">12 September</span>
+            <h3>Sign-in, and safer haul currency and date changes (iOS 9.1.0).</h3>
+            <p>Changes to sign-in and account setup. On the haul currency screen, a fix to the currency of an item no longer changes your expenses, and your home currency is always there. Your home currency always sorts last in the currency list.</p>
+            <p>When you add an item or an expense inside the dates of a haul, the app can link it to the haul and remember your choice. When you edit the dates of a haul, the app no longer unlinks items you already added without a question. &ldquo;Delete all data&rdquo; is safer when the app cannot reach the server. Confirmation popups, for example Log out, show in the correct position.</p>
           </article>
       </div>
     </div>
