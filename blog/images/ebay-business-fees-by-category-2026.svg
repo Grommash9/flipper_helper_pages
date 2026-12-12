@@ -11,7 +11,7 @@
 
   <!-- Title -->
   <text x="360" y="38" text-anchor="middle" font-size="18" font-weight="700" fill="#1A1A2E">eBay Business Seller: Final Value Fees by Category</text>
-  <text x="360" y="60" text-anchor="middle" font-size="13" fill="#888">Rates checked November 2026 (excl. VAT). Private sellers pay 0%.</text>
+  <text x="360" y="60" text-anchor="middle" font-size="13" fill="#888">Rates checked December 2026 (excl. VAT). Private sellers pay 0%.</text>
 
   <!-- Chart: horizontal bars -->
   <!-- x: 220 to 620 maps to 0% to 14% -->
