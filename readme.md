@@ -16,11 +16,14 @@ That only saves locally. To put the site live:
 git push origin main
 ```
 
-A `pre-commit` hook runs on every commit and takes care of two things people forget:
+A `pre-commit` hook runs on every commit and takes care of three things people forget:
 
 - stages edits to files already in the repo, so nothing is left behind;
 - re-runs `node build-search-index.js` when any HTML changed, so site search matches the
-  page titles. Brand-new files are never added automatically — the hook lists them instead.
+  page titles. Brand-new files are never added automatically — the hook lists them instead;
+- runs `python3 govuk_style_check.py` on each new page in `blog/` and stops the commit when the
+  page breaks the GOV.UK style rules (short sentences and paragraphs, plain words, money and
+  list format).
 
 Committing with nothing staged still stops once ("no changes added to commit") because git
 looks at the staged list before the hook runs — the hook says so, and the same command works
