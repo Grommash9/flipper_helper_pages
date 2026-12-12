@@ -35,6 +35,7 @@ def article_body(page):
     body = re.search(r'<article[^>]*>(.*?)</article>', page, re.S) or re.search(r'<main[^>]*>(.*?)</main>', page, re.S)
     content = body.group(1) if body else page
     content = re.sub(r'<(script|style|nav|footer)[^>]*>.*?</\1>', ' ', content, flags=re.S)
+    content = re.sub(r'<p class="cite">.*?</p>', ' ', content, flags=re.S)
     return re.sub(r'<section[^>]*class="[^"]*post-cta[^"]*"[^>]*>.*?</section>', ' ', content, flags=re.S)
 
 
