@@ -16,7 +16,7 @@ That only saves locally. To put the site live:
 git push origin main
 ```
 
-A `pre-commit` hook runs on every commit and takes care of three things people forget:
+A `pre-commit` hook runs on every commit and does three things:
 
 - stages edits to files already in the repo, so nothing is left behind;
 - re-runs `node build-search-index.js` when any HTML changed, so site search matches the
@@ -30,7 +30,7 @@ looks at the staged list before the hook runs — the hook says so, and the same
 the second time. `FH_NO_AUTOSTAGE=1 git commit …` commits exactly what you staged yourself.
 
 Hooks live outside version control, so the copy git actually runs has to be installed once
-per clone:
+per clone, and again after `githooks/pre-commit` changes:
 
 ```sh
 cp githooks/pre-commit .git/hooks/pre-commit && chmod +x .git/hooks/pre-commit

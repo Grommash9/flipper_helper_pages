@@ -4,14 +4,19 @@ import re
 import sys
 
 WORDS_TO_AVOID = [
-    'agenda', 'collaborate', 'combat', 'commit', 'pledge', 'counter',
+    'agenda', 'collaborate', 'combat', 'commit', 'pledge',
     'deploy', 'dialogue', 'disincentivise', 'empower', 'facilitate', 'focus', 'foster', 'impact',
-    'incentivise', 'initiate', 'key', 'land', 'leverage', 'liaise', 'overarching', 'progress',
+    'incentivise', 'initiate', 'leverage', 'liaise', 'overarching', 'progress',
     'promote', 'robust', 'slim down', 'streamline', 'strengthening', 'tackle', 'transform',
-    'utilise', 'drive', 'drive out', 'going forward', 'moving forward', 'in order to', 'hub',
+    'utilise', 'drive out', 'going forward', 'moving forward', 'in order to', 'hub',
     'portal', 'one-stop shop', 'ring fencing',
 ]
 NEGATIVE_CONTRACTION = re.compile(r"\b\w+n[’']t\b", re.I)
+TITLE_CASE_WORDS = {
+    'To', 'For', 'And', 'Or', 'Of', 'In', 'On', 'With', 'Your', 'You', 'How', 'What', 'Why', 'When',
+    'Where', 'Is', 'Are', 'The', 'From', 'Best', 'Sell', 'Selling', 'Guide', 'Fees', 'Tips', 'Online',
+    'Free', 'Things', 'Items', 'Money', 'Complete',
+}
 QUOTED = re.compile(r'“[^”]*”|‘[^’]*’(?!\w)')
 
 
@@ -34,7 +39,7 @@ def article_body(page):
 
 
 def split_sentences(text):
-    return [s for s in re.split(r'(?:(?<=[.!?])|(?<=[.!?][”’]))\s+(?=[A-Z“‘£0-9]|e[A-Z])', text) if s.strip()]
+    return [s for s in re.split(r'(?:(?<=[.!?])|(?<=[.!?][”’]))\s+(?=[A-Z“‘£0-9]|[a-z][A-Z])', text) if s.strip()]
 
 
 def word_count(sentence):
@@ -59,16 +64,14 @@ def check_words(text, report):
     for match in NEGATIVE_CONTRACTION.finditer(unquoted):
         report('negative contraction', unquoted[max(0, match.start() - 40):match.end() + 20])
     for word in WORDS_TO_AVOID:
-        for match in re.finditer(r'\b' + word_forms(word) + r'\b', unquoted, re.I):
+        for match in re.finditer(r'\b' + word_forms(word) + r'\b', unquoted):
             report(f'word to avoid "{word}"', unquoted[max(0, match.start() - 40):match.end() + 30])
     for match in re.finditer(r'\b(e\.?g|i\.?e|etc)\b\.?', unquoted, re.I):
         report('eg, ie or etc', unquoted[max(0, match.start() - 30):match.end() + 20])
-    for match in re.finditer(r'£\d[\d,]*\.00\b|£0\.\d\d\b|\b\d+p\b', unquoted):
+    for match in re.finditer(r'£\d[\d,]*\.00\b|£0\.\d\d\b|\b\d{1,2}p\b', unquoted):
         report('money format (no .00, write pence in full)', unquoted[max(0, match.start() - 30):match.end() + 20])
     for match in re.finditer(r'[£\d%]\s?[–—-]\s?[£\d]', unquoted):
         report('range with a dash (use "to")', unquoted[max(0, match.start() - 30):match.end() + 20])
-    for match in re.finditer(r'\d%?\s?\+', unquoted):
-        report('plus sign (write "plus" or "or more")', unquoted[max(0, match.start() - 30):match.end() + 20])
     for match in re.finditer(r'\s&\s', unquoted):
         report('ampersand (use "and")', unquoted[max(0, match.start() - 30):match.end() + 20])
 
@@ -90,8 +93,8 @@ def check_bullets(content, report):
 def check_headings(page, report):
     for level, heading in re.findall(r'<h([1-3])[^>]*>(.*?)</h\1>', page, re.S):
         words = plain_text(heading).split()
-        capitalised = [w for w in words[1:] if w[:1].isupper() and not w.isupper()]
-        if len(words) >= 3 and len(capitalised) > len(words) / 2:
+        capitalised_common_words = [w for w in words[1:] if w.strip(',:?') in TITLE_CASE_WORDS]
+        if capitalised_common_words:
             report(f'h{level} in title case (use sentence case)', plain_text(heading))
 
 
@@ -99,16 +102,24 @@ def places_of(keyword, text):
     return keyword.lower() in text.lower()
 
 
+def first_match(pattern, text):
+    match = re.search(pattern, text, re.S)
+    return match.group(1) if match else ''
+
+
 def check_title_and_summary(page, keywords, report):
-    title = plain_text(re.search(r'<title>(.*?)</title>', page, re.S).group(1))
-    description = html.unescape(re.search(r'<meta name="description" content="([^"]*)"', page).group(1))
+    title = plain_text(first_match(r'<title>(.*?)</title>', page))
+    description = html.unescape(first_match(r'<meta name="description" content="([^"]*)"', page))
+    for name, text in [('<title>', title), ('meta description', description)]:
+        if not text:
+            report(f'missing {name}', name)
     if len(title) > 65:
         report(f'title of {len(title)} characters (65 or less, always under 70)', title)
     check_words(f'{title}. {description}', report)
     if len(description) > 160:
         report(f'description of {len(description)} characters (max 160)', description)
-    h1 = plain_text(re.search(r'<h1[^>]*>(.*?)</h1>', page, re.S).group(1))
-    first_paragraph = plain_text(re.search(r'<p>(.*?)</p>', article_body(page), re.S).group(1))
+    h1 = plain_text(first_match(r'<h1[^>]*>(.*?)</h1>', page))
+    first_paragraph = plain_text(first_match(r'<p>(.*?)</p>', article_body(page)))
     headings = ' '.join(plain_text(h) for h in re.findall(r'<h2[^>]*>(.*?)</h2>', page, re.S))
     body = plain_text(article_body(page)).lower()
     for keyword in keywords:
