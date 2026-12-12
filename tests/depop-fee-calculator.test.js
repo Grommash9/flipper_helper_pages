@@ -132,7 +132,9 @@ test('fee figures in the page text match the calculator', () => {
         `The total is then ${calculator.formatMoney(largeBoosted.totalFees, 'us')}`,
         `Depop takes ${calculator.formatMoney(small.totalFees, 'us')}. eBay takes ${calculator.formatMoney(ebay.totalFees, 'us')} in most categories`,
         `label pays ${calculator.formatMoney(smallBoosted.totalFees, 'us')}`,
-        `so it gives ${calculator.formatMoney(ukBoosted.totalFees, 'uk')} for the same sale`
+        `so it gives ${calculator.formatMoney(ukBoosted.totalFees, 'uk')} for the same sale`,
+        `matches the US rate of ${calculator.COUNTRIES.us.processingRate}% plus ${calculator.formatMoney(calculator.COUNTRIES.us.processingFixedFee, 'us')}`,
+        `gives the UK rate: ${calculator.COUNTRIES.uk.processingRate}% plus ${Math.round(calculator.COUNTRIES.uk.processingFixedFee * 100)} pence`
     ];
     for (const text of expected) {
         assert.ok(page.includes(text), text);
