@@ -521,6 +521,22 @@
     <priority>0.65</priority>
   </url>
 
+  <!-- intent: "Free eBay fee calculator for US sellers. Category rates, sales tax, the per-order fee, Promoted Listings and the international fee, with profit, margin, ROI and the break-even price. Rates checked in December 2026." -->
+  <url>
+    <loc>https://flipperhelper.app/blog/ebay-fee-calculator-us.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+  </url>
+
+  <!-- intent: "eBay fees for US sellers: final value fees by category, the per-order fee, listing fees, the international fee, Promoted Listings, Store subscriptions and a worked example. Checked in December 2026." -->
+  <url>
+    <loc>https://flipperhelper.app/blog/ebay-selling-fees-us.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+  </url>
+
   <!-- intent: "Complete eBay UK selling fees breakdown for 2026. Private sellers now sell free. Business final value fees by category and what changed in February." -->
   <url>
     <loc>https://flipperhelper.app/blog/ebay-selling-fees-uk-2026.html</loc>
