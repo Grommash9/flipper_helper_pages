@@ -529,6 +529,14 @@
     <priority>0.65</priority>
   </url>
 
+  <!-- intent: "Free Poshmark fee calculator for sellers in the US and Canada. The Poshmark fee, the Texas Seller Fee Tax and GST/HST on the fee, with earnings, profit, margin, ROI and the break-even price. Fees checked in December 2026." -->
+  <url>
+    <loc>https://flipperhelper.app/blog/poshmark-fee-calculator.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+  </url>
+
   <!-- intent: "Free Depop fee calculator for sellers in the US, the UK and Australia. The payment processing fee, the boosting fee and US sales tax, with profit, margin, ROI and the break-even price. Fees checked in December 2026." -->
   <url>
     <loc>https://flipperhelper.app/blog/depop-fee-calculator.html</loc>
