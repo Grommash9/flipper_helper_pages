@@ -1,4 +1,5 @@
 (function () {
+    var shared = typeof module !== 'undefined' && module.exports ? require('./fee-calculator-shared.js') : window.FeeCalculatorShared;
     var COUNTRIES = {
         us: { symbol: '$', flatFee: 2.95, percentFeeFrom: 15, percentFee: 20 },
         ca: { symbol: 'C$', flatFee: 3.95, percentFeeFrom: 20, percentFee: 20 }
@@ -21,16 +22,6 @@
     ];
 
     var TEXAS_TAXED_SHARE_OF_FEE = 80;
-    var HIGHEST_SALE_PRICE_CENTS = 10000000;
-    var CENTS_RECHECKED_FOR_ROUNDING = 100;
-
-    function roundToCents(amount) {
-        return Math.round(Number((amount * 100).toFixed(6))) / 100;
-    }
-
-    function percentOf(amount, rate) {
-        return amount * rate / 100;
-    }
 
     function findProvince(id) {
         for (var i = 0; i < PROVINCES.length; i++) {
@@ -46,12 +37,12 @@
     function poshmarkFeeOf(countryFees, salePrice) {
         if (salePrice <= 0) return 0;
         if (isFlatFeeSale(countryFees, salePrice)) return countryFees.flatFee;
-        return roundToCents(percentOf(salePrice, countryFees.percentFee));
+        return shared.roundMoney(shared.percentOf(salePrice, countryFees.percentFee));
     }
 
     function taxOnFeeOf(input, poshmarkFee) {
-        if (input.country === 'ca') return roundToCents(percentOf(poshmarkFee, findProvince(input.province).taxRate));
-        return roundToCents(percentOf(percentOf(poshmarkFee, TEXAS_TAXED_SHARE_OF_FEE), input.texasTaxRate));
+        if (input.country === 'ca') return shared.roundMoney(shared.percentOf(poshmarkFee, findProvince(input.province).taxRate));
+        return shared.roundMoney(shared.percentOf(shared.percentOf(poshmarkFee, TEXAS_TAXED_SHARE_OF_FEE), input.texasTaxRate));
     }
 
     function calculatePoshmarkFees(input) {
@@ -60,10 +51,10 @@
             poshmarkFee: poshmarkFee,
             taxOnFee: taxOnFeeOf(input, poshmarkFee)
         };
-        fees.totalFees = roundToCents(fees.poshmarkFee + fees.taxOnFee);
-        fees.earnings = roundToCents(input.salePrice - fees.totalFees - input.shippingDiscount);
-        fees.costs = roundToCents(input.itemCost + input.otherCosts);
-        fees.profit = roundToCents(fees.earnings - fees.costs);
+        fees.totalFees = shared.roundMoney(fees.poshmarkFee + fees.taxOnFee);
+        fees.earnings = shared.roundMoney(input.salePrice - fees.totalFees - input.shippingDiscount);
+        fees.costs = shared.roundMoney(input.itemCost + input.otherCosts);
+        fees.profit = shared.roundMoney(fees.earnings - fees.costs);
         return fees;
     }
 
@@ -71,30 +62,14 @@
         return calculatePoshmarkFees(Object.assign({}, input, { salePrice: salePrice })).profit;
     }
 
-    function lowestReachingCents(reaches, fromCents, toCents) {
-        while (fromCents < toCents) {
-            var middleCents = Math.floor((fromCents + toCents) / 2);
-            if (reaches(middleCents)) toCents = middleCents;
-            else fromCents = middleCents + 1;
-        }
-        return fromCents;
-    }
-
     function salePriceForProfit(input, targetProfit) {
-        function reaches(cents) {
-            return profitAtSalePrice(input, cents / 100) >= targetProfit;
-        }
-        if (!reaches(HIGHEST_SALE_PRICE_CENTS)) return null;
-        var percentFeeFromCents = COUNTRIES[input.country].percentFeeFrom * 100;
-        var crossingCents = lowestReachingCents(reaches, percentFeeFromCents, HIGHEST_SALE_PRICE_CENTS);
-        var cents = Math.min(crossingCents + CENTS_RECHECKED_FOR_ROUNDING, HIGHEST_SALE_PRICE_CENTS);
-        while (cents > 0 && reaches(cents - 1)) cents--;
-        return cents / 100;
+        return shared.priceForProfit(function (salePrice) {
+            return profitAtSalePrice(input, salePrice);
+        }, targetProfit, COUNTRIES[input.country].percentFeeFrom * 100);
     }
 
     function formatMoney(amount, countryCode) {
-        var sign = amount < 0 ? '−' : '';
-        return sign + COUNTRIES[countryCode].symbol + Math.abs(amount).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+        return shared.formatMoney(amount, COUNTRIES[countryCode].symbol);
     }
 
     var calculator = {
@@ -128,22 +103,17 @@
         provinceSelect.value = DEFAULT_PROVINCE_ID;
     }
 
-    function amountFrom(name) {
-        var amount = parseFloat(form.elements[name].value);
-        return amount > 0 ? amount : 0;
-    }
-
     function readInput() {
         var country = form.elements.country.value;
         return {
             country: country,
-            salePrice: amountFrom('price'),
-            shippingDiscount: amountFrom('discount'),
-            texasTaxRate: Math.min(amountFrom('texas'), 100),
+            salePrice: shared.amountFrom(form, 'price'),
+            shippingDiscount: shared.amountFrom(form, 'discount'),
+            texasTaxRate: Math.min(shared.amountFrom(form, 'texas'), 100),
             province: form.elements.province.value,
-            itemCost: amountFrom('cost'),
-            otherCosts: amountFrom('other'),
-            targetProfit: amountFrom('target')
+            itemCost: shared.amountFrom(form, 'cost'),
+            otherCosts: shared.amountFrom(form, 'other'),
+            targetProfit: shared.amountFrom(form, 'target')
         };
     }
 
@@ -153,10 +123,6 @@
 
     function deductionLine(input, label, amount) {
         return amount > 0 ? line(input, label, -amount) : '';
-    }
-
-    function percentText(part, whole) {
-        return whole > 0 ? (part / whole * 100).toFixed(1) + '%' : '0%';
     }
 
     function shippingDiscountLabel(input) {
@@ -179,7 +145,7 @@
 
     function summarySentence(input, fees) {
         var sentence = 'For a sale of ' + formatMoney(input.salePrice, input.country) + ', Poshmark takes ' +
-            formatMoney(fees.totalFees, input.country) + ' (' + percentText(fees.totalFees, input.salePrice) + '). You earn ' +
+            formatMoney(fees.totalFees, input.country) + ' (' + shared.percentText(fees.totalFees, input.salePrice) + '). You earn ' +
             formatMoney(fees.earnings, input.country) + '.';
         if (fees.costs > 0) {
             sentence += ' After your costs of ' + formatMoney(fees.costs, input.country) + ', your ' +
@@ -194,15 +160,15 @@
             deductionLine(input, 'What you paid for the item', input.itemCost) +
             deductionLine(input, 'Packaging and other costs', input.otherCosts) +
             line(input, fees.profit >= 0 ? 'Your profit' : 'Your loss', fees.profit, 'calc-total ' + (fees.profit >= 0 ? 'calc-profit' : 'calc-loss')) +
-            '<div class="calc-line"><span>Margin (profit &divide; sale price)</span><span>' + percentText(fees.profit, input.salePrice) + '</span></div>';
+            '<div class="calc-line"><span>Margin (profit &divide; sale price)</span><span>' + shared.percentText(fees.profit, input.salePrice) + '</span></div>';
         if (input.itemCost > 0) {
-            html += '<div class="calc-line"><span>Return on the item cost (ROI)</span><span>' + percentText(fees.profit, input.itemCost) + '</span></div>';
+            html += '<div class="calc-line"><span>Return on the item cost (ROI)</span><span>' + shared.percentText(fees.profit, input.itemCost) + '</span></div>';
         }
         return html;
     }
 
     function priceSentence(input, label, price) {
-        if (price === null) return '<p class="calc-answer">' + label + ': it needs a sale price over ' + formatMoney(HIGHEST_SALE_PRICE_CENTS / 100, input.country) + '.</p>';
+        if (price === null) return '<p class="calc-answer">' + label + ': it needs a sale price over ' + formatMoney(shared.HIGHEST_PRICE_CENTS / 100, input.country) + '.</p>';
         return '<p class="calc-answer">' + label + ': sell the item for <strong>' + formatMoney(price, input.country) + '</strong> or more.</p>';
     }
 
@@ -228,7 +194,7 @@
             line(input, 'Sale price', input.salePrice) +
             deductionLine(input, poshmarkFeeLabel(input), fees.poshmarkFee) +
             deductionLine(input, taxOnFeeLabel(input), fees.taxOnFee) +
-            line(input, 'Total Poshmark fees (' + percentText(fees.totalFees, input.salePrice) + ' of the sale price)', -fees.totalFees, 'calc-total') +
+            line(input, 'Total Poshmark fees (' + shared.percentText(fees.totalFees, input.salePrice) + ' of the sale price)', -fees.totalFees, 'calc-total') +
             deductionLine(input, shippingDiscountLabel(input), input.shippingDiscount) +
             line(input, 'You earn', fees.earnings) +
             profitLines(input, fees) +
@@ -236,41 +202,9 @@
             '</div>';
     }
 
-    function applyLinkValues() {
-        var params = new URLSearchParams(window.location.search);
-        FIELD_NAMES.forEach(function (name) {
-            var value = params.get(name);
-            if (value === null) return;
-            var field = form.elements[name];
-            if (field.tagName === 'SELECT' && !field.querySelector('option[value="' + CSS.escape(value) + '"]')) return;
-            field.value = value;
-        });
-    }
-
-    function linkToThisCalculation() {
-        var params = new URLSearchParams();
-        FIELD_NAMES.forEach(function (name) {
-            var value = form.elements[name].value;
-            if (value !== '') params.set(name, value);
-        });
-        return window.location.origin + window.location.pathname + '?' + params.toString();
-    }
-
-    function copyLink() {
-        var link = linkToThisCalculation();
-        history.replaceState(null, '', link);
-        Promise.resolve().then(function () {
-            return navigator.clipboard.writeText(link);
-        }).then(function () {
-            shareStatus.textContent = 'Link copied.';
-        }, function () {
-            shareStatus.textContent = 'Copy the link from the address bar.';
-        });
-    }
-
     addProvinceOptions();
-    applyLinkValues();
+    shared.applyLinkValues(form, FIELD_NAMES);
     form.addEventListener('input', render);
-    shareButton.addEventListener('click', copyLink);
+    shared.copyLinkOnClick(form, FIELD_NAMES, shareButton, shareStatus);
     render();
 })();
