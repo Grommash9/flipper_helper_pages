@@ -91,7 +91,7 @@
             <article>
                 <a href="/" class="post-back">&larr; Back home</a>
                 <h1>Privacy Policy</h1>
-                <p class="post-updated">Last updated: December 13, 2026</p>
+                <p class="post-updated">Last updated: December 15, 2026</p>
 
                 <section>
                     <h2>Introduction</h2>
@@ -116,6 +116,7 @@
                     <ul>
                         <li><strong>Cloud sync:</strong> Your records and photos are also stored on our servers, so they sync across your devices and with your team. Members of a Pro owner's team sync the records in that team.</li>
                         <li><strong>eBay connection (optional, needs your own Pro subscription):</strong> If you connect your eBay account, we store the connection and details of your own eBay listings and sales. We keep copies of eBay requests and responses for 90 days.</li>
+                        <li><strong>Bank statement import (web portal):</strong> If you upload a PDF bank statement, an AI service (Anthropic) reads it and finds the transactions. We delete the file after it is processed. We keep the transactions until you delete the import or your account.</li>
                         <li><strong>If Pro ends:</strong> Records and photos that were already synced stay on our servers, without syncing, until you delete your account. New records stay on your device.</li>
                         <li><strong>Usage analytics, account and Google Drive:</strong> The same rules as in the free version apply.</li>
                     </ul>
@@ -169,7 +170,22 @@
                         <li><strong>Reselling Records:</strong> The purchase, sale, market, seller, expense, and haul records you sync, so they are available across your devices. Each synced change records which account and which installation made it, with a short device description such as "iPhone · iOS 18.2".</li>
                         <li><strong>Photos:</strong> The item photos you sync, so they are available across your devices.</li>
                         <li><strong>eBay Account Connection (Optional, Your Own Pro Subscription):</strong> If you connect your eBay account, we store an encrypted authorization token and your eBay username/user ID. We receive details of your own eBay listings and sales—such as title, SKU, price, fees, and dates—from eBay's notifications and APIs, so new activity is added to your records automatically. To support and debug this connection, we also keep a complete copy of each request we send to eBay's APIs and each response we receive, for 90 days. Authorization tokens and keys are removed from these copies. The copies can include personal data of your buyers that eBay returns with an order, such as their names and addresses.</li>
-                        <li><strong>Subscription Status:</strong> Your Apple App Store or Google Play subscription status, used to confirm you have an active Pro subscription.</li>
+                        <li><strong>Subscription Status:</strong> Your Apple App Store or Google Play subscription status and the country of your store account, used to confirm you have an active Pro subscription and to check where bank statement import is available.</li>
+                    </ul>
+
+                    <h3>Bank Statement Import (Pro, Web Portal)</h3>
+                    <p>With Pro, you can upload a PDF bank statement on the FlipperHelper web portal (<a href="https://web.flipperhelper.app" target="_blank" rel="noopener">web.flipperhelper.app</a>). The import is available only in some countries. We use the country of the App Store or Google Play account that pays for Pro. For a team, this is the country of the team owner's subscription. When you upload a statement, we collect:</p>
+                    <ul>
+                        <li><strong>The Statement File:</strong> The full PDF file. It can contain your name, your address, your account number, and every transaction on the statement, including the names of people you paid or received money from.</li>
+                        <li><strong>Import Details:</strong> The file name, a fingerprint (hash) of the file to find repeated uploads, the file size, the upload time, and the status of the import.</li>
+                        <li><strong>Import Results:</strong> The transactions found in the file: the date and time, the description as printed on the statement, the name of the person or business you paid or received money from, whether that is a person or a business, the amount, the currency, and the balance after the transaction. Also a summary of the statement (account type, opening and closing balance, and money in and money out totals), and a suggested category, a short description, and the confidence of the suggestion for each payment.</li>
+                        <li><strong>Usage Limits:</strong> The number of statements you import each month and the cost of the AI processing for your team, so we can apply monthly limits.</li>
+                    </ul>
+                    <p>An AI service, Anthropic, reads the full file for us. It checks that the file is a bank statement, finds the transactions, and suggests a business expense category for each payment. To find out what an unknown business is, the AI service can search the web for the business name and town. We instruct it not to search for the names of private persons, card numbers, or references.</p>
+                    <p>We also keep two kinds of data that are not linked to you:</p>
+                    <ul>
+                        <li><strong>Bank Statistics:</strong> For each month, we count how many statements of each bank and bank country passed or failed our checks. For example: "December 2026, United Kingdom, Monzo, passed: 14". These counts have no account ID, no import ID, and no exact time. We do not show the bank to you or store it with your import.</li>
+                        <li><strong>Business Categories:</strong> When the AI service suggests a category for a name that it marks as a business, and we do not know that business yet, we add the name, the suggested category, a short description, and the dates when the name was first and last seen to a shared list. Some of these names can be names of people, for example of sole traders. We do not store your account ID or import ID with them. We review the list, and we can add a business from it to the list that later imports use.</li>
                     </ul>
                 </section>
 
@@ -185,6 +201,8 @@
                         <li><strong>Notifications:</strong> To send local reminders about unlisted items (if enabled).</li>
                         <li><strong>Market Suggestions:</strong> To suggest nearby markets based on your location (if permitted).</li>
                         <li><strong>Cloud Sync (Pro Only):</strong> To sync your records and photos across your devices and with your team, to add your eBay listings and sales to your records, and to check your Pro subscription.</li>
+                        <li><strong>Bank Statement Import (Pro):</strong> To read the statements you upload, show you the transactions and their suggested categories, and apply the monthly limits.</li>
+                        <li><strong>Bank Statistics:</strong> To see which banks' statements fail our checks, so we can fix them first, and to decide which banks to support first. These counts are not linked to you.</li>
                         <li><strong>Usage Analytics:</strong> To understand how the App is used, so we can fix problems and decide what to build next. For example, we look at active users, which features are used, and how fast the App starts.</li>
                         <li><strong>Diagnostics:</strong> To find and fix crashes, failed requests, and sync problems.</li>
                         <li><strong>eBay Support (Pro, Optional):</strong> To investigate problems with your eBay connection, using the copies of eBay requests and responses described above.</li>
@@ -221,7 +239,7 @@
                     <p>For every FlipperHelper account, free or Pro, your account details are stored on our behalf using Amazon Web Services (AWS) infrastructure. With Pro, the information listed under "Pro Cloud Sync (Pro Only)" above, including your photos, is also stored there, rather than only on your device, so it can sync across your devices. This data is encrypted in transit, and sensitive fields such as your eBay authorization token are also encrypted at rest. Synced photos are kept in private storage that is encrypted at rest.</p>
 
                     <h3>Where Your Data Is Stored (Free and Pro)</h3>
-                    <p>Our servers run on AWS. Account data, and with Pro, synced records and photos, are stored in the United States (N. Virginia), with copies in the European Union (Frankfurt) and Australia (Sydney). Usage analytics that reach our servers are stored in the United States (N. Virginia). Diagnostic reports and server logs are kept in the AWS region that handled the request: the United States, the European Union, or Australia. TelemetryDeck processes the automatic signals that older versions of the App send, under its own privacy policy (see "Third-Party Services").</p>
+                    <p>Our servers run on AWS. Account data, and with Pro, synced records and photos, are stored in the United States (N. Virginia), with copies in the European Union (Frankfurt) and Australia (Sydney). Usage analytics that reach our servers are stored in the United States (N. Virginia). Diagnostic reports and server logs are kept in the AWS region that handled the request: the United States, the European Union, or Australia. An uploaded bank statement file is stored in the AWS region that handled the upload until it is processed. Import results are stored like account data. Anthropic keeps the statement file in the United States and can process it in the United States or in other countries. Courts, law enforcement, and national security authorities of a country where your data is stored or processed can have access to it under the laws of that country. TelemetryDeck processes the automatic signals that older versions of the App send, under its own privacy policy (see "Third-Party Services").</p>
                 </section>
 
                 <hr class="tear">
@@ -236,6 +254,7 @@
                         <li><strong>Usage Analytics (Free and Pro):</strong> If you are signed in, usage events are recorded on our own servers on AWS. In the European Economic Area, they are linked to you only if you allow it (see "Information Collected Automatically (Free and Pro)"). Older versions of the App also send automatic signals to TelemetryDeck, an analytics service (see "Third-Party Services").</li>
                         <li><strong>eBay (Pro, Optional):</strong> If you connect your eBay account, we exchange authorization data with eBay's API to receive details about your own listings and sales. We do not share your data with eBay beyond what is required to maintain that connection.</li>
                         <li><strong>Amazon Web Services (Account; Records and Photos with Pro Only):</strong> If you are signed in, your account data, usage analytics, and diagnostic reports—and with Pro, your synced records and photos—are hosted on AWS infrastructure, which processes it on our behalf and does not use it for its own purposes.</li>
+                        <li><strong>Anthropic (Bank Statement Import, Pro):</strong> When you upload a bank statement, we send the full file to Anthropic, which processes it on our behalf to find and categorize the transactions (see "Third-Party Services").</li>
                         <li><strong>Account Emails (Free and Pro, with an Account):</strong> We send account emails through Microsoft 365, which processes your email address and the content of the email on our behalf.</li>
                         <li><strong>Team Members (Pro):</strong> If you join a team, the records and photos you sync to that team are visible to its members.</li>
                     </ul>
@@ -261,7 +280,7 @@
                     <p>If you have a FlipperHelper account, free or Pro, you can additionally:</p>
                     <ul>
                         <li><strong>Export your account data:</strong> Request a copy of everything we hold about your account by emailing <a href="mailto:support@flipperhelper.app">support@flipperhelper.app</a>; we will send it to the email address on file.</li>
-                        <li><strong>Delete your account:</strong> In the App, go to Settings &rarr; Danger zone &rarr; Delete all data, or email us. We delete your account, the teams you own, and the usage analytics linked to your account. We also delete any records and photos synced with Pro, even if Pro has ended, your eBay connection, and the stored copies of eBay requests and responses. Usage events that are not linked to you have no ID, so we cannot find or delete them for you. We will confirm by email once your account has been deleted. Some data stays for a limited time or with other people, as described in "Data Retention".</li>
+                        <li><strong>Delete your account:</strong> In the App, go to Settings &rarr; Danger zone &rarr; Delete all data, or email us. We delete your account, the teams you own, and the usage analytics linked to your account. We also delete any records and photos synced with Pro, even if Pro has ended, your bank statement imports, your eBay connection, and the stored copies of eBay requests and responses. Usage events that are not linked to you have no ID, so we cannot find or delete them for you. We will confirm by email once your account has been deleted. Some data stays for a limited time or with other people, as described in "Data Retention".</li>
                         <li><strong>Unsubscribe from news emails:</strong> Use the unsubscribe link included in any news/product-update email at any time.</li>
                     </ul>
 
@@ -284,6 +303,7 @@
                         <li>the automatic signals that older versions of the App send to TelemetryDeck, if your device's region setting is in the European Economic Area</li>
                     </ul>
                     <p>For crash and error diagnostics, the legal basis is our legitimate interest in keeping the App working and fixing errors. Where the GDPR applies, this is Article 6(1)(f) GDPR. Where the UK GDPR applies, it is Article 6(1)(f) UK GDPR. The App sends these diagnostic reports with the installation ID and your account ID, also if your device's region setting is in the European Economic Area and you choose "Don't allow" or do not answer.</p>
+                    <p>For bank statement import, the legal basis is the performance of our contract with you, because you ask us to import the statement. Where the GDPR applies, this is Article 6(1)(b) GDPR. Where the UK GDPR applies, it is Article 6(1)(b) UK GDPR. For the bank statistics, the legal basis is our legitimate interest in knowing which banks' statements to fix and support first. Where the GDPR applies, this is Article 6(1)(f) GDPR. Where the UK GDPR applies, it is Article 6(1)(f) UK GDPR. The counts themselves are not linked to you.</p>
                     <p>For GDPR inquiries, contact us at <a href="mailto:support@flipperhelper.app">support@flipperhelper.app</a>.</p>
 
                     <h3>United States Users (Free and Pro)</h3>
@@ -319,6 +339,10 @@
                         <li><strong>Usage analytics on our servers:</strong> Kept indefinitely. When you delete your account, we delete the usage analytics linked to it within 30 days. Usage events that are not linked to you are kept. They have no ID, so we cannot find or delete them for you.</li>
                         <li><strong>Diagnostic reports and server logs:</strong> Deleted automatically after 30 days.</li>
                         <li><strong>Copies of eBay requests and responses (Pro):</strong> Deleted after 90 days, or earlier when you delete your account.</li>
+                        <li><strong>Uploaded bank statement files (Pro):</strong> Deleted when processing ends. If processing does not end, deleted within 3 days of the upload.</li>
+                        <li><strong>Bank statement import details, results, and monthly usage counts (Pro):</strong> Kept until you delete the import on the web portal or delete your account. If you no longer have Pro, email us to delete an import.</li>
+                        <li><strong>Statement files at Anthropic (Pro):</strong> Anthropic deletes the inputs and outputs of our requests within 30 days. If its automated systems flag a request as a violation of its Usage Policy, it can keep that request for up to 2 years.</li>
+                        <li><strong>Bank statistics and business categories:</strong> Kept indefinitely. They are not linked to you, so they are not deleted when you delete your account.</li>
                         <li><strong>Automatic signals at TelemetryDeck (older versions of the App):</strong> Kept by TelemetryDeck under its own retention policy. They are not deleted when you delete your account.</li>
                     </ul>
                 </section>
@@ -359,6 +383,9 @@
 
                     <h3>Amazon Web Services (Cloud Infrastructure, Account and Pro)</h3>
                     <p>If you are signed in, your account data, usage analytics, and diagnostic reports—and with Pro, your synced records and photos—are hosted on Amazon Web Services (AWS) infrastructure. AWS acts as our data processor and does not use your data for its own purposes. AWS's privacy policy: <a href="https://aws.amazon.com/privacy/" target="_blank" rel="noopener">https://aws.amazon.com/privacy/</a></p>
+
+                    <h3>Anthropic (AI Processing of Bank Statements, Pro)</h3>
+                    <p>When you upload a bank statement on the web portal, we send the full file to Anthropic's API. Anthropic processes it on our behalf under a data processing agreement. Its terms do not allow it to train models on the content we send. Our agreement is with Anthropic Ireland, Limited. Anthropic keeps the file in the United States and can process it in the United States or in other countries. This transfer is covered by the EU Standard Contractual Clauses and the UK International Data Transfer Addendum in that agreement. Anthropic's privacy policy: <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">https://www.anthropic.com/legal/privacy</a></p>
 
                     <h3>eBay (Pro, Optional)</h3>
                     <p>If you connect your eBay account, FlipperHelper uses eBay's APIs to identify your account and receive details about your own listings and sales. eBay's privacy policy: <a href="https://www.ebay.com/help/policies/member-behaviour-policies/user-privacy-notice-privacy-policy" target="_blank" rel="noopener">https://www.ebay.com/help/policies/member-behaviour-policies/user-privacy-notice-privacy-policy</a></p>
