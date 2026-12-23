@@ -678,9 +678,9 @@
       <div class="pro-card reveal">
         <div class="pro-head">
           <h3>Same tracker, less work</h3>
-          <span class="status status-building"><i></i>Launching now</span>
+          <span class="status status-building"><i></i>Available now</span>
         </div>
-        <p class="pro-intro">Pro is a subscription for when the business grows: your records on every screen, a second pair of hands, and sales that record themselves. The update is in App Store and Google Play review now, and the first month is free. <a href="/blog/flipperhelper-pro-launch.html">Read what is in Pro</a>.</p>
+        <p class="pro-intro">Pro is a subscription for when the business grows: your records on every screen, a second pair of hands, and sales that record themselves. The first month is free. You buy Pro in the app, and you can cancel anytime. <a href="/blog/flipperhelper-pro-launch.html">Read what is in Pro</a>.</p>
 
         <dl class="pro-rows">
           <div class="pro-row">
@@ -703,16 +703,15 @@
 
         <p class="pro-foot"><i></i>Everything that's free today stays free. Pro only adds on top.</p>
 
-        <div class="waitlist" id="pro-waitlist">
-          <label class="waitlist-label" for="wl-email">Pro waitlist</label>
-          <form class="waitlist-form" method="POST" action="https://assets.mailerlite.com/jsonp/2150674/forms/180675629312640165/subscribe" novalidate>
-            <input type="hidden" name="ml-submit" value="1">
-            <input type="hidden" name="anticsrf" value="true">
-            <input type="email" id="wl-email" name="fields[email]" required placeholder="you@example.com" autocomplete="email">
-            <button type="submit" class="btn btn-primary">Join the waitlist</button>
-          </form>
-          <p class="ok" role="status"><i></i>You're on the list. One email when Pro is in the App Store and Google Play.</p>
-          <span class="hint">One email when Pro is in the App Store and Google Play. No spam — your call to leave anytime.</span>
+        <div class="store-row">
+          <a data-goatcounter-click="app-store:/" class="btn btn-primary" href="https://apps.apple.com/app/apple-store/id6759716745?pt=128590278&amp;ct=web-home&amp;mt=8">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8.98-.2 1.92-.9 3.17-.8 1.5.12 2.63.72 3.38 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.11 4.04zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>
+            App Store
+          </a>
+          <a data-goatcounter-click="play-store:/" class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.oprudnikov.flipperhelper&amp;referrer=utm_source%3Dflipperhelper.app%26utm_medium%3Dwebsite%26utm_campaign%3Dhome">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-.59.34-1.11.84-1.35L13.69 12l-9.85 9.85c-.5-.25-.84-.76-.84-1.35zm13.81-5.38L6.05 21.34l8.49-8.49 2.27 2.27zm3.35-4.31c.34.27.59.68.59 1.19s-.22.9-.57 1.18l-2.29 1.32-2.5-2.5 2.5-2.5 2.27 1.31zM6.05 2.66l10.76 6.22-2.27 2.27-8.49-8.49z"/></svg>
+            Google Play
+          </a>
         </div>
       </div>
     </div>
@@ -920,7 +919,6 @@
         });
     });
   };
-  wireForm(document.getElementById('pro-waitlist'), 'Joining\u2026');
   wireForm(document.getElementById('newsletter'), 'Subscribing\u2026');
 
   /* screenshots carousel arrows */

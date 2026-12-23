@@ -53,6 +53,6 @@ python3 -m http.server 8777       # then open http://localhost:8777/
 ## The home page
 
 `index.html` uses its own stylesheet, `landing.css` — every other page shares `styles.css`.
-The email boxes (Pro waitlist, The Weekly Flip) post straight to the MailerLite form for
+The email box (The Weekly Flip) posts straight to the MailerLite form for
 account `2150674`; the `<head>` carries the SEO meta and JSON-LD, so if the visible reviews,
 rating or FAQ change, update the matching JSON-LD block too.
