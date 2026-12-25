@@ -68,7 +68,7 @@ FlipperHelper is an offline-first inventory and profit tracking app built for pe
 
 - Free version: items, photos and other records are stored locally on the device in a SQLite database (GRDB with WAL mode) and are not stored on FlipperHelper's servers
 - Pro (including members of a Pro owner's team): records and photos are also stored on FlipperHelper's servers so they sync between devices, until the account is deleted. Records you synced to someone else's team stay with that team.
-- Usage analytics (TelemetryDeck and FlipperHelper's own servers) and diagnostics are collected as described in the privacy policy
+- Usage analytics (recorded on FlipperHelper's own servers; older app versions also send TelemetryDeck's automatic signals) and diagnostics are collected as described in the privacy policy
 - FlipperHelper does not sell or rent personal data and does not share it for advertising
 - Optional Google Drive integration uses the drive.file and email OAuth scopes (drive.file limits access to files created by FlipperHelper; email displays your account info)
 - Photos sync to FlipperHelper_App/images/ in your Google Drive
