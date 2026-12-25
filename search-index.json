@@ -14,7 +14,7 @@
   {
     "url": "/faq.html",
     "title": "FAQ — FlipperHelper | Everything About the Reseller Tracking App",
-    "description": "81 questions answered about FlipperHelper, the free iOS and Android profit tracker for resellers who source in person. Features, offline use, backups, multi-currency, tax records and how it compares.",
+    "description": "91 questions answered about FlipperHelper, the free iOS and Android profit tracker for resellers who source in person. Features, offline use, backups, multi-currency, tax records and how it compares.",
     "type": "page"
   },
   {
@@ -405,6 +405,12 @@
     "url": "/blog/how-to-find-sold-prices-on-ebay.html",
     "title": "How to Find Sold Prices on eBay (What Items Really Sell For)",
     "description": "See what items really sold for on eBay. Step by step with screenshots: the Sold items filter and Seller Hub product research, on desktop and in the app.",
+    "type": "post"
+  },
+  {
+    "url": "/blog/how-to-import-a-bank-statement.html",
+    "title": "How to Import a Bank Statement and Add Expenses",
+    "description": "Upload a bank statement to FlipperHelper, check the payments it reads, and save them as expenses. Step by step, with screenshots.",
     "type": "post"
   },
   {
