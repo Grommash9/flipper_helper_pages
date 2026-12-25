@@ -801,6 +801,14 @@
     <priority>0.9</priority>
   </url>
 
+  <!-- intent: "Upload a bank statement to FlipperHelper, check the payments it reads, and save them as expenses. Step by step, with screenshots." -->
+  <url>
+    <loc>https://flipperhelper.app/blog/how-to-import-a-bank-statement.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
   <!-- intent: "FlipperHelper Pro is launching: sync between devices, a team of two, automatic eBay sales and fees, and a web portal. The first month is free." -->
   <url>
     <loc>https://flipperhelper.app/blog/flipperhelper-pro-launch.html</loc>

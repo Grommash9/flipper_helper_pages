@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="apple-itunes-app" content="app-id=6759716745">
+<title>How to Import a Bank Statement and Add Expenses | FlipperHelper</title>
+<meta name="description" content="Upload a bank statement to FlipperHelper, check the payments it reads, and save them as expenses. Step by step, with screenshots.">
+<link rel="icon" type="image/svg+xml" href="../logo_FH.svg">
+<link rel="canonical" href="https://flipperhelper.app/blog/how-to-import-a-bank-statement.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,400;8..144,500;8..144,600;8..144,700;8..144,800&family=Roboto+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Import a Bank Statement and Add Expenses">
+<meta property="og:description" content="Upload a bank statement to FlipperHelper, check the payments it reads, and save them as expenses. Step by step, with screenshots.">
+<meta property="og:url" content="https://flipperhelper.app/blog/how-to-import-a-bank-statement.html">
+<meta property="og:image" content="https://flipperhelper.app/blog/images/statement-import-web-5.png">
+<meta property="og:site_name" content="FlipperHelper">
+<meta property="og:locale" content="en_GB">
+<meta property="article:published_time" content="2026-12-25">
+<meta property="article:author" content="Oleksandr Prudnikov">
+<meta property="article:section" content="Guides">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Import a Bank Statement and Add Expenses">
+<meta name="twitter:description" content="Upload a bank statement to FlipperHelper, check the payments it reads, and save them as expenses. Step by step, with screenshots.">
+<meta name="twitter:image" content="https://flipperhelper.app/blog/images/statement-import-web-5.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Home","item":"https://flipperhelper.app/"},
+    {"@type":"ListItem","position":2,"name":"Blog","item":"https://flipperhelper.app/blog/"},
+    {"@type":"ListItem","position":3,"name":"How to import a bank statement","item":"https://flipperhelper.app/blog/how-to-import-a-bank-statement.html"}
+]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "headline": "How to import a bank statement into FlipperHelper and add your expenses", "description": "Upload a bank statement to FlipperHelper, check the payments it reads, and save them as expenses. Step by step, with screenshots.", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "inLanguage": "en-GB", "image": "https://flipperhelper.app/blog/images/statement-import-web-5.png", "author": {"@type": "Person", "name": "Oleksandr Prudnikov"}, "publisher": {"@type": "Person", "name": "Oleksandr Prudnikov"}, "mainEntityOfPage": "https://flipperhelper.app/blog/how-to-import-a-bank-statement.html"}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which files can I upload?", "acceptedAnswer": {"@type": "Answer", "text": "You can upload PDF, CSV, OFX, QFX, QIF, MT940 (.mt940 or .sta) and camt.053 (.xml) files. A scan or a photo does not work."}}, {"@type": "Question", "name": "Is there a limit?", "acceptedAnswer": {"@type": "Answer", "text": "You can import 10 statements a month. Your team shares this limit. We also limit what the AI can cost for each team in a month, so long statements can use up the limit sooner. A file can be up to 10 MB, and a PDF can have up to 50 pages. Other files can have up to 3,000 payments. If your file is longer, download a shorter statement, for example for one month."}}, {"@type": "Question", "name": "What happens if I upload the same file again?", "acceptedAnswer": {"@type": "Answer", "text": "FlipperHelper does not read the file again. The first import is in your list. It reads the file again only if the first import failed, did not finish or was deleted."}}, {"@type": "Question", "name": "Why can I not save an entry fee?", "acceptedAnswer": {"@type": "Answer", "text": "An entry fee needs a market. Select Edit and choose the market. If it is not in the list, add the market in the app first."}}, {"@type": "Question", "name": "Can I delete an import?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, at any time. On the web, select Delete next to the import, then select Yes, delete. On a phone, open the import, tap Delete import at the bottom, then tap Delete. This deletes the payments that the AI found. The expenses that you saved stay."}}]}
+</script>
+
+<link rel="stylesheet" href="article.css">
+<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ======================= NAV ======================= -->
+<nav class="nav" aria-label="Main">
+  <div class="nav-inner">
+    <a class="brand" href="/">
+      <svg class="fh-logo" viewBox="0 0 400 420" xmlns="http://www.w3.org/2000/svg" fill="currentColor" aria-hidden="true"><path d="M165.114 18.1H384L375.193 62.6817H201.204C184.22 62.6817 153.27 76.778 146.901 110.745C140.533 144.712 132.273 187.935 132.273 187.935H165.114L156.622 226.148H124.35L92.6553 385.368H25L84.4422 96.6487C97.1547 46.3552 118.409 18.1 165.114 18.1Z"/><path d="M213.959 85.1461L152.374 385.369H186.341C186.341 385.369 206.367 289.56 218.211 226.552C221.29 212.458 223.055 201.637 226.135 187.543C231.938 154.381 247.467 85.1461 247.467 85.1461H213.959Z"/><path d="M281.873 187.935C245.783 183.69 226.135 187.543 226.135 187.543C223.055 201.637 221.29 212.458 218.211 226.552C232.897 226.552 254.781 226.552 254.781 226.552C272.918 227.275 273.093 239.398 266.362 267.389L243.66 385.369H309.471C309.471 385.369 328.577 289.836 332.823 260.115C337.069 230.394 317.963 192.181 281.873 187.935Z"/></svg>
+      FlipperHelper
+    </a>
+    <div class="nav-links">
+        <button type="button" class="nav-burger" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu"><span></span></button>
+        <div class="nav-menu" id="nav-menu">
+        <a href="/tools/">Free tools</a>
+        <a href="/compare/">Compare</a>
+        <a href="/#workbench">What's next</a>
+        <a href="/blog/" aria-current="page">Blog</a>
+        <a href="/faq.html">FAQ</a>
+        <a href="/about.html">About</a>
+        </div>
+        <a data-goatcounter-click="nav-get-app:/blog/how-to-import-a-bank-statement.html" class="btn btn-primary" href="#get-app">Get the App</a>
+    </div>
+  </div>
+</nav>
+<script>
+(function(){
+  var burger = document.querySelector('.nav-burger');
+  var menu = document.getElementById('nav-menu');
+  if (!burger || !menu) return;
+  function closeMenu(){
+    menu.classList.remove('open');
+    burger.setAttribute('aria-expanded','false');
+  }
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.addEventListener('click', function(e){
+    if (e.target.closest('a')) closeMenu();
+  });
+  document.addEventListener('click', function(e){
+    if (!menu.contains(e.target) && !burger.contains(e.target)) closeMenu();
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape') closeMenu();
+  });
+})();
+</script>
+
+<!-- ======================= ARTICLE ======================= -->
+<main class="post" id="main">
+  <div class="wrap">
+    <article>
+
+            <a href="./" class="post-back">&larr; Back to Blog</a>
+            <p class="post-updated">Last updated: 25 December 2026</p>
+            <h1>How to import a bank statement into FlipperHelper and add your expenses</h1>
+            <div class="post-meta">
+                <span class="art-date">25 December 2026</span>
+                <span class="art-tag">Guides</span>
+                <span class="art-read">12 min read</span>
+            </div>
+
+      <section>
+                <p><strong>Import a bank statement into FlipperHelper, and you do not have to type your expenses one by one.</strong> AI reads the payments and suggests a category for each one. You choose which payments to save.</p>
+                <p>Example with a made-up payment:</p>
+                <ul>
+                    <li>your statement says <strong>VIS JUSTPARK LONDON</strong>, &pound;5.73, on 14 December 2026</li>
+                    <li>FlipperHelper suggests <strong>Transport, Car, Parking</strong>, &pound;5.73, on 14 December 2026</li>
+                    <li>you save it, and it is in your expenses</li>
+                </ul>
+                <p>Statement import is in beta, which means that we are still testing it. You can use it on web.flipperhelper.app, in the iPhone app (version 9.5.7 or later) and in the Android app (version 1.9.6 or later). Apple and Google are reviewing these versions now, so they can take a few days to reach your phone.</p>
+                <p>You need <a href="/flipperhelper-pricing.html">FlipperHelper Pro</a>. If only the owner of your team has Pro, you can import statements on web.flipperhelper.app, but not in the phone apps. Statement import works in most countries. It depends on the country of the App Store or Google Play account that pays for Pro.</p>
+                <p><em>The screenshots are from test accounts. The computer and phone screenshots are from 24 December 2026. The names and amounts are made up. The red numbers in the pictures match the numbers in the steps.</em></p>
+                <details>
+                    <summary>Countries where statement import is not available</summary>
+                <p>You cannot use it if the App Store or Google Play account that pays for Pro is from:</p>
+                <ul>
+                    <li>Afghanistan</li>
+                    <li>Antarctica</li>
+                    <li>Azerbaijan</li>
+                    <li>Belarus</li>
+                    <li>China</li>
+                    <li>Cook Islands</li>
+                    <li>Cuba</li>
+                    <li>Egypt</li>
+                    <li>Hong Kong</li>
+                    <li>Iran</li>
+                    <li>Kazakhstan</li>
+                    <li>Kosovo</li>
+                    <li>Macau</li>
+                    <li>Myanmar</li>
+                    <li>Niue</li>
+                    <li>North Korea</li>
+                    <li>Oman</li>
+                    <li>Qatar</li>
+                    <li>Russia</li>
+                    <li>Saudi Arabia</li>
+                    <li>South Korea</li>
+                    <li>Syria</li>
+                    <li>Tunisia</li>
+                    <li>Turkey</li>
+                    <li>Venezuela</li>
+                    <li>Vietnam</li>
+                    <li>Western Sahara</li>
+                    <li>Yemen</li>
+                </ul>
+                </details>
+            </section>
+
+      <hr class="tear">
+
+      <section id="your-file">
+                <h2>What we do with your statement</h2>
+                <p>AI reads your file, then we delete it. No person reads it. We never use your statement to train AI, and we never ask for your bank login.</p>
+                <p><strong>Only you can see your statement and its payments</strong>, unless you show the statement to your team. If you have a team, it sees the expenses that you save from the statement.</p>
+                <p>Example: you save a parking payment as an expense. A helper in your team can see the parking expense, but not your pharmacy payment.</p>
+               
+                <p>If your team has another member, you see a label next to the status of an open statement:</p>
+                <ul>
+                    <li><strong>Only you</strong>: your team cannot see the statement</li>
+                    <li><strong>Your team</strong>: your team can see your name, the file name and all payments of the statement, and save the payments as expenses</li>
+                </ul>
+                <p>The label says <strong>Only you</strong> until you change it. To change it, select the label and choose.</p>
+                <p>Only you can change the label or delete the statement. If you go back to <strong>Only you</strong>, the expenses that your team saved stay.</p>
+               
+                <p>We keep the payments that the AI found in the file: the date, description, amount and balance. They stay until you delete the import, withdraw your consent or delete your account.</p>
+                <p>The AI runs on Amazon Bedrock, a service from Amazon. Sometimes it does not know a business. Then we send only the name of the business to Anthropic, the company that made the AI. There, the AI can search the web for the name. In rare cases, the AI takes a person for a business, and then we send that name.</p>
+                <p class="cite">Source: <a href="https://aws.amazon.com/bedrock/faqs/" target="_blank" rel="noopener">Amazon</a> and <a href="https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training" target="_blank" rel="noopener">Anthropic</a> on AI training, checked on 23 December 2026</p>
+                <p>If something goes wrong, we stop the import and delete the file:</p>
+                <ul>
+                    <li>if the AI does not start, we close the import after 20 to 30 minutes</li>
+                    <li>if the AI starts but does not finish, we stop it after about 3 hours</li>
+                    <li>in both cases, an automatic clean-up deletes the file</li>
+                </ul>
+            </section>
+
+      <hr class="tear">
+
+      <section>
+                <h2>Get your statement ready</h2>
+                <p>Download your statement from your online bank as a PDF or CSV file. A CSV file is a simple table that you can open in a spreadsheet.</p>
+                <p>Check that:</p>
+                <ul>
+                    <li>the PDF comes from your bank and is not a scan or a photo</li>
+                    <li>each file has only one statement</li>
+                </ul>
+                <p>If you do not want to share the full statement, <a href="#csv-without-details">remove your details first</a>.</p>
+            </section>
+
+      <hr class="tear">
+
+      <section>
+                <h2>Import a bank statement on a computer</h2>
+                <h3>Step 1: Upload the statement</h3>
+                <ol>
+                    <li>Sign in to <a href="https://web.flipperhelper.app" target="_blank" rel="noopener">web.flipperhelper.app</a>.</li>
+                    <li>Select <strong>Statement import</strong> <span class="mark">1</span> in the menu on the left.</li>
+                    <li>Select <strong>Choose a file</strong> <span class="mark">2</span> and pick your statement.</li>
+                    <li>Select <strong>Upload</strong> <span class="mark">3</span>.</li>
+                </ol>
+      <figure class="shot">
+                    <a href="images/statement-import-web-1.png"><img src="images/statement-import-web-1.png" alt="FlipperHelper web portal, Statement import page with a statement file chosen and the Upload button" width="1056" height="271" loading="lazy"></a>
+                    <figcaption>1 Statement import &middot; 2 Choose a file &middot; 3 Upload</figcaption>
+                </figure>
+                <h3>Step 2: Agree that AI can read it</h3>
+                <p>FlipperHelper asks for this only before your first upload. Read the text and select <strong>I agree</strong> <span class="mark">4</span>. To stop this later, select <strong>Withdraw consent</strong> on the same page, then <strong>Withdraw and delete</strong>. This deletes all your imports and their payments. The expenses that you saved stay.</p>
+      <figure class="shot">
+                    <a href="images/statement-import-web-2.png"><img src="images/statement-import-web-2.png" alt="Consent to statement processing dialog with the I agree button" width="1000" height="600" loading="lazy"></a>
+                    <figcaption>4 I agree</figcaption>
+                </figure>
+                <h3>Step 3: Wait until it is ready</h3>
+                <p>You can leave the page while you wait. In our tests, a statement with 1 page took less than 3 minutes. When you see <strong>Ready</strong> <span class="mark">5</span>, select <strong>View rows</strong> <span class="mark">6</span>.</p>
+      <figure class="shot">
+                    <a href="images/statement-import-web-3.png"><img src="images/statement-import-web-3.png" alt="An import with the status Ready, 32 rows and the View rows button" width="1192" height="161" loading="lazy"></a>
+                    <figcaption>5 Ready &middot; 6 View rows</figcaption>
+                </figure>
+                <p>While you wait, you see “Waiting” or “In progress”. If the import does not work, you see one of these:</p>
+                <ul id="other-messages">
+                    <li><strong>Not a statement</strong>: this is the wrong file, or we cannot read its dates or amounts, so check the file or <a href="#statement-fails">follow these steps</a></li>
+                    <li><strong>Scanned file</strong>: the PDF is a scan or a photo, so upload the PDF from your bank</li>
+                    <li><strong>Failed</strong>: the AI could not read the statement, the totals do not add up, or the file is too long, so <a href="#statement-fails">follow these steps</a></li>
+                    <li><strong>Did not finish</strong>: something stopped the AI, so upload the file again</li>
+                </ul>
+                <h3>Step 4: Check the payments</h3>
+                <ol>
+                    <li>Compare the payments with your statement, and check the category of each one.</li>
+                    <li>Look for <strong>Not sure</strong> <span class="mark">7</span>. FlipperHelper does not know what this payment is for, so it uses the category Other.</li>
+                    <li>To change a payment, select <strong>Edit</strong> <span class="mark">8</span>.</li>
+                </ol>
+      <figure class="shot">
+                    <a href="images/statement-import-web-4.png"><img src="images/statement-import-web-4.png" alt="The payments of an imported statement with their categories. One payment to a private person says Not sure" width="1176" height="900" loading="lazy"></a>
+                    <figcaption>7 Not sure &middot; 8 Edit</figcaption>
+                </figure>
+                <h3>Step 5: Change a payment</h3>
+                <p>Example: you paid a private person to hire a van.</p>
+                <ol>
+                    <li>Choose <strong>Transport</strong> <span class="mark">9</span> and <strong>Van</strong> <span class="mark">10</span>.</li>
+                    <li>Write a memo (your note), for example <strong>Van hire for the car boot sale</strong>.</li>
+                    <li>Check the amount, the date and the payment method.</li>
+                    <li>Select <strong>Save</strong> <span class="mark">11</span>. This saves your change, but the payment is not an expense yet.</li>
+                </ol>
+      <figure class="shot">
+                    <a href="images/statement-import-web-5.png"><img src="images/statement-import-web-5.png" alt="The Edit dialog of a payment with Transport and Van chosen and the memo Van hire for the car boot sale" width="963" height="530" loading="lazy"></a>
+                    <figcaption>9 Transport &middot; 10 Van &middot; 11 Save</figcaption>
+                </figure>
+                <h3>Step 6: Save the payments as expenses</h3>
+                <ol>
+                    <li>Tick each payment that you want to save <span class="mark">12</span>. If a detail is missing, for example the market, the Edit window opens first.</li>
+                    <li>Select the save button at the top <span class="mark">13</span>. It shows how many new expenses you will add, for example <strong>Save 5 expenses</strong>.</li>
+                    <li>Check the number of new expenses and select <strong>Save</strong> <span class="mark">14</span>.</li>
+                </ol>
+      <figure class="shot">
+                    <a href="images/statement-import-web-6.png"><img src="images/statement-import-web-6.png" alt="The payments of a statement with some of them ticked and the button Save 5 expenses at the top" width="1216" height="940" loading="lazy"></a>
+                    <figcaption>12 Tick the payment &middot; 13 Save 5 expenses</figcaption>
+                </figure>
+      <figure class="shot">
+                    <a href="images/statement-import-web-7.png"><img src="images/statement-import-web-7.png" alt="The Save selected rows dialog with the text Save 5 new expenses and the Save button" width="616" height="212" loading="lazy"></a>
+                    <figcaption>14 Save</figcaption>
+                </figure>
+                <p>The payments now show <strong>Saved</strong> <span class="mark">15</span>.</p>
+      <figure class="shot">
+                    <a href="images/statement-import-web-8.png"><img src="images/statement-import-web-8.png" alt="The payments of a statement after the save. The saved payments have the status Saved" width="1176" height="500" loading="lazy"></a>
+                    <figcaption>15 Saved</figcaption>
+                </figure>
+                <h3>Step 7: See your new expenses</h3>
+                <p>Select <strong>Expenses</strong> <span class="mark">16</span>. Then choose a category, for example <strong>Transport</strong> <span class="mark">17</span>.</p>
+      <figure class="shot">
+                    <a href="images/statement-import-web-9.png"><img src="images/statement-import-web-9.png" alt="The Expenses page with the Transport category and four expenses from the statement" width="1496" height="386" loading="lazy"></a>
+                    <figcaption>16 Expenses &middot; 17 Transport</figcaption>
+                </figure>
+            </section>
+
+      <hr class="tear">
+
+      <section>
+                <h2>Import a bank statement on an Android phone</h2>
+               
+                <h3>Step 1: Open bank statements</h3>
+                <ol>
+                    <li>Open FlipperHelper and tap <strong>Settings</strong> at the bottom of the screen.</li>
+                    <li>Tap <strong>Bank statements</strong> <span class="mark">1</span>.</li>
+                </ol>
+      <figure class="shot shot--phone">
+                    <a href="images/statement-import-android-1.png"><img src="images/statement-import-android-1.png" alt="FlipperHelper Android app, Settings screen with the Bank statements item" width="640" height="172" loading="lazy"></a>
+                    <figcaption>1 Bank statements</figcaption>
+                </figure>
+                <h3>Step 2: Upload the statement</h3>
+                <ol>
+                    <li>Tap <strong>Upload a statement</strong> <span class="mark">2</span>.</li>
+                    <li>The first time, read the text about AI and tap <strong>I agree</strong> <span class="mark">3</span>.</li>
+                    <li>Choose your statement.</li>
+                </ol>
+      <figure class="shot shot--phone">
+                    <a href="images/statement-import-android-2.png"><img src="images/statement-import-android-2.png" alt="Bank statements screen with the Upload a statement button" width="640" height="248" loading="lazy"></a>
+                    <figcaption>2 Upload a statement</figcaption>
+                </figure>
+      <figure class="shot shot--phone">
+                    <a href="images/statement-import-android-3.png"><img src="images/statement-import-android-3.png" alt="The question Can AI read your statements? on Android with the I agree button" width="640" height="1160" loading="lazy"></a>
+                    <figcaption>3 I agree</figcaption>
+                </figure>
+                <p>To stop this later, tap <strong>Withdraw consent</strong> on the same screen, then <strong>Withdraw and delete</strong>. This deletes all your imports and their payments. The expenses that you saved stay.</p>
+                <h3>Step 3: Wait until it is ready</h3>
+                <p>You can leave the screen while you wait. FlipperHelper shows what it is doing now <span class="mark">4</span>.</p>
+      <figure class="shot shot--phone">
+                    <a href="images/statement-import-android-4.png"><img src="images/statement-import-android-4.png" alt="An import with the status In progress and the step Round 1: reading pages" width="640" height="222" loading="lazy"></a>
+                    <figcaption>4 The step that runs now</figcaption>
+                </figure>
+                <p>When you see <strong>Ready</strong> <span class="mark">5</span>, tap the import. If you do not see Ready, <a href="#other-messages">find out what the message means</a>.</p>
+      <figure class="shot shot--phone">
+                    <a href="images/statement-import-android-5.png"><img src="images/statement-import-android-5.png" alt="An import with the status Ready and 32 rows" width="640" height="182" loading="lazy"></a>
+                    <figcaption>5 Ready</figcaption>
+                </figure>
+                <h3>Step 4: Check the payments</h3>
+                <ol>
+                    <li>Check the category <span class="mark">6</span> of each payment.</li>
+                    <li>Look for <strong>Not sure</strong> <span class="mark">7</span>. FlipperHelper does not know what this payment is for, so it uses the category Other.</li>
+                    <li>To change a payment, tap <strong>Edit</strong> <span class="mark">8</span>.</li>
+                </ol>
+      <figure class="shot shot--phone">
+                    <a href="images/statement-import-android-6.png"><img src="images/statement-import-android-6.png" alt="The payments of an imported statement on Android. The first one has the category Car, Service" width="640" height="486" loading="lazy"></a>
+                    <figcaption>6 Category</figcaption>
+                </figure>
+      <figure class="shot shot--phone">
+                    <a href="images/statement-import-android-7.png"><img src="images/statement-import-android-7.png" alt="A payment to a private person on Android that says Not sure, with its Edit button" width="640" height="415" loading="lazy"></a>
+                    <figcaption>7 Not sure &middot; 8 Edit</figcaption>
+                </figure>
+                <h3>Step 5: Change a payment</h3>
+                <p>Example: you paid a private person to hire a van.</p>
+                <ol>
+                    <li>Choose <strong>Transport</strong> <span class="mark">9</span> and <strong>Van</strong> <span class="mark">10</span>.</li>
+                    <li>Write a memo (your note), for example <strong>Van hire for the car boot sale</strong>.</li>
+                    <li>Check the amount, the date and the payment method.</li>
+                    <li>Tap <strong>Save</strong> <span class="mark">11</span>. The payment now shows <strong>Edited</strong> <span class="mark">12</span>, but it is not an expense yet.</li>
+                </ol>
+      <figure class="shot shot--phone">
+                    <a href="images/statement-import-android-8.png"><img src="images/statement-import-android-8.png" alt="The Edit screen of a payment on Android with Transport and Van chosen and the memo Van hire for the car boot sale" width="640" height="726" loading="lazy"></a>
+                    <figcaption>9 Transport &middot; 10 Van &middot; 11 Save</figcaption>
+                </figure>
+      <figure class="shot shot--phone">
+                    <a href="images/statement-import-android-9.png"><img src="images/statement-import-android-9.png" alt="The same payment after the change, with the category Van and the label Edited" width="640" height="360" loading="lazy"></a>
+                    <figcaption>12 Edited</figcaption>
+                </figure>
+                <h3>Step 6: Save the payments as expenses</h3>
+                <ol>
+                    <li>Tick each payment that you want to save <span class="mark">13</span>. If a detail is missing, for example the market, the Edit screen opens first.</li>
+                    <li>Tap the save button at the bottom of the screen <span class="mark">14</span>. It shows how many new expenses you will add, for example <strong>Save 4 expenses</strong>.</li>
+                    <li>Check the number of new expenses and tap <strong>Save</strong> <span class="mark">15</span>.</li>
+                </ol>
+      <figure class="shot shot--phone">
+                    <a href="images/statement-import-android-10.png"><img src="images/statement-import-android-10.png" alt="The payments of a statement on Android with four of them ticked and the button Save 4 expenses" width="640" height="1087" loading="lazy"></a>
+                    <figcaption>13 Tick the payment &middot; 14 Save 4 expenses</figcaption>
+                </figure>
+      <figure class="shot shot--phone">
+                    <a href="images/statement-import-android-11.png"><img src="images/statement-import-android-11.png" alt="The button Save 4 expenses at the bottom of the screen" width="640" height="172" loading="lazy"></a>
+                    <figcaption>14 Save 4 expenses</figcaption>
+                </figure>
+      <figure class="shot shot--phone">
+                    <a href="images/statement-import-android-12.png"><img src="images/statement-import-android-12.png" alt="The Save selected rows dialog with the text Save 4 new expenses and the Save button" width="640" height="371" loading="lazy"></a>
+                    <figcaption>15 Save</figcaption>
+                </figure>
+                <p>The payments now show <strong>Saved</strong> <span class="mark">16</span>.</p>
+      <figure class="shot shot--phone">
+                    <a href="images/statement-import-android-13.png"><img src="images/statement-import-android-13.png" alt="The payment for the van after the save, with the status Saved" width="640" height="413" loading="lazy"></a>
+                    <figcaption>16 Saved</figcaption>
+                </figure>
+                <h3>Step 7: See your new expenses</h3>
+                <p>Tap <strong>Expenses</strong> at the bottom of the screen. Then choose a category, for example <strong>Transport</strong> <span class="mark">17</span>.</p>
+      <figure class="shot shot--phone">
+                    <a href="images/statement-import-android-14.png"><img src="images/statement-import-android-14.png" alt="Expenses screen on Android with the Transport category and the expenses from the statement, one of them for the van" width="640" height="530" loading="lazy"></a>
+                    <figcaption>17 Transport</figcaption>
+                </figure>
+            </section>
+
+      <hr class="tear">
+
+            <section>
+                <h2>Import a bank statement on an iPhone</h2>
+               
+                <h3>Step 1: Upload the statement</h3>
+                <ol>
+                    <li>Open FlipperHelper and tap <strong>Settings</strong> at the bottom of the screen.</li>
+                    <li>Tap <strong>Bank statements</strong>, then <strong>Upload a statement</strong>.</li>
+                    <li>The first time, read the text about AI and tap <strong>I agree</strong>.</li>
+                    <li>Choose your statement.</li>
+                </ol>
+                <p>To stop this later, tap <strong>Withdraw consent</strong> on the same screen, then <strong>Withdraw and delete</strong>. This deletes all your imports and their payments. The expenses that you saved stay.</p>
+                <h3>Step 2: Wait until it is ready</h3>
+                <p>FlipperHelper shows what it is doing now. When you see <strong>Ready</strong>, tap the import. If you do not see Ready, <a href="#other-messages">find out what the message means</a>.</p>
+                <h3>Step 3: Check the payments</h3>
+                <ol>
+                    <li>Compare the payments with your statement.</li>
+                    <li>Look for <strong>Not sure</strong>. FlipperHelper was not sure of the category, so check it.</li>
+                    <li>To change a payment, tap <strong>Edit</strong>, change the details and tap <strong>Save</strong>. The payment now shows <strong>Edited</strong>, but it is not an expense yet.</li>
+                </ol>
+                <h3>Step 4: Save the payments as expenses</h3>
+                <ol>
+                    <li>Tick each payment that you want to save. If a detail is missing, for example the market, the Edit screen opens first.</li>
+                    <li>Tap the save button at the bottom of the screen. It shows the number of expenses, for example <strong>Save 3 expenses</strong>.</li>
+                    <li>Check the number of new expenses and tap <strong>Save</strong>.</li>
+                </ol>
+                <p>The payments now show <strong>Saved</strong>. To see your new expenses, tap <strong>Expenses</strong> at the bottom of the screen.</p>
+            </section>
+
+      <hr class="tear">
+
+      <section>
+                <h2>What the label on each payment means</h2>
+                <div class="cmp-wrap" tabindex="0" role="region" aria-label="Labels on payments, horizontally scrollable">
+      <table class="cmp">
+                    <thead>
+                        <tr><th>Label</th><th>What it means</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>New (web only)</td><td>You can save this payment.</td></tr>
+                        <tr><td>Edited</td><td>You changed this payment. You still need to save it as an expense.</td></tr>
+                        <tr><td>Not sure</td><td>FlipperHelper is not sure of the category. Check it before you save.</td></tr>
+                        <tr><td>Duplicate</td><td>You already have an expense with the same date, amount and currency. FlipperHelper does not add it again. If you save it, your expense gets the description from the statement, unless it already has one. An entry fee stays as it is.</td></tr>
+                        <tr><td>Saved</td><td>This payment is now an expense.</td></tr>
+                        <tr><td>Money in</td><td>Somebody paid you. FlipperHelper does not save it as an expense.</td></tr>
+                    </tbody>
+                </table>
+                </div>
+            </section>
+
+      <hr class="tear">
+
+      <section id="statement-fails">
+                <h2>What to do if your statement fails</h2>
+                <p>You can still get your expenses in. Use a CSV file:</p>
+                <ol>
+                    <li>Check if your bank lets you download the same statement as a CSV file.</li>
+                    <li>If it does not, <a href="#make-csv">make a CSV file yourself</a>.</li>
+                    <li>Upload the CSV file in the same way as a statement.</li>
+                </ol>
+                <p>Example: your PDF for May shows Failed. Your bank also has a CSV file for May. You download it, upload it and choose which payments to save.</p>
+                <p>No person reads a statement that you import. We only count how many statements of each bank we can read and how many fail. Then we look for sample statements from the banks that fail. We only use sample statements that have no real person's data. We never take samples from your uploads.</p>
+                <p>You can <a href="#help-your-bank">help us support your bank</a>.</p>
+            </section>
+
+      <hr class="tear">
+
+      <section id="help-your-bank">
+                <h2>Help us support your bank</h2>
+                <p><strong>Do not email us your own bank statement.</strong> We do not want your personal data. If you send us your statement, we do not use it, and we delete it. You can still import it in FlipperHelper.</p>
+                <p>Send us a sample statement instead. A sample shows what the statements of a bank look like, but it has no personal data of a real person. A sample helps us make FlipperHelper read statements from that bank.</p>
+                <ol>
+                    <li>Look for a sample statement on the website of your bank.</li>
+                    <li>If you do not find one, ask your bank. You can use the text below.</li>
+                    <li>Email <a href="mailto:support@flipperhelper.app">support@flipperhelper.app</a> with the name and country of your bank. If the sample is on a website, send the link. If your bank gave you a file, attach it if the bank says that you can share it.</li>
+                </ol>
+                <div class="callout">
+                    <p class="callout-title">Text for your bank</p>
+                    <p>Hello,</p>
+                    <p>Do you have a sample bank statement that shows what your statements look like? It must not have the personal data of any real person.</p>
+                    <p>I use an app that reads bank statements, and it cannot read yours yet. I would like to send the sample to the people who make the app. Please tell me if I can share it.</p>
+                    <p>If you have samples as PDF and CSV files, please send both.</p>
+                    <p>Thank you</p>
+                </div>
+                <p>You can send:</p>
+                <ul>
+                    <li>a link to a sample statement on the website of your bank</li>
+                    <li>a sample file that your bank gave you when you asked for one</li>
+                </ul>
+                <p>Do not send:</p>
+                <ul>
+                    <li>your own statement, even if you hide your name</li>
+                    <li>the statement of another person</li>
+                </ul>
+            </section>
+
+      <hr class="tear">
+
+      <section id="csv-without-details">
+                <h2>Remove your details before you upload</h2>
+                <p>You can upload a CSV file with only the payments that you want to import.</p>
+                <h3 id="make-csv">Step 1: Make the CSV file</h3>
+                <p>If your bank has a CSV file, download it and go to step 2. If not, type the payments into a spreadsheet with 3 columns, as in the example in step 2. You can also ask an AI chatbot, such as ChatGPT, to make the file.</p>
+                <p>The chatbot sees your full statement, so <a href="#ai-chatbots">check its settings first</a>. Then attach the statement and send this:</p>
+                <div class="callout">
+                    <p class="callout-title">Text for the chatbot</p>
+                    <p>Turn this bank statement into a CSV file with 3 columns: Date, Description, Amount (GBP).</p>
+                    <p>Use one row for each payment. Write dates as YYYY/MM/DD. Put a minus sign before money out. Do not use commas in amounts. Put double quotes around a description that has a comma.</p>
+                    <p>Leave out the balances, my name, my address, my account number, my sort code and my card number.</p>
+                    <p>Do not guess. Tell me if you cannot read something. Then tell me the number of rows, the total money in and the total money out.</p>
+                </div>
+                <p>If your account is not in pounds, change GBP to your currency, for example EUR. FlipperHelper supports USD, EUR, GBP, CAD, AUD, NZD, PLN and HUF. For other currencies, you need to type each amount yourself.</p>
+                <p><strong>Compare the file with your statement.</strong> A chatbot can miss a payment or get an amount wrong, and FlipperHelper cannot see that.</p>
+                <h3>Step 2: Remove what you do not want to share</h3>
+                <p>Open the file in a spreadsheet. Remove:</p>
+                <ul>
+                    <li>your name, address, account number, sort code and card number</li>
+                    <li>the balance column</li>
+                    <li>any payment that you want to keep private</li>
+                </ul>
+                <p>Example: this made-up file has 4 payments.</p>
+                <div class="formula-block"><code>Date,Description,Amount (GBP)
+2026/12/05,CAR PARK READING,-4.50
+2026/12/06,TOWN PHARMACY,-8.20
+2026/12/07,CHURCH DONATION,-20.00
+2026/12/08,VAN HIRE LONDON,-62.00</code></div>
+                <p>The pharmacy payment can say something about your health. The donation can say something about your religion. Neither is a reselling expense, so you remove both:</p>
+                <div class="formula-block"><code>Date,Description,Amount (GBP)
+2026/12/05,CAR PARK READING,-4.50
+2026/12/08,VAN HIRE LONDON,-62.00</code></div>
+                <h3>Step 3: Upload the file</h3>
+                <p>Save the file as CSV. Check that each year still has 4 digits, for example 2026/12/05. Then upload the file in the same way as a statement.</p>
+            </section>
+
+      <hr class="tear">
+
+      <section id="ai-chatbots">
+                <h2>Check your AI chatbot settings first</h2>
+                <p>If you use a chatbot on a free or personal plan, the company may use your chats to train its AI, depending on your settings. It also stores your chats for some time.</p>
+                <p>Turn training off, or use a temporary chat. In Claude, this is called an incognito chat. These chats are not used for training.</p>
+                <div class="cmp-wrap" tabindex="0" role="region" aria-label="Training and storage rules of 3 AI chatbots, horizontally scrollable">
+      <table class="cmp">
+                    <thead>
+                        <tr><th>Chatbot</th><th>Is training on?</th><th>Where to turn it off</th><th>How long chats are stored</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><a href="https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt" target="_blank" rel="noopener">ChatGPT</a></td><td>Yes, unless you turn it off</td><td>Settings, Data controls, Improve the model for everyone</td><td><a href="https://help.openai.com/en/articles/8983778-chat-and-file-retention-in-chatgpt" target="_blank" rel="noopener">Until you delete them</a>, then up to 30 days. Temporary chats: up to 30 days</td></tr>
+                        <tr><td><a href="https://support.google.com/gemini/answer/13594961?hl=en" target="_blank" rel="noopener">Gemini</a></td><td>Yes if you are over 18, unless you turn it off</td><td>Settings, Gemini History, Chat content</td><td><a href="https://support.google.com/gemini/answer/13278892?hl=en" target="_blank" rel="noopener">18 months</a>, unless you change it. Up to 3 years if a reviewer read the chat. Temporary chats: around 2 months</td></tr>
+                        <tr><td><a href="https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training" target="_blank" rel="noopener">Claude</a></td><td>Only if you allow it. <a href="https://www.anthropic.com/news/updates-to-our-consumer-terms" target="_blank" rel="noopener">You choose when you sign up</a></td><td><a href="https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings" target="_blank" rel="noopener">Settings, Privacy, Help Improve our AI models</a></td><td><a href="https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data" target="_blank" rel="noopener">Up to 30 days after you delete them</a>. Up to 5 years, without your identity, if training is on. <a href="https://support.claude.com/en/articles/12260368-use-incognito-chats" target="_blank" rel="noopener">Incognito chats</a>: 30 days</td></tr>
+                    </tbody>
+                </table>
+                </div>
+                <p>We checked these pages on 23 December 2026. There are exceptions, for example for safety checks and when you rate an answer. The links have the full rules.</p>
+            </section>
+
+      <hr class="tear">
+
+      <section>
+                <h2>Frequently asked questions</h2>
+      <div class="faq-item">
+      <h3>Which files can I upload?</h3>
+                <p>You can upload PDF, CSV, OFX, QFX, QIF, MT940 (.mt940 or .sta) and camt.053 (.xml) files. A scan or a photo does not work.</p>
+      </div><div class="faq-item">
+      <h3>Is there a limit?</h3>
+                <p>You can import 10 statements a month. Your team shares this limit. We also limit what the AI can cost for each team in a month, so long statements can use up the limit sooner.</p>
+                <p>A file can be up to 10 MB, and a PDF can have up to 50 pages. Other files can have up to 3,000 payments. If your file is longer, download a shorter statement, for example for one month.</p>
+      </div><div class="faq-item">
+      <h3>What happens if I upload the same file again?</h3>
+                <p>FlipperHelper does not read the file again. The first import is in your list. It reads the file again only if the first import failed, did not finish or was deleted.</p>
+      </div><div class="faq-item">
+      <h3>Why can I not save an entry fee?</h3>
+                <p>An entry fee needs a market. Select Edit and choose the market. If it is not in the list, add the market in the app first.</p>
+      </div><div class="faq-item">
+      <h3>Can I delete an import?</h3>
+                <p>Yes, at any time. On the web, select Delete next to the import, then select Yes, delete. On a phone, open the import, tap Delete import at the bottom, then tap Delete. This deletes the payments that the AI found. The expenses that you saved stay.</p>
+      </div></section>
+      <hr class="tear">
+
+      <section>
+                <h2>About the author</h2>
+                <p><strong>Oleksandr Prudnikov</strong> builds <a data-goatcounter-click="app-store:/blog/how-to-import-a-bank-statement.html" href="https://apps.apple.com/app/apple-store/id6759716745?pt=128590278&amp;ct=web-blog&amp;mt=8" target="_blank" rel="noopener">FlipperHelper</a>, a free iOS and Android profit tracker for resellers. The app was originally built for his wife, who resells from charity shops and car boot sales.</p>
+            </section>
+
+      <hr class="tear">
+
+      <section>
+                <h2>Related reading</h2>
+                <p>More about tracking your profit:</p>
+                <ul>
+                    <li><a href="how-to-track-reselling-profits.html">How to track your reselling profits properly</a></li>
+                    <li><a href="track-sourcing-trip-profit.html">How to track whether a sourcing trip was worth it</a></li>
+                    <li><a href="app-to-track-inventory-and-sales.html">App to track inventory and sales for resellers</a></li>
+                </ul>
+            </section>
+
+      <section id="get-app" class="post-cta">
+                <h2>Track your expenses and profit</h2>
+                <p>Log each car boot or charity shop find, track your expenses, and see your real profit per item after fees and postage. The app is free on iOS and Android. Statement import needs FlipperHelper Pro. It works on iPhone, Android and the web.</p>
+                <span class="store-row"><a data-goatcounter-click="app-store:/blog/how-to-import-a-bank-statement.html" href="https://apps.apple.com/app/apple-store/id6759716745?pt=128590278&amp;ct=web-blog&amp;mt=8" class="btn btn-primary" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8.98-.2 1.92-.9 3.17-.8 1.5.12 2.63.72 3.38 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.11 4.04zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>Download on the App Store</a><a data-goatcounter-click="play-store:/blog/how-to-import-a-bank-statement.html" href="https://play.google.com/store/apps/details?id=com.oprudnikov.flipperhelper&amp;referrer=utm_source%3Dflipperhelper.app%26utm_medium%3Dwebsite%26utm_campaign%3Dblog-how-to-import-a-bank-statement" class="btn btn-primary" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-.59.34-1.11.84-1.35L13.69 12l-9.85 9.85c-.5-.25-.84-.76-.84-1.35zm13.81-5.38L6.05 21.34l8.49-8.49 2.27 2.27zm3.35-4.31c.34.27.59.68.59 1.19s-.22.9-.57 1.18l-2.29 1.32-2.5-2.5 2.5-2.5 2.27 1.31zM6.05 2.66l10.76 6.22-2.27 2.27-8.49-8.49z"/></svg>Get it on Google Play</a></span>
+            </section>
+
+    </article>
+  </div>
+</main>
+
+<!-- ======================= FOOTER ======================= -->
+<footer class="ft-c3">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-left foot-col">
+        <a class="brand" href="/" style="font-size:1rem"><svg class="fh-logo" viewBox="0 0 400 420" xmlns="http://www.w3.org/2000/svg" fill="currentColor" aria-hidden="true"><path d="M165.114 18.1H384L375.193 62.6817H201.204C184.22 62.6817 153.27 76.778 146.901 110.745C140.533 144.712 132.273 187.935 132.273 187.935H165.114L156.622 226.148H124.35L92.6553 385.368H25L84.4422 96.6487C97.1547 46.3552 118.409 18.1 165.114 18.1Z"/><path d="M213.959 85.1461L152.374 385.369H186.341C186.341 385.369 206.367 289.56 218.211 226.552C221.29 212.458 223.055 201.637 226.135 187.543C231.938 154.381 247.467 85.1461 247.467 85.1461H213.959Z"/><path d="M281.873 187.935C245.783 183.69 226.135 187.543 226.135 187.543C223.055 201.637 221.29 212.458 218.211 226.552C232.897 226.552 254.781 226.552 254.781 226.552C272.918 227.275 273.093 239.398 266.362 267.389L243.66 385.369H309.471C309.471 385.369 328.577 289.836 332.823 260.115C337.069 230.394 317.963 192.181 281.873 187.935Z"/></svg>FlipperHelper</a>
+        <p>The inventory &amp; profit tracker for resellers who source in person. Built at the car boot in London.</p>
+        <h4>Follow</h4>
+        <nav class="row-nav" aria-label="Footer — follow">
+          <a href="https://www.instagram.com/flipperhelper"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg>Instagram</a>
+          <a href="https://www.reddit.com/r/flipperhelper/"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="14" rx="8" ry="5.5"/><circle cx="9" cy="13.4" r=".9" fill="currentColor" stroke="none"/><circle cx="15" cy="13.4" r=".9" fill="currentColor" stroke="none"/><path d="M9.5 16.3c1.6 1 3.4 1 5 0"/><path d="M12 8.5l1-4 3.5 1"/><circle cx="17.3" cy="5.2" r="1.1"/></svg>Reddit</a>
+        </nav>
+      </div>
+      <div class="foot-col">
+        <h4>Product</h4>
+        <nav aria-label="Footer — product">
+          <a href="/flipperhelper-pricing.html">Pricing</a>
+          <a href="/tools/">Free tools</a>
+          <a href="/compare/">Compare apps</a>
+          <a href="/changelog.html">Changelog</a>
+          <a href="/sources.html">Supported platforms</a>
+        </nav>
+      </div>
+      <div class="foot-col">
+        <h4>Company</h4>
+        <nav aria-label="Footer — company">
+          <a href="/about.html">About</a>
+          <a href="/blog/">Blog</a>
+          <a href="/press/">Press kit</a>
+          <a href="/is-flipperhelper-legit.html">Is FlipperHelper legit?</a>
+          <a href="/flipperhelper-review.html">Review</a>
+        </nav>
+      </div>
+      <div class="foot-col">
+        <h4>Help &amp; legal</h4>
+        <nav aria-label="Footer — help and legal">
+          <a href="mailto:support@flipperhelper.app">Support</a>
+          <a href="/faq.html">FAQ</a>
+          <a href="/privacy.html">Privacy</a>
+          <a href="/terms.html">Terms</a>
+        </nav>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>Community at <a href="https://www.reddit.com/r/flipperhelper/">r/flipperhelper</a></span>
+      <span>© 2025–2026 Oleksandr Prudnikov. Built for Valentina — and every reseller up before dawn.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+    return;
+  }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, {threshold:0});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+})();
+</script>
+<script data-goatcounter="https://grommash9.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="/store-link-source.js"></script>
+</body>
+</html>

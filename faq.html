@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>FAQ — FlipperHelper | Everything About the Reseller Tracking App</title>
-<meta name="description" content="81 questions answered about FlipperHelper, the free iOS and Android profit tracker for resellers who source in person. Features, offline use, backups, multi-currency, tax records and how it compares.">
+<meta name="description" content="91 questions answered about FlipperHelper, the free iOS and Android profit tracker for resellers who source in person. Features, offline use, backups, multi-currency, tax records and how it compares.">
 <meta name="apple-itunes-app" content="app-id=6759716745">
 <link rel="icon" type="image/svg+xml" href="/logo_FH.svg">
 <link rel="apple-touch-icon" href="/logo_FH.png">
@@ -87,7 +87,7 @@
       "name": "What is FlipperHelper Pro?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "FlipperHelper Pro is an optional subscription on top of the free app. It adds sync between your devices, a team of two people, the eBay connection (listings, sales and their fees record themselves), and a web portal at web.flipperhelper.app with the history of changes and CSV export. The free app stays free, and no free feature goes away. Pro is in App Store and Google Play review now, so it can take a few days to reach your phone. Read what is in Pro and how it works ."
+        "text": "FlipperHelper Pro is an optional subscription on top of the free app. It adds sync between your devices, a team of two people, the eBay connection (listings, sales and their fees record themselves), bank statement import, and a web portal at web.flipperhelper.app with the history of changes and CSV export. The free app stays free, and no free feature goes away. Read what is in Pro and how it works ."
       }
     },
     {
@@ -175,7 +175,7 @@
       "name": "What can I do on the web portal?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At web.flipperhelper.app , you sign in with Apple or Google. With Pro, you can add items and expenses, link expenses to items, add photos, mark items as listed or sold, cancel a sale, see your dashboard, items, hauls and expenses, link unmatched eBay sales and listings, see the history of changes, manage your team, and export CSV. Some things stay on the phone for now: creating hauls, deleting items, and connecting eBay. The web portal is part of Pro. A member of a Pro owner’s team can use it without their own Pro."
+        "text": "At web.flipperhelper.app , you sign in with Apple or Google. With Pro, you can add items and expenses, import bank statements, link expenses to items, add photos, mark items as listed or sold, cancel a sale, see your dashboard, items, hauls and expenses, link unmatched eBay sales and listings, see the history of changes, manage your team, and export CSV. Some things stay on the phone for now: creating hauls, deleting items, and connecting eBay. The web portal is part of Pro. A member of a Pro owner’s team can use it without their own Pro."
       }
     },
     {
@@ -428,6 +428,86 @@
     },
     {
       "@type": "Question",
+      "name": "Can I import a bank statement into FlipperHelper?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, with FlipperHelper Pro. You upload a statement, AI reads the payments and suggests a category for each one, and you choose which payments to save. A payment becomes an expense only when you save it. You can do this on web.flipperhelper.app, in the iPhone app (version 9.5.7 or later) and in the Android app (version 1.9.6 or later). The import is in beta, which means that we are still testing it. AI can make mistakes, so compare the payments with your statement before you save them. If only the owner of your team has Pro, you can import statements on web.flipperhelper.app, but not in the phone apps. The guide to importing a bank statement shows each step with screenshots."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where is bank statement import available?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In most countries. It depends on the country of the App Store or Google Play account that pays for Pro. The guide to importing a bank statement lists the countries where it is not available."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which bank statement files can I upload?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can upload PDF, CSV, OFX, QFX, QIF, MT940 (.mt940 or .sta) and camt.053 (.xml) files. A file can be up to 10 MB, and a PDF can have up to 50 pages. Other files can have up to 3,000 payments. Download the statement from your online bank. A scan or a photo does not work. You do not connect your bank account, and we never ask for your bank login."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many bank statements can I import?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can import 10 statements a month. Your team shares this limit. We also limit what the AI can cost for each team in a month, so long statements can use up the limit sooner."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens to my bank statement after I upload it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AI reads the file, then we delete it, also if the import fails. No person reads the file. We keep the payments that the AI found until you delete the import, withdraw your consent or delete your account. The AI runs on Amazon Bedrock, a service from Amazon. Your statement is not used to train AI. Sometimes the AI does not know a business. Then we send only its name to Anthropic, the company that made the AI. There, the AI can search the web for it. The privacy policy has the details."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can my team see my bank statement?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not by default. Only you can see your statement and its payments, unless you show the statement to your team. Without that, the team owner cannot see it either. If you save a payment as an expense, your team can see that expense. For example, a helper in your team can see the parking expense that you saved, but not your pharmacy payment. If your team has another member, you see a label next to the status of an open statement. It says \"Only you\" until you change it. If you choose \"Your team\", your team can see your name, the file name and all payments of that statement. Your team can also save the payments as expenses. Only you can change the label or delete the statement. If you go back to \"Only you\", the expenses that your team saved stay."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will a bank statement add an expense that I already have?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not if the date, the amount and the currency are the same. FlipperHelper marks that payment as Duplicate and does not add a second expense. If you save it, your expense gets the description from the statement, unless it already has one. An entry fee stays as it is. Banks sometimes show a card payment a day or more after you paid. Then the dates are different, and FlipperHelper cannot see that it is the same expense. Check these payments before you save them."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What can I do if my bank statement fails?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Check if your bank lets you download the same statement as a CSV file, and upload that file. If it does not, you can make a CSV file yourself with the date, description and amount of each payment. If you see \"Scanned file\", the PDF is a scan or a photo, so upload the PDF from your bank. If you see \"Not a statement\" and you chose the right file, we cannot read its dates or amounts, so try a CSV file. If you see \"Did not finish\", upload the file again. The guide explains what to do if your statement fails."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I delete a bank statement import?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On the web portal, open Statement import, select Delete next to the import, then select Yes, delete. In the app, go to Settings, then Bank statements, open the import, tap Delete import, then tap Delete. This deletes the payments that the AI found. To delete all your imports at once, select Withdraw consent on the same page, then Withdraw and delete. We then do not read any more statements unless you agree again. In both cases, the expenses that you saved stay."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I send you my bank statement?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Do not email us your own bank statement, even if you hide your name. We do not want your personal data. If you send us your statement, we do not use it, and we delete it. If FlipperHelper cannot read statements from your bank, you can send us a sample statement. A sample shows what the statements of a bank look like, but it has no personal data of a real person. We accept a sample that your bank published, or one that your bank gave you when you asked. Email support@flipperhelper.app with the name and country of your bank. Add the link to the sample, or attach the file if your bank says that you can share it. The guide has a text that you can send to your bank."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "What currencies does FlipperHelper support?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -559,7 +639,7 @@
       "name": "What data does FlipperHelper store?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "FlipperHelper stores item records (photos, purchase price, SKU, market, seller, platform listings with dates, sale info), market locations with GPS coordinates, seller names, expense records (entry fees, transport expenses, other expenses), exchange rate history (365 days), and app settings. Everything is stored in a SQLite database on your phone. In the free version, your records and photos stay there and are not stored on our servers. With Pro (including members of a Pro owner's team), records and photos are also stored on our servers. Usage analytics and diagnostics are described in the privacy policy."
+        "text": "FlipperHelper stores item records (photos, purchase price, SKU, market, seller, platform listings with dates, sale info), market locations with GPS coordinates, seller names, expense records (entry fees, transport expenses, other expenses), exchange rate history (365 days), and app settings. Everything is stored in a SQLite database on your phone. In the free version, your records and photos stay there and are not stored on our servers. With Pro (including members of a Pro owner's team), records and photos are also stored on our servers. If you import a bank statement, we also keep the payments from it until you delete the import. Usage analytics and diagnostics are described in the privacy policy."
       }
     },
     {
@@ -862,7 +942,7 @@
       Android that tracks your reselling inventory, profit and expenses across 22 selling platforms.
     </p>
     <div class="head-meta">
-      <span class="head-updated">81 questions · Last updated: 22 November 2026</span>
+      <span class="head-updated">91 questions · Last updated: 25 December 2026</span>
     </div>
   </div>
 </header>
@@ -872,14 +952,14 @@
   <div class="wrap">
     <h2 class="visually-hidden" id="all-title">All questions</h2>
       <div class="toolbar">
-        <div class="filters" role="group" aria-label="Filter by topic"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="about-flipperhelper" aria-pressed="false">About FlipperHelper</button><button type="button" data-f="flipperhelper-pro" aria-pressed="false">FlipperHelper Pro</button><button type="button" data-f="core-features" aria-pressed="false">Core Features</button><button type="button" data-f="common-use-cases" aria-pressed="false">Common Use Cases</button><button type="button" data-f="home-screen-dashboard" aria-pressed="false">Home Screen &amp; Dashboard</button><button type="button" data-f="sourcing-trips-hauls" aria-pressed="false">Sourcing Trips (Hauls)</button><button type="button" data-f="expense-tracking" aria-pressed="false">Expense Tracking</button><button type="button" data-f="multi-currency-support" aria-pressed="false">Multi-Currency Support</button><button type="button" data-f="markets-and-sellers" aria-pressed="false">Markets and Sellers</button><button type="button" data-f="google-integration-and-backup" aria-pressed="false">Google Integration and Backup</button><button type="button" data-f="offline-use-and-privacy" aria-pressed="false">Offline Use and Privacy</button><button type="button" data-f="technical-details" aria-pressed="false">Technical Details</button><button type="button" data-f="search-navigation" aria-pressed="false">Search &amp; Navigation</button><button type="button" data-f="sharing-social" aria-pressed="false">Sharing &amp; Social</button><button type="button" data-f="comparison-with-other-apps" aria-pressed="false">Comparison with Other Apps</button><button type="button" data-f="getting-started" aria-pressed="false">Getting Started</button></div>
+        <div class="filters" role="group" aria-label="Filter by topic"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="about-flipperhelper" aria-pressed="false">About FlipperHelper</button><button type="button" data-f="flipperhelper-pro" aria-pressed="false">FlipperHelper Pro</button><button type="button" data-f="core-features" aria-pressed="false">Core Features</button><button type="button" data-f="common-use-cases" aria-pressed="false">Common Use Cases</button><button type="button" data-f="home-screen-dashboard" aria-pressed="false">Home Screen &amp; Dashboard</button><button type="button" data-f="sourcing-trips-hauls" aria-pressed="false">Sourcing Trips (Hauls)</button><button type="button" data-f="expense-tracking" aria-pressed="false">Expense Tracking</button><button type="button" data-f="bank-statements" aria-pressed="false">Bank Statements</button><button type="button" data-f="multi-currency-support" aria-pressed="false">Multi-Currency Support</button><button type="button" data-f="markets-and-sellers" aria-pressed="false">Markets and Sellers</button><button type="button" data-f="google-integration-and-backup" aria-pressed="false">Google Integration and Backup</button><button type="button" data-f="offline-use-and-privacy" aria-pressed="false">Offline Use and Privacy</button><button type="button" data-f="technical-details" aria-pressed="false">Technical Details</button><button type="button" data-f="search-navigation" aria-pressed="false">Search &amp; Navigation</button><button type="button" data-f="sharing-social" aria-pressed="false">Sharing &amp; Social</button><button type="button" data-f="comparison-with-other-apps" aria-pressed="false">Comparison with Other Apps</button><button type="button" data-f="getting-started" aria-pressed="false">Getting Started</button></div>
         <div class="faq-search">
           <label class="visually-hidden" for="q">Search questions</label>
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
           <input type="search" id="q" placeholder="Search answers…" autocomplete="off">
         </div>
       </div>
-      <p class="filter-count" id="count">81 questions</p>
+      <p class="filter-count" id="count">91 questions</p>
 
       <section class="faq-group" data-cat="about-flipperhelper" data-name="About FlipperHelper">
         <h2 class="group-label" id="about-flipperhelper"><b>About FlipperHelper</b></h2>
@@ -911,9 +991,9 @@
       <section class="faq-group" data-cat="flipperhelper-pro" data-name="FlipperHelper Pro">
         <h2 class="group-label" id="flipperhelper-pro"><b>FlipperHelper Pro</b></h2>
         <div class="faq">
-        <details id="what-is-flipperhelper-pro" data-s="what is flipperhelper pro? flipperhelper pro is an optional subscription on top of the free app. it adds sync between your devices, a team of two people, the ebay connection (listings, sales and their fees record themselves), and a web portal at web.flipperhelper.app with the history of changes and csv export. the free app stays free, and no free feature goes away. pro is in app store and google play review now, so it can take a few days to reach your phone. read what is in pro and how it works .">
+        <details id="what-is-flipperhelper-pro" data-s="what is flipperhelper pro? flipperhelper pro is an optional subscription on top of the free app. it adds sync between your devices, a team of two people, the ebay connection (listings, sales and their fees record themselves), bank statement import, and a web portal at web.flipperhelper.app with the history of changes and csv export. the free app stays free, and no free feature goes away. read what is in pro and how it works .">
           <summary>What is FlipperHelper Pro?</summary>
-          <div class="ans"><p>FlipperHelper Pro is an optional subscription on top of the free app. It adds sync between your devices, a team of two people, the eBay connection (listings, sales and their fees record themselves), and a web portal at <a data-goatcounter-click="web-app:/faq.html" href="https://web.flipperhelper.app">web.flipperhelper.app</a> with the history of changes and CSV export.</p><p>The free app stays free, and no free feature goes away. Pro is in App Store and Google Play review now, so it can take a few days to reach your phone. Read <a href="/blog/flipperhelper-pro-launch.html">what is in Pro and how it works</a>.</p></div>
+          <div class="ans"><p>FlipperHelper Pro is an optional subscription on top of the free app. It adds sync between your devices, a team of two people, the eBay connection (listings, sales and their fees record themselves), bank statement import, and a web portal at <a data-goatcounter-click="web-app:/faq.html" href="https://web.flipperhelper.app">web.flipperhelper.app</a> with the history of changes and CSV export.</p><p>The free app stays free, and no free feature goes away. Read <a href="/blog/flipperhelper-pro-launch.html">what is in Pro and how it works</a>.</p></div>
         </details>
         <details id="how-much-does-flipperhelper-pro-cost" data-s="how much does flipperhelper pro cost, and is there a free trial? there is a monthly and a yearly plan, on iphone and on android. for new subscribers, the first month is free on both plans. after that, you pay the price your app store shows, and you can cancel any time. you buy pro in the app, not on the web portal. this site shows no price because the price depends on your country or region, and on local taxes such as vat. the app shows your price before the free month starts.">
           <summary>How much does FlipperHelper Pro cost, and is there a free trial?</summary>
@@ -955,9 +1035,9 @@
           <summary>Why has my eBay sale not appeared yet?</summary>
           <div class="ans"><p>eBay can take time to show all the fees of a sale, so FlipperHelper checks again up to 72 hours after it. eBay also limits how many requests an app can send each day, and all FlipperHelper users share that limit. If it runs out, the waiting work moves to the next eBay day, which starts at midnight US Pacific time (8:00 in the UK). Nothing is lost.</p><p>If a sale has still not arrived the next day, disconnect eBay in Settings and connect it again. That does not break anything. If that does not help, email <a href="mailto:support@flipperhelper.app">support@flipperhelper.app</a>.</p></div>
         </details>
-        <details id="what-can-i-do-on-the-web-portal" data-s="what can i do on the web portal? at web.flipperhelper.app , you sign in with apple or google. with pro, you can add items and expenses, link expenses to items, add photos, mark items as listed or sold, cancel a sale, see your dashboard, items, hauls and expenses, link unmatched ebay sales and listings, see the history of changes, manage your team, and export csv. some things stay on the phone for now: creating hauls, deleting items, and connecting ebay. the web portal is part of pro. a member of a pro owner’s team can use it without their own pro.">
+        <details id="what-can-i-do-on-the-web-portal" data-s="what can i do on the web portal? at web.flipperhelper.app , you sign in with apple or google. with pro, you can add items and expenses, import bank statements, link expenses to items, add photos, mark items as listed or sold, cancel a sale, see your dashboard, items, hauls and expenses, link unmatched ebay sales and listings, see the history of changes, manage your team, and export csv. some things stay on the phone for now: creating hauls, deleting items, and connecting ebay. the web portal is part of pro. a member of a pro owner’s team can use it without their own pro.">
           <summary>What can I do on the web portal?</summary>
-          <div class="ans"><p>At <a data-goatcounter-click="web-app:/faq.html" href="https://web.flipperhelper.app">web.flipperhelper.app</a>, you sign in with Apple or Google. With Pro, you can add items and expenses, link expenses to items, add photos, mark items as listed or sold, cancel a sale, see your dashboard, items, hauls and expenses, link unmatched eBay sales and listings, see the history of changes, manage your team, and export CSV.</p><p>Some things stay on the phone for now: creating hauls, deleting items, and connecting eBay. The web portal is part of Pro. A member of a Pro owner&rsquo;s team can use it without their own Pro.</p></div>
+          <div class="ans"><p>At <a data-goatcounter-click="web-app:/faq.html" href="https://web.flipperhelper.app">web.flipperhelper.app</a>, you sign in with Apple or Google. With Pro, you can add items and expenses, import bank statements, link expenses to items, add photos, mark items as listed or sold, cancel a sale, see your dashboard, items, hauls and expenses, link unmatched eBay sales and listings, see the history of changes, manage your team, and export CSV.</p><p>Some things stay on the phone for now: creating hauls, deleting items, and connecting eBay. The web portal is part of Pro. A member of a Pro owner&rsquo;s team can use it without their own Pro.</p></div>
         </details>
         <details id="how-do-i-export-my-data-with-pro" data-s="how do i export my data with pro? on the web portal, open settings → export and press request csv for your items or for your expenses. the file is made in the background, so you can leave the page. when it is ready, press download . you can open the csv in google sheets, send it to your accountant, or use it anywhere else. each item row has a link to the item’s main photo. anyone with the file can open these links for 30 days after the export, with no access to your google drive. after that, make a new export.">
           <summary>How do I export my data with Pro?</summary>
@@ -1185,7 +1265,53 @@
         </div>
       </section>
 
-      <section class="faq-group" data-cat="multi-currency-support" data-name="Multi-Currency Support">
+      <section class="faq-group" data-cat="bank-statements" data-name="Bank Statements">
+        <h2 class="group-label" id="bank-statements"><b>Bank Statements</b></h2>
+        <div class="faq">
+        <details id="can-i-import-a-bank-statement-into-flipperhelper" data-s="can i import a bank statement into flipperhelper? yes, with flipperhelper pro. you upload a statement, ai reads the payments and suggests a category for each one, and you choose which payments to save. a payment becomes an expense only when you save it. you can do this on web.flipperhelper.app, in the iphone app (version 9.5.7 or later) and in the android app (version 1.9.6 or later). the import is in beta, which means that we are still testing it. ai can make mistakes, so compare the payments with your statement before you save them. if only the owner of your team has pro, you can import statements on web.flipperhelper.app, but not in the phone apps. the guide to importing a bank statement shows each step with screenshots.">
+          <summary>Can I import a bank statement into FlipperHelper?</summary>
+          <div class="ans"><p>Yes, with FlipperHelper Pro. You upload a statement, AI reads the payments and suggests a category for each one, and you choose which payments to save. A payment becomes an expense only when you save it.</p><p>You can do this on web.flipperhelper.app, in the iPhone app (version 9.5.7 or later) and in the Android app (version 1.9.6 or later). The import is in beta, which means that we are still testing it. AI can make mistakes, so compare the payments with your statement before you save them.</p><p>If only the owner of your team has Pro, you can import statements on web.flipperhelper.app, but not in the phone apps.</p><p><a href="/blog/how-to-import-a-bank-statement.html">The guide to importing a bank statement</a> shows each step with screenshots.</p></div>
+        </details>
+        <details id="where-is-bank-statement-import-available" data-s="where is bank statement import available? in most countries. it depends on the country of the app store or google play account that pays for pro. the guide to importing a bank statement lists the countries where it is not available.">
+          <summary>Where is bank statement import available?</summary>
+          <div class="ans"><p>In most countries. It depends on the country of the App Store or Google Play account that pays for Pro. <a href="/blog/how-to-import-a-bank-statement.html">The guide to importing a bank statement</a> lists the countries where it is not available.</p></div>
+        </details>
+        <details id="which-bank-statement-files-can-i-upload" data-s="which bank statement files can i upload? you can upload pdf, csv, ofx, qfx, qif, mt940 (.mt940 or .sta) and camt.053 (.xml) files. a file can be up to 10 mb, and a pdf can have up to 50 pages. other files can have up to 3,000 payments. download the statement from your online bank. a scan or a photo does not work. you do not connect your bank account, and we never ask for your bank login.">
+          <summary>Which bank statement files can I upload?</summary>
+          <div class="ans"><p>You can upload PDF, CSV, OFX, QFX, QIF, MT940 (.mt940 or .sta) and camt.053 (.xml) files. A file can be up to 10 MB, and a PDF can have up to 50 pages. Other files can have up to 3,000 payments.</p><p>Download the statement from your online bank. A scan or a photo does not work. You do not connect your bank account, and we never ask for your bank login.</p></div>
+        </details>
+        <details id="how-many-bank-statements-can-i-import" data-s="how many bank statements can i import? you can import 10 statements a month. your team shares this limit. we also limit what the ai can cost for each team in a month, so long statements can use up the limit sooner.">
+          <summary>How many bank statements can I import?</summary>
+          <div class="ans"><p>You can import 10 statements a month. Your team shares this limit. We also limit what the AI can cost for each team in a month, so long statements can use up the limit sooner.</p></div>
+        </details>
+        <details id="what-happens-to-my-bank-statement-after-i-upload-it" data-s="what happens to my bank statement after i upload it? ai reads the file, then we delete it, also if the import fails. no person reads the file. we keep the payments that the ai found until you delete the import, withdraw your consent or delete your account. the ai runs on amazon bedrock, a service from amazon. your statement is not used to train ai. sometimes the ai does not know a business. then we send only its name to anthropic, the company that made the ai. there, the ai can search the web for it. the privacy policy has the details.">
+          <summary>What happens to my bank statement after I upload it?</summary>
+          <div class="ans"><p>AI reads the file, then we delete it, also if the import fails. No person reads the file. We keep the payments that the AI found until you delete the import, withdraw your consent or delete your account.</p><p>The AI runs on Amazon Bedrock, a service from Amazon. Your statement is not used to train AI. Sometimes the AI does not know a business. Then we send only its name to Anthropic, the company that made the AI. There, the AI can search the web for it.</p><p>The <a href="/privacy.html#bank-statement-import">privacy policy</a> has the details.</p></div>
+        </details>
+        <details id="can-my-team-see-my-bank-statement" data-s="can my team see my bank statement? not by default. only you can see your statement and its payments, unless you show the statement to your team. without that, the team owner cannot see it either. if you save a payment as an expense, your team can see that expense. for example, a helper in your team can see the parking expense that you saved, but not your pharmacy payment. if your team has another member, you see a label next to the status of an open statement. it says &quot;only you&quot; until you change it. if you choose &quot;your team&quot;, your team can see your name, the file name and all payments of that statement. your team can also save the payments as expenses. only you can change the label or delete the statement. if you go back to &quot;only you&quot;, the expenses that your team saved stay.">
+          <summary>Can my team see my bank statement?</summary>
+          <div class="ans"><p>Not by default. Only you can see your statement and its payments, unless you show the statement to your team. Without that, the team owner cannot see it either.</p><p>If you save a payment as an expense, your team can see that expense. For example, a helper in your team can see the parking expense that you saved, but not your pharmacy payment.</p><p>If your team has another member, you see a label next to the status of an open statement. It says "Only you" until you change it. If you choose "Your team", your team can see your name, the file name and all payments of that statement. Your team can also save the payments as expenses. Only you can change the label or delete the statement. If you go back to "Only you", the expenses that your team saved stay.</p></div>
+        </details>
+        <details id="will-a-bank-statement-add-an-expense-that-i-already-have" data-s="will a bank statement add an expense that i already have? not if the date, the amount and the currency are the same. flipperhelper marks that payment as duplicate and does not add a second expense. if you save it, your expense gets the description from the statement, unless it already has one. an entry fee stays as it is. banks sometimes show a card payment a day or more after you paid. then the dates are different, and flipperhelper cannot see that it is the same expense. check these payments before you save them.">
+          <summary>Will a bank statement add an expense that I already have?</summary>
+          <div class="ans"><p>Not if the date, the amount and the currency are the same. FlipperHelper marks that payment as Duplicate and does not add a second expense. If you save it, your expense gets the description from the statement, unless it already has one. An entry fee stays as it is.</p><p>Banks sometimes show a card payment a day or more after you paid. Then the dates are different, and FlipperHelper cannot see that it is the same expense. Check these payments before you save them.</p></div>
+        </details>
+        <details id="what-can-i-do-if-my-bank-statement-fails" data-s="what can i do if my bank statement fails? check if your bank lets you download the same statement as a csv file, and upload that file. if it does not, you can make a csv file yourself with the date, description and amount of each payment. if you see &quot;scanned file&quot;, the pdf is a scan or a photo, so upload the pdf from your bank. if you see &quot;not a statement&quot; and you chose the right file, we cannot read its dates or amounts, so try a csv file. if you see &quot;did not finish&quot;, upload the file again. the guide explains what to do if your statement fails.">
+          <summary>What can I do if my bank statement fails?</summary>
+          <div class="ans"><p>Check if your bank lets you download the same statement as a CSV file, and upload that file. If it does not, you can make a CSV file yourself with the date, description and amount of each payment.</p><p>If you see "Scanned file", the PDF is a scan or a photo, so upload the PDF from your bank. If you see "Not a statement" and you chose the right file, we cannot read its dates or amounts, so try a CSV file. If you see "Did not finish", upload the file again.</p><p>The guide explains <a href="/blog/how-to-import-a-bank-statement.html#statement-fails">what to do if your statement fails</a>.</p></div>
+        </details>
+        <details id="how-do-i-delete-a-bank-statement-import" data-s="how do i delete a bank statement import? on the web portal, open statement import, select delete next to the import, then select yes, delete. in the app, go to settings, then bank statements, open the import, tap delete import, then tap delete. this deletes the payments that the ai found. to delete all your imports at once, select withdraw consent on the same page, then withdraw and delete. we then do not read any more statements unless you agree again. in both cases, the expenses that you saved stay.">
+          <summary>How do I delete a bank statement import?</summary>
+          <div class="ans"><p>On the web portal, open Statement import, select Delete next to the import, then select Yes, delete. In the app, go to Settings, then Bank statements, open the import, tap Delete import, then tap Delete. This deletes the payments that the AI found.</p><p>To delete all your imports at once, select Withdraw consent on the same page, then Withdraw and delete. We then do not read any more statements unless you agree again. In both cases, the expenses that you saved stay.</p></div>
+        </details>
+        <details id="can-i-send-you-my-bank-statement" data-s="can i send you my bank statement? no. do not email us your own bank statement, even if you hide your name. we do not want your personal data. if you send us your statement, we do not use it, and we delete it. if flipperhelper cannot read statements from your bank, you can send us a sample statement. a sample shows what the statements of a bank look like, but it has no personal data of a real person. we accept a sample that your bank published, or one that your bank gave you when you asked. email support@flipperhelper.app with the name and country of your bank. add the link to the sample, or attach the file if your bank says that you can share it. the guide has a text that you can send to your bank.">
+          <summary>Can I send you my bank statement?</summary>
+          <div class="ans"><p>No. Do not email us your own bank statement, even if you hide your name. We do not want your personal data. If you send us your statement, we do not use it, and we delete it.</p><p>If FlipperHelper cannot read statements from your bank, you can send us a sample statement. A sample shows what the statements of a bank look like, but it has no personal data of a real person. We accept a sample that your bank published, or one that your bank gave you when you asked.</p><p>Email <a href="mailto:support@flipperhelper.app">support@flipperhelper.app</a> with the name and country of your bank. Add the link to the sample, or attach the file if your bank says that you can share it. The guide has <a href="/blog/how-to-import-a-bank-statement.html#help-your-bank">a text that you can send to your bank</a>.</p></div>
+        </details>
+        </div>
+      </section>
+
+        <section class="faq-group" data-cat="multi-currency-support" data-name="Multi-Currency Support">
         <h2 class="group-label" id="multi-currency-support"><b>Multi-Currency Support</b></h2>
         <div class="faq">
         <details id="what-currencies-does-flipperhelper-support" data-s="what currencies does flipperhelper support? flipperhelper supports eight currencies: us dollar (usd, $) euro (eur, €) british pound (gbp, £) canadian dollar (cad, ca$) australian dollar (aud, a$) new zealand dollar (nzd, nz$) polish złoty (pln, zł) hungarian forint (huf, ft) you set a home currency in settings, and any transaction in a different currency is automatically converted using daily exchange rates.">
@@ -1289,9 +1415,9 @@
           <summary>Is my data private in FlipperHelper?</summary>
           <div class="ans"><p>Yes. In the free version, FlipperHelper stores your items, photos, and other records on your device, in a SQLite database; they are not stored on our servers. With Pro (including members of a Pro owner's team), your records and photos are also stored on our servers so they sync between devices. The apps also send usage analytics and diagnostics, as the privacy policy describes. Optional Google Drive sync uses the restricted drive.file and email OAuth scopes. FlipperHelper does not sell or rent your data, and the privacy policy lists your rights in the UK, the EEA, the US, and Australia.</p></div>
         </details>
-        <details id="what-data-does-flipperhelper-store" data-s="what data does flipperhelper store? flipperhelper stores item records (photos, purchase price, sku, market, seller, platform listings with dates, sale info), market locations with gps coordinates, seller names, expense records (entry fees, transport expenses, other expenses), exchange rate history (365 days), and app settings. everything is stored in a sqlite database on your phone. in the free version, your records and photos stay there and are not stored on our servers. with pro (including members of a pro owner's team), records and photos are also stored on our servers. usage analytics and diagnostics are described in the privacy policy.">
+        <details id="what-data-does-flipperhelper-store" data-s="what data does flipperhelper store? flipperhelper stores item records (photos, purchase price, sku, market, seller, platform listings with dates, sale info), market locations with gps coordinates, seller names, expense records (entry fees, transport expenses, other expenses), exchange rate history (365 days), and app settings. everything is stored in a sqlite database on your phone. in the free version, your records and photos stay there and are not stored on our servers. with pro (including members of a pro owner's team), records and photos are also stored on our servers. if you import a bank statement, we also keep the payments from it until you delete the import. usage analytics and diagnostics are described in the privacy policy.">
           <summary>What data does FlipperHelper store?</summary>
-          <div class="ans"><p>FlipperHelper stores item records (photos, purchase price, SKU, market, seller, platform listings with dates, sale info), market locations with GPS coordinates, seller names, expense records (entry fees, transport expenses, other expenses), exchange rate history (365 days), and app settings. Everything is stored in a SQLite database on your phone. In the free version, your records and photos stay there and are not stored on our servers. With Pro (including members of a Pro owner's team), records and photos are also stored on our servers. Usage analytics and diagnostics are described in the privacy policy.</p></div>
+          <div class="ans"><p>FlipperHelper stores item records (photos, purchase price, SKU, market, seller, platform listings with dates, sale info), market locations with GPS coordinates, seller names, expense records (entry fees, transport expenses, other expenses), exchange rate history (365 days), and app settings. Everything is stored in a SQLite database on your phone. In the free version, your records and photos stay there and are not stored on our servers. With Pro (including members of a Pro owner's team), records and photos are also stored on our servers. If you import a bank statement, we also keep the payments from it until you delete the import. Usage analytics and diagnostics are described in the privacy policy.</p></div>
         </details>
         <details id="what-usage-analytics-does-flipperhelper-collect" data-s="what usage analytics does flipperhelper collect, and how do i turn them off? the app sends facts about how it is used, such as: the app was opened, an item was added or marked as sold, and which platform an item was listed on. it also sends failed requests to our servers, and can send how long photo uploads and downloads took. the rules depend on your country. in the united kingdom and most of the european union, the app asks you first, on the help improve flipperhelper screen. if you choose do not allow, the app does not send usage events. in the united kingdom, you can choose only anonymous: the app then sends usage events that are not linked to you. in some countries, for example the united states, the app does not ask, and usage analytics are linked to your account when you are signed in. you can change your choice in settings at any time. usage analytics never include item titles or descriptions, photos, prices, market names or seller names. to turn them off, open settings, scroll to the about section near the end, and switch off share usage analytics . the switch is on iphone and on android. it does not stop crash and error reports. the privacy policy lists exactly what is sent.">
           <summary>What usage analytics does FlipperHelper collect, and how do I turn them off?</summary>
@@ -1529,7 +1655,7 @@
       shown += visible;
     });
     count.textContent = shown === 81
-      ? '81 questions'
+      ? '91 questions'
       : shown + (shown === 1 ? ' question matches' : ' questions match');
     empty.classList.toggle('show', shown === 0);
   }
