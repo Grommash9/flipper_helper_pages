@@ -91,7 +91,7 @@
             <article>
                 <a href="/" class="post-back">&larr; Back home</a>
                 <h1>Privacy Policy</h1>
-                <p class="post-updated">Last updated: December 4, 2026</p>
+                <p class="post-updated">Last updated: December 25, 2026</p>
 
                 <section>
                     <h2>Introduction</h2>
@@ -116,6 +116,7 @@
                     <ul>
                         <li><strong>Cloud sync:</strong> Your records and photos are also stored on our servers, so they sync across your devices and with your team. Members of a Pro owner's team sync the records in that team.</li>
                         <li><strong>eBay connection (optional, needs your own Pro subscription):</strong> If you connect your eBay account, we store the connection and details of your own eBay listings and sales. We keep copies of eBay requests and responses for 90 days.</li>
+                        <li><strong>Bank statement import (optional):</strong> If you upload a bank statement, AI reads the file, then we delete it. We keep the payments until you delete them (see "Bank Statement Import (Pro)").</li>
                         <li><strong>If Pro ends:</strong> Records and photos that were already synced stay on our servers, without syncing, until you delete your account. New records stay on your device.</li>
                         <li><strong>Usage analytics, account and Google Drive:</strong> The same rules as in the free version apply.</li>
                     </ul>
@@ -173,6 +174,64 @@
 
                 <hr class="tear">
 
+                <section id="bank-statement-import">
+                    <h2>Bank Statement Import (Pro)</h2>
+                    <p>With Pro, you can upload a bank statement in the App or on the web portal (<a href="https://web.flipperhelper.app" target="_blank" rel="noopener">web.flipperhelper.app</a>). AI reads the file, then we delete it. We keep the payments that the AI found until you delete them. This section explains the details.</p>
+
+                    <h3>Who Can See Your Statement</h3>
+                    <p>Only you can see your statement and its payments, unless you show the statement to your team. Being in the same team, or owning the team, does not give a person access. If you save a payment as an expense, your team can see that expense, like your other expenses.</p>
+                    <p>If your team has another member, you see a label next to the status of an open statement. The label says "Only you" or "Your team". It says "Only you" until you change it. If you select the label and choose "Your team", your team can see your name, the file name and all payments of that statement, and save the payments as expenses.</p>
+                    <p>Only you can change the label or delete the statement. You can go back to "Only you" at any time. The expenses that your team saved stay, and your team may remember or have copied what they saw.</p>
+                    <p>No person reads the file. We block access to it for everyone, and only the automatic steps that process it can open it. An administrator of our systems could technically remove this block. The payments stay in our database until you delete them, and the administrator could also read them there.</p>
+
+                    <h3>Your Consent</h3>
+                    <p>We ask for your consent before your first upload. It also covers the statements that you upload later. Your consent is our legal basis for reading your statements with AI and for keeping the payments. Under the GDPR and the UK GDPR, this is Article 6(1)(a).</p>
+                    <p>A statement can show things about your health, religion or politics. Examples are a payment to a pharmacy, a place of worship or a political party. We use this information only to import your payments. Your explicit consent also covers this information. Under the GDPR and the UK GDPR, this is Article 9(2)(a).</p>
+                    <p>You can withdraw your consent at any time, also if you no longer have Pro. In the App, go to Settings &rarr; Bank statements. On the web portal, go to the Statement import page. You can also email us. We then delete all your statement imports and their payments. Withdrawing your consent does not change what we did before you withdrew it.</p>
+                    <p>The expenses that you saved stay until you delete them. They are part of your own records, which we keep to provide the App to you. Under the GDPR and the UK GDPR, this is Article 6(1)(b).</p>
+
+                    <h3>What We Collect</h3>
+                    <p>For the import, we collect:</p>
+                    <ul>
+                        <li><strong>The file:</strong> It can show your name, address, account number and all payments, including the names of people who paid you or whom you paid. While the AI works, we also store temporary copies of the file, its pages, its text and the payments, and we delete them with the file.</li>
+                        <li><strong>The payments:</strong> The date, time, description, name of the person or business, amount, currency and balance. We also keep the category and the short description that the AI suggests, and the changes that you make to a payment.</li>
+                        <li><strong>A summary:</strong> The type of account, the opening and closing balance, and the totals.</li>
+                        <li><strong>Details of the import:</strong> The file name and size, the upload time, the bank and its country, and the result. We also keep a short code made from the file. It shows us if you upload the same file again. If you show the statement to your team, we also keep which team and when.</li>
+                        <li><strong>Your consent:</strong> Your choice, the time, the version of the text, and whether you used an iPhone, an Android phone or the web portal.</li>
+                        <li><strong>Your use of the import:</strong> The number of statements that you and your team import each month, and what the AI costs us. We use this to apply monthly limits.</li>
+                        <li><strong>The country of the store account:</strong> The country of the App Store or Google Play account that pays for Pro. The import is not available in all countries.</li>
+                    </ul>
+                    <p>We also count how many statements of each bank we can read and how many fail, so we know which banks to support next. These counts do not say who uploaded a statement. Our legal basis is our legitimate interest in fixing the import (Article 6(1)(f) of the GDPR and the UK GDPR).</p>
+
+                    <h3>How the AI Reads Your File</h3>
+                    <p>The AI runs on Amazon Bedrock, a service of Amazon Web Services (AWS). AWS processes the file for us and does not share it with the company that made the AI. The file stays in the part of the world where our server received it:</p>
+                    <ul>
+                        <li>the European Union: Germany, and also France, Ireland, Italy, Spain or Sweden while the AI works</li>
+                        <li>the United States</li>
+                        <li>Australia</li>
+                    </ul>
+                    <p>Our system chooses the server for each upload, usually one that is near you. So your file can go to a server in another country. The payments that we keep are stored in the United States, with copies in Germany and Australia. A copy of the payments is also stored on the phones where you use FlipperHelper, so you can see them without internet. If you show a statement to your team, a copy is also stored on their phones.</p>
+                    <p>Your statement is not used to train AI models.</p>
+
+                    <h3>Business Names That We Send to Anthropic</h3>
+                    <p>Sometimes the AI does not know a business on your statement. Then we send only the name of the business, as the AI found it, to Anthropic, the company that made the AI. There, the AI can search the web for the name. We do not send the file, the amounts or your account details.</p>
+                    <p>We do not send the names of people on purpose. In rare cases, the AI can take a person for a business, and then we send that name.</p>
+                    <p>Anthropic stores the names in the United States and can process them in other countries. It deletes them within 30 days, but it can keep them for up to 2 years if its safety systems flag them, or longer if the law requires it. By default, Anthropic does not use this data to train its AI. Anthropic&rsquo;s privacy policy: <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">https://www.anthropic.com/legal/privacy</a></p>
+
+                    <h3>How Long We Keep Your Statement</h3>
+                    <p>We keep each part for a different time:</p>
+                    <ul>
+                        <li><strong>The file:</strong> We delete it after the AI reads it, also if the import fails. If the AI does not start, we close the import after 20 to 30 minutes. If the AI starts but does not finish, we stop it after about 3 hours. If a file is still there, an automatic clean-up deletes it at the latest after about 2 days.</li>
+                        <li><strong>The payments and the details of the import:</strong> We keep them until you delete the import, withdraw your consent or delete your account. You can also delete them if you no longer have Pro.</li>
+                        <li><strong>The expenses that you saved:</strong> They stay with your other expenses until you delete them.</li>
+                        <li><strong>The record of your consent and the monthly numbers:</strong> We keep them until you delete your account. If you are in a team that someone else owns, the monthly totals of that team stay with the team.</li>
+                    </ul>
+                    <p>Every time a statement file is opened, this is logged, and nobody can delete the log for 5 years.</p>
+                    <p>Do not email us your bank statements. If you send us one, we do not use it, and we delete it.</p>
+                </section>
+
+                <hr class="tear">
+
                 <section>
                     <h2>How We Use Your Information</h2>
                     <p>We use your information solely to provide the App's functionality. Each use applies to the free version and Pro, unless it is marked otherwise:</p>
@@ -186,6 +245,7 @@
                         <li><strong>Usage Analytics:</strong> To understand how the App is used—such as active users, which features are used, and how fast the App starts—so we can improve the App.</li>
                         <li><strong>Diagnostics:</strong> To find and fix crashes, failed requests, and sync problems.</li>
                         <li><strong>eBay Support (Pro, Optional):</strong> To investigate problems with your eBay connection, using the copies of eBay requests and responses described above.</li>
+                        <li><strong>Bank Statement Import (Pro, Optional):</strong> To find the payments on the statements you upload, suggest categories, apply monthly limits, and see which banks to support next.</li>
                         <li><strong>Account Emails:</strong> When you create your account, we send a welcome email confirming your registration, and may occasionally send product news and updates by email. You can unsubscribe from news emails at any time using the link included in every such email; this never affects account-related emails such as a data export or an account-deletion confirmation.</li>
                     </ul>
                     <p>We do <strong>not</strong> use your data for advertising, profiling, or any purpose other than those listed above.</p>
@@ -220,6 +280,7 @@
 
                     <h3>Where Your Data Is Stored (Free and Pro)</h3>
                     <p>Our servers run on AWS. Account data, and with Pro, synced records and photos, are stored in the United States (N. Virginia), with copies in the European Union (Frankfurt) and Australia (Sydney). Usage analytics that reach our servers are stored in the United States (N. Virginia). Diagnostic reports and server logs are kept in the AWS region that handled the request: the United States, the European Union, or Australia. TelemetryDeck processes the automatic signals it receives under its own privacy policy (see "Third-Party Services").</p>
+                    <p>An uploaded bank statement is stored in the AWS region that received it, until it is deleted. The payments from it are stored like your account data. The names of some businesses go to Anthropic in the United States (see "Bank Statement Import (Pro)").</p>
                 </section>
 
                 <hr class="tear">
@@ -233,9 +294,10 @@
                         <li><strong>Device Backups (Free and Pro):</strong> If you back up your iPhone via iCloud or iTunes, App data may be included in those backups (controlled by Apple).</li>
                         <li><strong>Usage Analytics (Free and Pro):</strong> The App sends automatic signals to TelemetryDeck, an analytics service, when a session starts and when a new installation is detected. If you are signed in, usage events are recorded on our own servers on AWS. In the European Economic Area, the signals sent to TelemetryDeck never include the installation ID or your account ID, and usage events are recorded only if you allow it (see "Information Collected Automatically (Free and Pro)" and "Third-Party Services").</li>
                         <li><strong>eBay (Pro, Optional):</strong> If you connect your eBay account, we exchange authorization data with eBay's API to receive details about your own listings and sales. We do not share your data with eBay beyond what is required to maintain that connection.</li>
+                        <li><strong>Bank Statement Import (Pro, Optional):</strong> AI on Amazon Web Services reads the file for us. We send the names of some businesses to Anthropic (see "Bank Statement Import (Pro)").</li>
                         <li><strong>Amazon Web Services (Account; Records and Photos with Pro Only):</strong> If you are signed in, your account data, usage analytics, and diagnostic reports—and with Pro, your synced records and photos—are hosted on AWS infrastructure, which processes it on our behalf and does not use it for its own purposes.</li>
                         <li><strong>Account Emails (Free and Pro, with an Account):</strong> We send account emails through Microsoft 365, which processes your email address and the content of the email on our behalf.</li>
-                        <li><strong>Team Members (Pro):</strong> If you join a team, the records and photos you sync to that team are visible to its members.</li>
+                        <li><strong>Team Members (Pro):</strong> If you join a team, the records and photos you sync to that team are visible to its members. If you show a bank statement to your team, its members can also see your name, the file name and all payments of that statement, and save the payments as expenses.</li>
                     </ul>
                 </section>
 
@@ -259,8 +321,9 @@
                     <p>If you have a FlipperHelper account, free or Pro, you can additionally:</p>
                     <ul>
                         <li><strong>Export your account data:</strong> Request a copy of everything we hold about your account by emailing <a href="mailto:support@flipperhelper.app">support@flipperhelper.app</a>; we will send it to the email address on file.</li>
-                        <li><strong>Delete your account:</strong> In the App, go to Settings &rarr; Danger zone &rarr; Delete all data, or email us. We delete your account, the teams you own, and the usage analytics linked to your account. We also delete any records and photos synced with Pro, even if Pro has ended, your eBay connection, and the stored copies of eBay requests and responses. We will confirm by email once your account has been deleted. Some data stays for a limited time or with other people, as described in "Data Retention".</li>
+                        <li><strong>Delete your account:</strong> In the App, go to Settings &rarr; Danger zone &rarr; Delete all data, or email us. We delete your account, the teams you own, and the usage analytics linked to your account. We also delete any records and photos synced with Pro, even if Pro has ended, your eBay connection, the stored copies of eBay requests and responses, and your bank statement imports with their payments. We will confirm by email once your account has been deleted. Some data stays for a limited time or with other people, as described in "Data Retention".</li>
                         <li><strong>Unsubscribe from news emails:</strong> Use the unsubscribe link included in any news/product-update email at any time.</li>
+                        <li><strong>Withdraw your consent for bank statement import:</strong> In the App, go to Settings &rarr; Bank statements, or use the Statement import page of the web portal. This also works if you no longer have Pro. You can also email us (see "Bank Statement Import (Pro)").</li>
                     </ul>
 
                     <h3>UK and EEA Users (UK GDPR and EU GDPR, Free and Pro)</h3>
@@ -271,7 +334,7 @@
                         <li><strong>Right to Erasure:</strong> Delete your records directly in the App. To delete your account and the data linked to it, use Settings &rarr; Danger zone &rarr; Delete all data, or email us, as described above.</li>
                         <li><strong>Right to Data Portability:</strong> Export your data in a common format (CSV/Google Sheets export is available in the free version and with Pro). For an account, request an export as described above.</li>
                         <li><strong>Right to Object:</strong> Object to how we process your data. You can turn off usage analytics in the App's Settings ("Share usage analytics") at any time, or email us.</li>
-                        <li><strong>Right to Withdraw Consent:</strong> Withdraw consent for location access in Settings, for Google Drive sync in Settings or your Google Account settings, or, in the European Economic Area, for the usage events we record on our servers in the App's Settings ("Share usage data"), at any time.</li>
+                        <li><strong>Right to Withdraw Consent:</strong> Withdraw consent for location access in Settings, for Google Drive sync in Settings or your Google Account settings, or, in the European Economic Area, for the usage events we record on our servers in the App's Settings ("Share usage data"), at any time. For bank statement import, see "Bank Statement Import (Pro)".</li>
                         <li><strong>Right to Complain:</strong> Complain to a data protection authority: in the UK, the <a href="https://ico.org.uk/" target="_blank" rel="noopener">Information Commissioner's Office (ICO)</a>; in the EEA, the data protection authority of your country.</li>
                     </ul>
                     <p>If your device's region setting is a country in the European Economic Area, we record usage events, linked to your installation ID and account ID, only if you allow it, as described in "Information Collected Automatically (Free and Pro)". The signals sent to TelemetryDeck never include these IDs. The legal basis for recording these usage events is your consent (Article 6(1)(a) GDPR). You can withdraw your consent at any time in the App's Settings ("Share usage data"). This does not affect the processing that took place before you withdrew your consent. We keep the usage events recorded before you withdrew your consent, and we delete them when you delete your account, as described in "Data Retention".</p>
@@ -310,6 +373,7 @@
                     <p>Other data is kept as follows (free and Pro, unless marked):</p>
                     <ul>
                         <li><strong>Usage analytics on our servers:</strong> Kept indefinitely. When you delete your account, we delete the usage analytics linked to it within 30 days.</li>
+                        <li><strong>Bank statements and their payments (Pro):</strong> See "Bank Statement Import (Pro)".</li>
                         <li><strong>Diagnostic reports and server logs:</strong> Deleted automatically after 30 days.</li>
                         <li><strong>Copies of eBay requests and responses (Pro):</strong> Deleted after 90 days, or earlier when you delete your account.</li>
                         <li><strong>Automatic signals at TelemetryDeck:</strong> Kept by TelemetryDeck under its own retention policy. They are not deleted when you delete your account.</li>
@@ -352,6 +416,9 @@
 
                     <h3>Amazon Web Services (Cloud Infrastructure, Account and Pro)</h3>
                     <p>If you are signed in, your account data, usage analytics, and diagnostic reports—and with Pro, your synced records and photos—are hosted on Amazon Web Services (AWS) infrastructure. AWS acts as our data processor and does not use your data for its own purposes. AWS's privacy policy: <a href="https://aws.amazon.com/privacy/" target="_blank" rel="noopener">https://aws.amazon.com/privacy/</a></p>
+
+                    <h3>Bank Statement Import: AWS and Anthropic (Pro, Optional)</h3>
+                    <p>Amazon Bedrock, a service of AWS, runs the AI that reads your bank statement. Anthropic gets only the names of businesses that this AI does not know (see "Bank Statement Import (Pro)"). Both companies process the data for us. The EU Standard Contractual Clauses and the UK International Data Transfer Addendum cover the transfer to Anthropic.</p>
 
                     <h3>eBay (Pro, Optional)</h3>
                     <p>If you connect your eBay account, FlipperHelper uses eBay's APIs to identify your account and receive details about your own listings and sales. eBay's privacy policy: <a href="https://www.ebay.com/help/policies/member-behaviour-policies/user-privacy-notice-privacy-policy" target="_blank" rel="noopener">https://www.ebay.com/help/policies/member-behaviour-policies/user-privacy-notice-privacy-policy</a></p>
